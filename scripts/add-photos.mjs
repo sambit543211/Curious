@@ -1,11 +1,11 @@
-// Gives each news card a real photo: the lead image (og:image) of the article it cites, credited to
-// that publisher and linked back to the article. If no article photo can be read, it falls back to the lead
-// image of the Wikipedia article the writer named in the card's optional `photo` field (Wikimedia Commons).
+// Gives every card a real photo: first the lead image (og:image) of a news article it cites, credited to
+// that publisher and linked back to the article. Only if no cited article has one does it fall back to a
+// Wikimedia Commons photo of the card's `photo` subject. The app shows these through Vercel's image service,
+// which shrinks them to phone size (see scripts/image-hosts.mjs).
 // Runs after publishing; a page that can't be read is skipped.
 // Usage: node scripts/add-photos.mjs public/editions/<date>.json [...]
 import { readFile, writeFile } from 'node:fs/promises';
 
-const skipSections = new Set(['markets', 'investing']);
 const skipHosts = /(^|\.)(nseindia\.com|bseindia\.com|screener\.in|rbi\.org\.in|fbil\.org\.in|sebi\.gov\.in)$/;
 const agent = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1';
 
@@ -31,7 +31,10 @@ async function photoFor(source) {
     if (!raw) return null;
     const image = new URL(raw, response.url);
     const width = Number(meta(html, ['og:image:width']));
-    if (image.protocol !== 'https:' || /logo|favicon|default|placeholder|sprite|emblem|card-share|share-card|og-default|\.svg(\?|$)/i.test(image.href) || (width && width < 400)) return null;
+    // Skip site-wide pictures: logos, defaults, and files named like a generic share image rather than a news photo.
+    const generic = /\/(?:[a-z-]*-)?(?:og|og-image|ogimage|share|social|thumbnail|banner|default|fallback|preview)(?:-image)?\.(?:png|jpe?g|webp)(?:\?|$)/i;
+    if (image.protocol !== 'https:' || skipHosts.test(image.hostname) || generic.test(image.pathname + image.search.slice(0, 1)) ||
+        /logo|favicon|default|placeholder|sprite|emblem|card-share|share-card|og-default|\.svg(\?|$)/i.test(image.href) || (width && width < 400)) return null;
     const alt = meta(html, ['og:image:alt', 'twitter:image:alt']) ?? meta(html, ['og:title']) ?? '';
     return {url:image.href, credit:'Photo: ' + publisher(html, page.hostname).slice(0, 60), alt:alt.slice(0, 160), sourceUrl:source.url, auto:true};
   } catch { return null; }
@@ -95,15 +98,20 @@ async function wikiPhotoPolitely(title) {
 }
 
 export async function addPhotos(edition) {
-  // News sections try the cited article's photo first. Every card (stocks and market stories too) can fall back
-  // to a Wikimedia Commons photo of its `photo` subject. The market dashboard keeps its chart instead.
+  // Every card except the market dashboard (which has its chart). A card that only got a Wikimedia stand-in
+  // on an earlier run is tried again, because its own article's photo is better.
   const decks = Object.entries(edition.sections ?? {}).map(([id, deck]) => [id, Array.isArray(deck) ? deck : deck.cards ?? []]);
-  const cards = decks.flatMap(([id, deck]) => deck.map(card => ({id, card}))).filter(({card}) => card.image == null && card.sources?.length);
+  const standIn = card => card.image?.auto && /Wikimedia/.test(card.image.credit ?? '');
+  const cards = decks.flatMap(([id, deck]) => deck.map(card => ({id, card}))).filter(({card}) => (card.image == null || standIn(card)) && card.sources?.length);
   let added = 0;
-  await Promise.all(cards.filter(({id}) => !skipSections.has(id)).map(async ({card}) => {
-    for (const source of card.sources.slice(0, 3)) {
+  await Promise.all(cards.map(async ({card}) => {
+    for (const source of card.sources.filter(source => !/wikipedia\.org/.test(source.url)).slice(0, 6)) {
       const image = await photoFor(source);
-      if (image) { card.image = image; added += 1; return; }
+      if (!image) continue;
+      if (standIn(card)) card.sources = card.sources.filter(entry => entry.url !== card.image.sourceUrl);
+      else added += 1;
+      card.image = image;
+      return;
     }
   }));
   for (const {card} of cards) {

@@ -30,5 +30,256 @@
       ]
     }
   ],
-  "buildCommand": "npm run build"
+  "buildCommand": "npm run build",
+  "images": {
+    "sizes": [
+      384,
+      828
+    ],
+    "qualities": [
+      70
+    ],
+    "formats": [
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2678400,
+    "remotePatterns": [
+      {
+        "protocol": "https",
+        "hostname": "api.samsungmobilepress.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "assets.upstox.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "bharatgen.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "blog.playstation.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "bsmedia.business-standard.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cache.careers360.mobi"
+      },
+      {
+        "protocol": "https",
+        "hostname": "campaignbrief.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "campaignbriefasia.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.mos.cms.futurecdn.net"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.pixelbin.io"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.prod.website-files.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cf-images.assettype.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "claude.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net"
+      },
+      {
+        "protocol": "https",
+        "hostname": "global.unitednations.entermediadb.net"
+      },
+      {
+        "protocol": "https",
+        "hostname": "hermes.media.static.aol.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "ichef.bbci.co.uk"
+      },
+      {
+        "protocol": "https",
+        "hostname": "im.rediff.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "images-r2.thebrag.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "images.moneycontrol.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "img-cdn.publive.online"
+      },
+      {
+        "protocol": "https",
+        "hostname": "jspacenews.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "madaboutmarketing.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "media.assettype.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "media.internazionale.it"
+      },
+      {
+        "protocol": "https",
+        "hostname": "media.openthemagazine.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "media.springernature.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "mmx.prnewswire.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "news-assets.withairbnb.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "pequalnp.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "pimwp.s3-accelerate.amazonaws.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "platform.theverge.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "static.pib.gov.in"
+      },
+      {
+        "protocol": "https",
+        "hostname": "static.prod.iranwire.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "static.toiimg.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "storage.googleapis.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "thinkingmachines.ai"
+      },
+      {
+        "protocol": "https",
+        "hostname": "thumb.wikimedia.org"
+      },
+      {
+        "protocol": "https",
+        "hostname": "upload.wikimedia.org"
+      },
+      {
+        "protocol": "https",
+        "hostname": "vancouver.citynews.ca"
+      },
+      {
+        "protocol": "https",
+        "hostname": "vivonewsroom.b-cdn.net"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.aljazeera.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.deccanchronicle.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.devdiscourse.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.emjreviews.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.frontiersin.org"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.johnlewispartnership.co.uk"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.livelaw.in"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.ltts.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.media-marketing.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.media4growth.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.medianews4u.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.notebookcheck.net"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.peta.org.uk"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.pwc.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.thenews.com.pk"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.un.org"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.videogameschronicle.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.wfp.org"
+      }
+    ]
+  }
 }

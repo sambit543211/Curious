@@ -36,11 +36,11 @@ jobs:
           fi
           MARKET="$DIR/market.json"
           if [ "$(TZ=Asia/Kolkata date -d "$DATE" +%u)" = 7 ]; then MARKET=""; elif [ ! -f "$MARKET" ]; then echo "Waiting for market.json"; echo "RESULT=skip" >> "$GITHUB_ENV"; exit 0; fi
-          if { node scripts/publish-v2.mjs "$DIR/draft.json" "" "$MARKET" $REPLACE && { node scripts/add-photos.mjs "public/editions/$DATE.json" || true; } && npm run -s build && npm run -s check; } > "$DIR/publish.log" 2>&1; then
+          if { node scripts/publish-v2.mjs "$DIR/draft.json" "" "$MARKET" $REPLACE && { node scripts/add-photos.mjs "public/editions/$DATE.json" || true; } && node scripts/image-hosts.mjs && npm run -s build && npm run -s check; } > "$DIR/publish.log" 2>&1; then
             rm -f "$DIR/errors.txt" "$DIR/publish.log"
             echo "RESULT=published" >> "$GITHUB_ENV"
           else
-            git checkout -q -- public 2>/dev/null || true
+            git checkout -q -- public vercel.json 2>/dev/null || true
             if ! git ls-files --error-unmatch "public/editions/$DATE.json" >/dev/null 2>&1; then rm -f "public/editions/$DATE.json"; fi
             { echo "Publishing $DATE failed at $(TZ=Asia/Kolkata date '+%H:%M IST'). Fix the draft and save it again."; echo; grep -v '^\s*at ' "$DIR/publish.log" | head -60; } > "$DIR/errors.txt"
             rm -f "$DIR/publish.log"
@@ -50,7 +50,7 @@ jobs:
       - name: Commit edition
         if: env.RESULT == 'published'
         env: {MESSAGE: 'Publish Morning Edition ${{ env.DATE }}'}
-        run: scripts/ci-commit.sh "public/editions/$DATE.json" "drafts/$DATE"
+        run: scripts/ci-commit.sh "public/editions/$DATE.json" "drafts/$DATE" vercel.json
       - name: Commit errors for the writer
         if: env.RESULT == 'failed'
         env: {MESSAGE: 'Publish check failed for ${{ env.DATE }}'}

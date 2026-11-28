@@ -7,7 +7,7 @@ import { getDeck, indianDay, sectionIds, sourceLink } from '../edition-format.js
 import { isPosition } from '../investment-rules.js';
 import { topicById, topicName } from '../topics.js';
 import { dates } from './catalog.js';
-import { $, icon, node } from './dom.js';
+import { $, icon, node, setPhoto } from './dom.js';
 import { dayMonthLong, formatNumber, istMinutes, istTime, percent, rupees, trend, weekday } from './format.js';
 import { isRead, readCount, state } from './state.js';
 import { briefStories, minutes, storyMeta } from './story.js';
@@ -76,13 +76,12 @@ export function cover(story, className = 'cover') {
   const url = story.card.image?.url && sourceLink(story.card.image.url);
   if (url) {
     const img = node('img');
-    img.src = url.href;
     img.alt = story.card.image.alt ?? '';
     img.loading = 'lazy';
     img.decoding = 'async';
     img.referrerPolicy = 'no-referrer';
-    // A photo that fails to load falls back to the section artwork.
-    img.addEventListener('error', () => { img.remove(); art.querySelector('.cover-credit')?.remove(); art.append(icon(story.topic, 'cover-mark')); });
+    // Thumbnails get the small size, covers the large one; a photo that can't load falls back to the section artwork.
+    setPhoto(img, url.href, className.includes('thumb') ? 200 : 800, () => { img.remove(); art.querySelector('.cover-credit')?.remove(); art.append(icon(story.topic, 'cover-mark')); });
     art.append(img);
     if (story.card.image.credit) art.append(node('small', 'cover-credit', story.card.image.credit));
   } else art.append(icon(story.topic, 'cover-mark'));

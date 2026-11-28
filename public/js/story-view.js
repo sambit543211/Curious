@@ -1,7 +1,7 @@
 // Builds the article for one story in the reader.
 import { dipCheck, dipLabels, isPosition, metricLabels, researchFooter, scorecard, screenLabels } from '../investment-rules.js';
 import { sourceLink } from '../edition-format.js';
-import { icon, node } from './dom.js';
+import { icon, node, setPhoto } from './dom.js';
 import { dayAndMonth, formatNumber, percent, rupees, trend } from './format.js';
 import { cleanLabel, sourceCount, storyBlocks, storyMinutes } from './story.js';
 import { topicById, topicName } from '../topics.js';
@@ -406,11 +406,10 @@ export function renderArticle(story) {
   if (photo) {
     const figure = node('figure', 'article-photo');
     const img = node('img');
-    img.src = photo.href;
     img.alt = card.image.alt ?? '';
     img.decoding = 'async';
     img.referrerPolicy = 'no-referrer';
-    img.addEventListener('error', () => figure.remove());
+    setPhoto(img, photo.href, 800, () => figure.remove());
     figure.append(img);
     if (card.image.credit) figure.append(node('figcaption', '', card.image.credit));
     article.append(figure);

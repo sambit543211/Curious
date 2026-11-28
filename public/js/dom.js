@@ -61,3 +61,19 @@ export const icon = (name, className = 'icon') => setIcon(node('span', className
 export const hydrateIcons = (root = document) => {
   for (const slot of root.querySelectorAll('[data-icon]')) setIcon(slot, slot.dataset.icon);
 };
+
+// Story photos come from news sites. On the live site, Vercel's image service fetches each one once, shrinks it
+// to phone size as WebP and caches it, so it loads fast and the offline cache keeps it. If that fails (or when
+// running locally), the original photo is used, and if that fails too, `onFail` shows the section artwork.
+const optimise = location.hostname !== 'localhost' && location.hostname !== '127.0.0.1';
+export function setPhoto(img, url, width, onFail) {
+  const sizes = [384, 828];
+  const w = sizes.find(size => size >= width) ?? sizes.at(-1);
+  const steps = [optimise ? '/_vercel/image?url=' + encodeURIComponent(url) + '&w=' + w + '&q=70' : null, url].filter(Boolean);
+  const next = () => {
+    const src = steps.shift();
+    if (src) img.src = src; else onFail?.();
+  };
+  img.addEventListener('error', next);
+  next();
+}
