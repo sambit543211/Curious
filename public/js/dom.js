@@ -32,7 +32,8 @@ const icons = {
   tech: ['M7 7h10v10H7zM4 9h3m-3 6h3m10-6h3m-3 6h3M9 4v3m6-3v3m-6 10v3m6-3v3'],
   mind: ['M7 19v-2c-1.9-1.3-3-3.4-3-5.7a7 7 0 0 1 14-.7l2 3.4h-3v5h-5v2m-3-10a2 2 0 0 1 4 0'],
   marketing: ['M3 10v4h4l3 6h3l-2-6 10 3V7l-10 3H3Zm4 0v4m4-4v4'],
-  done: ['fill:M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Z', 'stroke-bg:m7.5 12.5 3 3 6-6.5']
+  done: ['fill:M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Z', 'stroke-bg:m7.5 12.5 3 3 6-6.5'],
+  play: ['fill:M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5Z']
 };
 
 export function setIcon(slot, name) {

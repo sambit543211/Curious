@@ -47,6 +47,7 @@ and `take` sit under "Background and my take".
 | Field | Job | Length |
 |---|---|---|
 | `headline` | The news in everyday words. A full thought, not a label. Max 12 words. | ≤ 12 words |
+| `crux` | **In short**: the whole story in one line, what happened and why it matters. Shown first. | ≤ 25 words |
 | `summary` | **What happened**, starting from the ground. Plain fact first, then the one detail that makes it real. | 50–75 words |
 | `why` | **The backstory.** The cause, or the background a newcomer needs. Must add something the summary didn't. | 30–50 words |
 | `soWhat` | **Why you should care.** Concrete effect on the reader. | 15–25 words |

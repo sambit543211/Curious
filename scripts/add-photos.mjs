@@ -37,39 +37,85 @@ async function photoFor(source) {
   } catch { return null; }
 }
 
+const unwanted = /logo|flag|coat_of_arms|emblem|seal|icon|map|locator|chart|graph|diagram|signature|symbol|portrait_placeholder|\.svg/i;
+const headers = {'user-agent':'MorningEdition/1.0 (news reader)'};
+async function articlePhoto(title, wrap) {
+  // Images in the order they appear in the article, so the first real photo is usually the main one.
+  const listed = await fetch('https://en.wikipedia.org/w/api.php?action=parse&format=json&prop=images&redirects=1&page=' + encodeURIComponent(title),
+    {headers, signal:AbortSignal.timeout(10000)});
+  if (listed.status === 429) return 'busy';
+  if (!listed.ok) return null;
+  const names = ((await listed.json()).parse?.images ?? []).filter(name => /\.jpe?g$/i.test(name) && !unwanted.test(name)).slice(0, 6);
+  if (!names.length) return null;
+  const info = await fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|mime&iiurlwidth=960&titles=' +
+    encodeURIComponent(names.map(name => 'File:' + name).join('|')), {headers, signal:AbortSignal.timeout(10000)});
+  if (info.status === 429) return 'busy';
+  if (!info.ok) return null;
+  const pages = Object.values((await info.json()).query?.pages ?? {});
+  for (const name of names) {
+    const page = pages.find(entry => entry.title.replace(/^File:/, '').replace(/ /g, '_') === name.replace(/ /g, '_'));
+    const image = page?.imageinfo?.[0];
+    if (page?.imagerepository === 'shared' && image?.width >= 500 && image.height >= 300) {
+      return wrap(image.thumburl ?? image.url, name.replace(/\.jpe?g$/i, '').replace(/_/g, ' '));
+    }
+  }
+  return null;
+}
+
 async function wikiPhoto(title) {
   if (typeof title !== 'string' || !title.trim()) return null;
   try {
     const response = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.trim().replace(/ /g, '_')),
       {headers:{'user-agent':'MorningEdition/1.0 (news reader)'}, signal:AbortSignal.timeout(10000)});
+    if (response.status === 429) return 'busy';
     if (!response.ok) return null;
     const page = await response.json();
     const src = page.originalimage?.source ?? page.thumbnail?.source;
     const href = page.content_urls?.desktop?.page;
-    if (!src || !href || page.type === 'disambiguation') return null;
+    if (!href || page.type === 'disambiguation') return null;
+    if (!src) return await articlePhoto(page.title, (url, alt) => ({image:{url, credit:'Photo: Wikimedia Commons', alt, sourceUrl:href, auto:true}, source:{label:'Wikipedia · ' + page.title, url:href}}));
     const url = page.thumbnail?.source && (page.originalimage?.width ?? 0) > 960 ? page.thumbnail.source.replace(/\/\d+px-/, '/960px-') : src;
+    const wrap = (url, alt) => ({image:{url, credit:'Photo: Wikimedia Commons', alt, sourceUrl:href, auto:true}, source:{label:'Wikipedia · ' + page.title, url:href}});
     // Only freely licensed Commons files: /wikipedia/en/ holds non-free posters and logos used under fair use.
-    if (!/\/wikipedia\/commons\//.test(src) || /\.svg/i.test(src) || /logo|flag_of|coat_of_arms|emblem/i.test(src)) return null;
-    return {image:{url, credit:'Photo: Wikimedia Commons', alt:page.title, sourceUrl:href, auto:true}, source:{label:'Wikipedia · ' + page.title, url:href}};
+    if (/\/wikipedia\/commons\//.test(src) && !/\.svg/i.test(src) && !unwanted.test(src)) return wrap(url, page.title);
+    // The lead image is a chart, logo or map: use the first real photo elsewhere in the article.
+    return await articlePhoto(page.title, wrap);
   } catch { return null; }
 }
 
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+// Wikipedia limits bursts, so ask one at a time and wait once if it says "too many requests".
+async function wikiPhotoPolitely(title) {
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    const result = await wikiPhoto(title);
+    if (result !== 'busy') return result;
+    await pause(2000 * (attempt + 1));
+  }
+  return null;
+}
+
 export async function addPhotos(edition) {
-  const cards = Object.entries(edition.sections ?? {}).filter(([id]) => !skipSections.has(id))
-    .flatMap(([, deck]) => Array.isArray(deck) ? deck : deck.cards ?? []).filter(card => card.image == null && card.sources?.length);
+  // News sections try the cited article's photo first. Every card (stocks and market stories too) can fall back
+  // to a Wikimedia Commons photo of its `photo` subject. The market dashboard keeps its chart instead.
+  const decks = Object.entries(edition.sections ?? {}).map(([id, deck]) => [id, Array.isArray(deck) ? deck : deck.cards ?? []]);
+  const cards = decks.flatMap(([id, deck]) => deck.map(card => ({id, card}))).filter(({card}) => card.image == null && card.sources?.length);
   let added = 0;
-  await Promise.all(cards.map(async card => {
+  await Promise.all(cards.filter(({id}) => !skipSections.has(id)).map(async ({card}) => {
     for (const source of card.sources.slice(0, 3)) {
       const image = await photoFor(source);
       if (image) { card.image = image; added += 1; return; }
     }
-    const wiki = await wikiPhoto(card.photo);
-    if (wiki) { card.image = wiki.image; card.sources.push(wiki.source); added += 1; }
   }));
+  for (const {card} of cards) {
+    if (card.image) continue;
+    const wiki = await wikiPhotoPolitely(card.photo);
+    if (wiki) { card.image = wiki.image; card.sources.push(wiki.source); added += 1; }
+    await pause(300);
+  }
   // An image used by two cards is a site-wide default, not a news photo.
   const counts = new Map();
-  for (const card of cards) if (card.image) counts.set(card.image.url, (counts.get(card.image.url) ?? 0) + 1);
-  for (const card of cards) if (card.image && counts.get(card.image.url) > 1) { card.image = null; added -= 1; }
+  for (const {card} of cards) if (card.image) counts.set(card.image.url, (counts.get(card.image.url) ?? 0) + 1);
+  for (const {card} of cards) if (card.image && counts.get(card.image.url) > 1) { card.image = null; added -= 1; }
   return {added, of:cards.length};
 }
 

@@ -434,6 +434,14 @@ export function renderArticle(story) {
   title.tabIndex = -1;
   head.append(title);
   article.append(head);
+  // The crux: the whole story in one line, before any detail.
+  if (story.crux && !isLessonCard(topic, card) && card.kind !== 'dashboard') {
+    const crux = node('div', 'crux');
+    const line = node('p');
+    line.append(richText(story.crux));
+    crux.append(node('span', 'crux-label', 'In short'), line);
+    article.append(crux);
+  }
   if (card.keyNumber?.value) {
     const key = node('div', 'key-number');
     key.append(node('strong', '', card.keyNumber.value), node('span', '', card.keyNumber.label));

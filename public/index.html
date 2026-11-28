@@ -41,33 +41,39 @@
 <main id="app">
   <section class="view" id="view-today" aria-labelledby="today-title" aria-busy="true">
     <div class="today">
-      <div class="hero">
-        <p class="hero-meta"><span id="edition-meta">Loading…</span><span class="app-mark" aria-hidden="true"><span data-icon="sunrise"></span></span></p>
-        <h1 class="large-title" id="today-title">Morning Edition</h1>
-        <p class="note" id="edition-note" role="status"></p>
-      </div>
+      <header class="masthead">
+        <div class="mast-text">
+          <p class="eyebrow" id="greeting">Good morning</p>
+          <h1 class="large-title" id="today-title">Morning Edition</h1>
+          <p class="hero-meta"><span id="edition-meta">Loading…</span></p>
+        </div>
+        <button class="play" id="play" type="button" aria-label="Start reading">
+          <svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle class="ring-track" cx="26" cy="26" r="22"></circle><circle class="ring-fill" id="ring-fill" cx="26" cy="26" r="22" stroke-dasharray="0 139"></circle></svg>
+          <span class="play-disc"><span data-icon="play"></span></span>
+          <small id="play-label">Read all</small>
+        </button>
+      </header>
+      <p class="note" id="edition-note" role="status"></p>
 
-      <aside class="rail" aria-label="Your progress and markets">
-        <section class="card progress-card" aria-labelledby="progress-title">
-          <div class="progress-top">
-            <svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle class="ring-track" cx="26" cy="26" r="22"></circle><circle class="ring-fill" id="ring-fill" cx="26" cy="26" r="22" stroke-dasharray="0 139"></circle></svg>
-            <span class="progress-text"><strong id="progress-title">Loading</strong><span id="progress-sub"></span></span>
-          </div>
-          <div class="topic-bars" id="topic-bars" aria-hidden="true"></div>
-          <button class="button primary" id="resume-inline" type="button"><span id="resume-inline-label">Start reading</span><span data-icon="arrow"></span></button>
-        </section>
-
-        <section id="markets" aria-labelledby="markets-title" hidden>
-          <div class="markets-head"><h2 class="section-title" id="markets-title">Markets</h2><span id="markets-stamp"></span></div>
-          <div class="tiles" id="market-tiles"></div>
-        </section>
-      </aside>
-
-      <section class="top-stories" id="top-stories" aria-labelledby="top-title" hidden>
-        <h2 class="section-title" id="top-title">Today’s top stories</h2>
-        <ol class="top-list" id="top-list"></ol>
+      <section class="brief" id="brief" aria-labelledby="brief-title">
+        <div class="brief-head">
+          <h2 class="section-title" id="brief-title">Today in 5</h2>
+          <span class="brief-meta" id="brief-meta"></span>
+        </div>
+        <ol class="brief-list" id="brief-list"></ol>
+        <button class="button primary brief-go" id="brief-go" type="button"><span id="brief-go-label">Read today in 5</span><span data-icon="arrow"></span></button>
+        <p class="brief-streak" id="brief-streak"></p>
       </section>
 
+      <section id="markets" aria-labelledby="markets-title" hidden>
+        <div class="markets-head"><h2 class="section-title" id="markets-title">Markets</h2><span id="markets-stamp"></span></div>
+        <div class="tiles" id="market-tiles"></div>
+      </section>
+
+      <div class="sections-head">
+        <h2 class="section-title">Every section</h2>
+        <span id="sections-meta"></span>
+      </div>
       <div class="sections" id="sections"></div>
       <p class="today-foot" id="today-foot">Reading progress and your streak are saved on this device.</p>
     </div>
@@ -198,6 +204,7 @@
       </section>
     </div>
     <div class="finish-actions">
+      <button class="button primary" id="finish-more" type="button" hidden>Keep reading the sections</button>
       <button class="button" id="finish-remind" type="button" hidden>Remind me at 10 AM</button>
       <button class="button primary" id="finish-close" type="button">Back to today</button>
     </div>

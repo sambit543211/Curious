@@ -2,7 +2,7 @@
 import { dates, loadEdition, refreshCatalog } from './js/catalog.js';
 import { $, hydrateIcons } from './js/dom.js';
 import { focusEdition, initEditions, renderEditions } from './js/editions.js';
-import { initHome, renderHome, updateHome } from './js/home.js';
+import { brief, initHome, renderHome, updateHome } from './js/home.js';
 import { isProgressKey, loadProgress, rememberTotal, saveProgress } from './js/progress.js';
 import { initReader, openReader } from './js/reader.js';
 import { alertsAvailable, enableAlerts, initSettings } from './js/settings.js';
@@ -91,6 +91,15 @@ function resume(trigger) {
   openReader(trigger, next < 0 ? 0 : next);
 }
 
+// Today in 5 plays as its own short playlist; once it's read, Continue carries on through the sections.
+function readBrief(trigger, index = null) {
+  if (state.loading) return;
+  const playlist = brief().map(item => item.story);
+  const start = index ?? playlist.findIndex(story => !state.read.has(story.key));
+  if (start < 0) return resume(trigger);
+  openReader(trigger, start, playlist);
+}
+
 // The "You're caught up" screen: streak, a missed edition to catch up on, and the alert offer.
 async function onFinish() {
   recordDay(state.edition.date, topKeys(), state.read);
@@ -120,7 +129,7 @@ async function onFinish() {
   $('finish-remind').hidden = !(await alertsAvailable()) || (typeof Notification !== 'undefined' && Notification.permission === 'granted');
 }
 
-initHome({onOpen:openStory, onLatest:() => selectEdition(dates[0])});
+initHome({onOpen:openStory, onBrief:(trigger, index) => readBrief(trigger, index), onLatest:() => selectEdition(dates[0])});
 initReader({onRead:markRead, onFinish, isLatest:() => state.edition?.date === dates[0]});
 initSettings();
 initStocks({onOpen:openStory});
@@ -133,8 +142,14 @@ initViews({onShow:tab => {
   if (tab === 'settings') alertsAvailable();
 }});
 
-$('resume').addEventListener('click', () => resume($('resume')));
-$('resume-inline').addEventListener('click', () => resume($('resume-inline')));
+$('resume').addEventListener('click', () => readBrief($('resume')));
+$('brief-go').addEventListener('click', () => readBrief($('brief-go')));
+$('play').addEventListener('click', () => resume($('play')));
+// The floating Continue button appears only once Today in 5 is out of view (you're down in the sections).
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(([entry]) => document.body.classList.toggle('brief-in-view', entry.isIntersecting))
+    .observe($('brief'));
+}
 $('finish-remind').addEventListener('click', async () => {
   if (await enableAlerts($('reader-announcement'))) $('finish-remind').hidden = true;
 });

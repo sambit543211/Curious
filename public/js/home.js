@@ -1,26 +1,37 @@
-// The Today tab: progress, markets, top stories and every topic.
-import { getDeck, indianDay, sectionIds } from '../edition-format.js';
+// The Today tab, built around one question: what do I need from today, and how much is left?
+// 1. Masthead: the day, and a ring that shows how much of the edition you've read (tap it to continue).
+// 2. Today in 5: the three top stories, the market move and one idea to learn, about five minutes in all.
+// 3. Markets at a glance.
+// 4. Every section as a compact tile: its lead story with a photo; tap "more" to see the rest.
+import { getDeck, indianDay, sectionIds, sourceLink } from '../edition-format.js';
 import { isPosition } from '../investment-rules.js';
 import { topicById, topicName } from '../topics.js';
-import { sourceLink } from '../edition-format.js';
 import { dates } from './catalog.js';
 import { $, icon, node } from './dom.js';
 import { dayMonthLong, formatNumber, istMinutes, istTime, percent, rupees, trend, weekday } from './format.js';
-import { firstUnread, isRead, readCount, state } from './state.js';
-import { minutes, storyMeta, topStories } from './story.js';
+import { isRead, readCount, state } from './state.js';
+import { briefStories, minutes, storyMeta } from './story.js';
 import { marketStamp } from './story-view.js';
 import { streakSummary } from './streak.js';
 
 let handlers;
 export const initHome = options => { handlers = options; };
 const ringLength = 2 * Math.PI * 22;
+const opened = new Set();
+const shortName = topic => topicName(topic).replace('Stock Investing', 'Stocks').replace('Indian Markets', 'Markets');
+export const brief = () => state.edition ? briefStories(state.edition, state.order) : [];
 
 function heroMeta(issue) {
-  const parts = [issue.date === dates[0] ? dayMonthLong(issue.date) : 'From the archive · ' + dayMonthLong(issue.date)];
+  const parts = [issue.date === dates[0] ? dayMonthLong(issue.date) : dayMonthLong(issue.date)];
   const stamp = issue.publishedAt ?? issue.preparedAt;
   if (stamp && Number.isFinite(Date.parse(stamp))) parts.push(istTime(stamp));
   if (issue.publicationMode === 'late') parts.push('Late edition');
   return parts.join(' · ');
+}
+function greeting(issue) {
+  if (issue.date !== dates[0]) return 'From the archive';
+  const minutesNow = istMinutes();
+  return minutesNow < 720 ? 'Good morning' : minutesNow < 1020 ? 'Good afternoon' : 'Good evening';
 }
 
 function note(issue) {
@@ -58,7 +69,7 @@ function markets(issue) {
   }));
 }
 
-// A story's cover: its licensed photo when the writer supplied one, otherwise artwork in the section's colour.
+// A story's cover: its photo when there is one, otherwise artwork in the section's colour.
 export function cover(story, className = 'cover') {
   const art = node('span', className);
   art.style.setProperty('--topic', topicById[story.topic]?.color ?? 'var(--accent)');
@@ -80,35 +91,46 @@ export function cover(story, className = 'cover') {
 const topicPill = topic => {
   const pill = node('span', 'topic-pill');
   pill.style.setProperty('--topic', topicById[topic]?.color ?? 'var(--accent)');
-  pill.append(icon(topic), node('span', '', topicName(topic).replace('Stock Investing', 'Stocks')));
+  pill.append(icon(topic), node('span', '', shortName(topic)));
   return pill;
 };
-
-function topList(issue) {
-  const picks = topStories(issue, state.order);
-  $('top-stories').hidden = !picks.length;
-  $('top-title').textContent = issue.date === indianDay() ? 'Today’s top stories' : 'Top stories';
-  $('top-list').replaceChildren(...picks.map(({story, line}) => {
-    const item = node('li');
-    const button = node('button', 'top-story cover-card');
-    button.type = 'button';
-    button.dataset.key = story.key;
-    const art = cover(story);
-    art.append(topicPill(story.topic));
-    if (story.card.keyNumber?.value) art.append(keyBadge(story.card.keyNumber, 'cover-key'));
-    const meta = node('span', 'top-meta', topicName(story.topic) + ' · ' + storyMeta(story.card).split(' · ')[0]);
-    button.append(art, node('span', 'top-headline', line ?? story.card.headline), meta);
-    button.addEventListener('click', () => handlers.onOpen(button, story.key));
-    item.append(button);
-    return item;
-  }));
-}
-
-// A story's headline figure, shown only when the writer marked one.
 function keyBadge({value, label}, className = 'row-key') {
   const badge = node('span', className);
   badge.append(node('strong', '', value), node('small', '', label));
   return badge;
+}
+
+// Today in 5: the lead as a photo card, then four rows. Each shows why it's here and the story in one line.
+function renderBrief() {
+  const items = brief();
+  $('brief').hidden = !items.length;
+  const playlist = items.map(item => item.story);
+  $('brief-list').replaceChildren(...items.map(({story, line, role}, index) => {
+    const li = node('li');
+    const button = node('button', 'brief-item' + (index === 0 ? ' is-lead' : ''));
+    button.type = 'button';
+    button.dataset.key = story.key;
+    button.style.setProperty('--topic', topicById[story.topic]?.color ?? 'var(--accent)');
+    const mark = node('span', 'brief-num', String(index + 1));
+    const text = node('span', 'brief-text');
+    const kicker = node('span', 'brief-kicker');
+    kicker.append(icon(story.topic), node('span', '', role + ' · ' + shortName(story.topic)));
+    text.append(kicker, node('span', 'brief-headline', story.card.headline));
+    if (line && line !== story.card.headline) text.append(node('span', 'brief-line', line));
+    if (index === 0) {
+      const art = cover(story, 'cover brief-cover');
+      if (story.card.keyNumber?.value) art.append(keyBadge(story.card.keyNumber, 'cover-key'));
+      button.append(art);
+      const body = node('span', 'brief-body');
+      body.append(mark, text);
+      button.append(body);
+    } else {
+      button.append(mark, text, cover(story, 'cover cover-thumb'));
+    }
+    button.addEventListener('click', () => handlers.onBrief(button, index, playlist));
+    li.append(button);
+    return li;
+  }));
 }
 
 function storyRow(story, featured = false) {
@@ -120,10 +142,10 @@ function storyRow(story, featured = false) {
   row.dataset.key = story.key;
   const text = node('span', 'story-text');
   if (pick) {
-    text.append(node('span', 'story-meta', [card.symbol, card.sector, card.slot === 'dip' ? '52-week low' : null, card.weekly ? 'Buy of the week' : null].filter(Boolean).join(' · ')), node('span', 'story-headline', card.headline));
+    text.append(node('span', 'story-meta', [card.symbol, card.sector, card.slot === 'dip' ? '52-week low' : null].filter(Boolean).join(' · ')), node('span', 'story-headline', card.headline));
     const side = node('span', 'pick-side');
     side.append(node('span', 'tag tag-' + card.verdict.toLowerCase(), card.verdict), node('span', '', 'below ' + rupees(Math.round(card.buyBelow))));
-    row.append(text, side);
+    row.append(cover(story, 'cover cover-thumb'), text, side);
   } else {
     text.append(node('span', 'story-headline', card.headline), node('span', 'story-meta', storyMeta(card)));
     if (featured) {
@@ -132,8 +154,7 @@ function storyRow(story, featured = false) {
       row.append(art);
     }
     row.append(text);
-    const photo = !featured && card.image?.url;
-    if (photo) row.append(cover(story, 'cover cover-thumb'));
+    if (!featured && card.image?.url) row.append(cover(story, 'cover cover-thumb'));
     else if (card.keyNumber?.value && !featured) row.append(keyBadge(card.keyNumber));
     row.append(icon('done', 'check'));
   }
@@ -142,8 +163,9 @@ function storyRow(story, featured = false) {
   return item;
 }
 
+// A section tile: header with progress, the lead story (or the first stock picks), and the rest behind "more".
 function topicSection(topic) {
-  const section = node('section', 'topic');
+  const section = node('section', 'topic' + (opened.has(topic) ? ' is-open' : ''));
   section.id = 'topic-' + topic;
   section.dataset.topic = topic;
   section.setAttribute('aria-labelledby', 'heading-' + topic);
@@ -156,94 +178,112 @@ function topicSection(topic) {
   bar.append(node('span'));
   bar.setAttribute('aria-hidden', 'true');
   head.append(title, bar, node('span', 'topic-count'));
-  const stories = state.order.filter(story => story.topic === topic);
+  section.append(head);
+  const stories = state.order.filter(story => story.topic === topic && !(story.card.slot === 'unavailable'));
   const picks = stories.filter(story => isPosition(story.card));
   const rest = stories.filter(story => !picks.includes(story));
-  section.append(head);
-  if (picks.length) {
-    const list = node('ul', 'pick-list');
-    list.append(...picks.map(storyRow));
-    section.append(list);
-  }
+  const shown = picks.length ? 2 : 1;
   const list = node('ol', 'story-list');
-  list.append(...rest.map((story, index) => storyRow(story, index === 0 && !picks.length)));
+  const rows = [...picks.map(story => storyRow(story)), ...rest.map((story, index) => storyRow(story, index === 0 && !picks.length))];
+  rows.forEach((row, index) => { if (index >= shown) row.classList.add('extra'); });
+  list.append(...rows);
   section.append(list);
+  const gaps = state.order.filter(story => story.topic === topic && story.card.slot === 'unavailable').length;
+  if (gaps) section.append(node('p', 'fine topic-gap', gaps === 1 ? 'One stock slot is empty today: nothing met the rules.' : gaps + ' stock slots are empty today: nothing met the rules.'));
+  const hidden = rows.length - shown;
+  if (hidden > 0) {
+    const more = node('button', 'topic-more');
+    more.type = 'button';
+    const label = () => opened.has(topic) ? 'Show less' : hidden + ' more ' + (picks.length ? 'stocks' : hidden === 1 ? 'story' : 'stories');
+    more.append(node('span', '', label()), icon('down'));
+    more.setAttribute('aria-expanded', String(opened.has(topic)));
+    more.addEventListener('click', () => {
+      if (opened.has(topic)) opened.delete(topic); else opened.add(topic);
+      section.classList.toggle('is-open', opened.has(topic));
+      more.setAttribute('aria-expanded', String(opened.has(topic)));
+      more.firstChild.textContent = label();
+    });
+    section.append(more);
+  }
   return section;
+}
+
+// Opens a section (used by the bottom bar) and scrolls to it.
+export function goToSection(topic) {
+  const section = document.getElementById('topic-' + topic);
+  if (!section) return;
+  opened.add(topic);
+  section.classList.add('is-open');
+  const more = section.querySelector('.topic-more');
+  if (more) { more.setAttribute('aria-expanded', 'true'); more.firstChild.textContent = 'Show less'; }
+  section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
 }
 
 export function renderHome() {
   const issue = state.edition;
   const topics = sectionIds(issue);
+  $('greeting').textContent = greeting(issue);
   $('edition-meta').textContent = heroMeta(issue);
   $('today-title').textContent = weekday(issue.date);
   document.title = weekday(issue.date) + ' · Morning Edition';
   note(issue);
+  renderBrief();
   markets(issue);
-  topList(issue);
   $('sections').replaceChildren(...topics.map(topicSection));
-  $('topic-bars').replaceChildren(...topics.map(topic => {
-    const bar = node('span', 'bar');
-    bar.dataset.topic = topic;
-    bar.append(node('span'));
-    return bar;
-  }));
   $('chips').replaceChildren(...topics.map(topic => {
     const chip = node('button', 'chip');
-    chip.append(icon(topic), node('span', '', topicName(topic).replace('Stock Investing', 'Stocks').replace('Indian Markets', 'Markets')));
+    chip.append(icon(topic), node('span', '', shortName(topic)));
     chip.style.setProperty('--topic', topicById[topic]?.color ?? 'var(--accent)');
     chip.type = 'button';
     chip.dataset.topic = topic;
-    chip.addEventListener('click', () => {
-      document.getElementById('topic-' + topic)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
-    });
+    chip.addEventListener('click', () => goToSection(topic));
     return chip;
   }));
   updateHome();
 }
 
-// Refreshes read marks, counts and the Continue button without rebuilding the page.
+// Refreshes read marks, counts, the ring and the Continue button without rebuilding the page.
 export function updateHome() {
   if (!state.edition) return;
   const total = state.order.length;
   const read = readCount();
-  const nextIndex = firstUnread();
-  const next = state.order[nextIndex];
-  const left = minutes(state.order.filter(story => !isRead(story)));
+  const next = state.order.find(story => !isRead(story));
+  const left = state.order.filter(story => !isRead(story));
+  const items = brief();
+  const briefRead = items.filter(item => isRead(item.story)).length;
+  const briefNext = items.find(item => !isRead(item.story));
   const streak = streakSummary(dates).current;
-  const streakText = streak > 1 ? ' · ' + streak + '-day streak' : '';
 
   $('ring-fill').setAttribute('stroke-dasharray', (total ? read / total * ringLength : 0) + ' ' + ringLength);
-  $('progress-title').textContent = !read ? total + ' stories · about ' + minutes(state.order) + ' min' : next ? read + ' of ' + total + ' read' : 'All caught up';
-  $('progress-sub').textContent = !read ? 'Start with the top stories' + streakText : next ? 'About ' + left + ' min left' + streakText : 'Every story read' + streakText;
+  $('play-label').textContent = !read ? 'Read all' : next ? read + '/' + total : 'Done';
+  $('play').setAttribute('aria-label', !read ? 'Read the whole edition: ' + total + ' stories' : next ? 'Continue reading: ' + read + ' of ' + total + ' read' : 'All read. Read again');
+  $('play').disabled = state.loading || !total;
   $('topbar-meta').textContent = read + '/' + total;
 
-  const label = !read ? 'Start reading' : next ? 'Continue · ' + topicName(next.topic).replace('Stock Investing', 'Stocks') : 'All caught up';
-  $('resume-label').textContent = label;
-  $('resume-meta').textContent = next ? next.card.headline : 'Read again from the start';
-  $('resume-inline-label').textContent = !read ? 'Start reading' : next ? 'Continue reading' : 'Read again';
-  $('resume').disabled = state.loading || !total;
-  $('resume-inline').disabled = state.loading || !total;
+  $('brief-meta').textContent = briefRead === items.length && items.length ? 'Done' : briefRead ? briefRead + ' of ' + items.length + ' read' : 'about ' + minutes(items.map(item => item.story)) + ' min';
+  $('brief').classList.toggle('is-done', briefRead === items.length && items.length > 0);
+  $('brief-go-label').textContent = !briefRead ? 'Read today in 5' : briefNext ? 'Continue · ' + (items.length - briefRead) + ' left' : next ? 'Keep reading · ' + shortName(next.topic) : 'All caught up';
+  $('brief-go').disabled = state.loading || !items.length || (!briefNext && !next);
+  $('brief-streak').textContent = streak > 1 ? streak + '-day streak · keep it going' : 'Read today in 5 every day to build a streak';
+  $('sections-meta').textContent = left.length ? left.length + ' to read · about ' + minutes(left) + ' min' : 'All read';
+
+  // The floating Continue button only matters once the brief's own button is off screen.
+  $('resume-label').textContent = briefNext ? 'Continue today in 5' : next ? 'Continue · ' + shortName(next.topic) : 'All caught up';
+  $('resume-meta').textContent = briefNext ? briefNext.story.card.headline : next ? next.card.headline : 'Read again from the start';
+  $('resume').disabled = state.loading || !total || (!briefNext && !next);
 
   for (const row of document.querySelectorAll('[data-key]')) row.classList.toggle('is-read', state.read.has(row.dataset.key));
-  for (const story of document.querySelectorAll('.top-story')) {
-    const meta = story.querySelector('.top-meta');
-    const entry = state.order.find(item => item.key === story.dataset.key);
-    if (!entry) continue;
-    meta.replaceChildren(topicName(entry.topic) + ' · ' + (isRead(entry) ? 'Read' : storyMeta(entry.card).split(' · ')[0]));
-    if (isRead(entry)) meta.append(icon('done', 'check'));
-  }
   for (const topic of sectionIds(state.edition)) {
     const count = readCount(topic);
-    const length = getDeck(state.edition, topic).length;
-    const fill = (length ? count / length * 100 : 0) + '%';
+    const length = getDeck(state.edition, topic).filter(card => card.slot !== 'unavailable').length;
+    const fill = (length ? Math.min(count, length) / length * 100 : 0) + '%';
     const section = document.getElementById('topic-' + topic);
     if (section) {
       section.querySelector('.bar > span').style.setProperty('--fill', fill);
       const counter = section.querySelector('.topic-count');
-      counter.textContent = count === length ? 'All read' : count ? count + ' of ' + length : length + ' stories';
-      counter.classList.toggle('is-done', count === length);
+      counter.textContent = count >= length ? 'All read' : count ? count + ' of ' + length : length + (length === 1 ? ' story' : ' stories');
+      counter.classList.toggle('is-done', count >= length);
     }
-    document.querySelector('#topic-bars [data-topic="' + topic + '"] > span')?.style.setProperty('--fill', fill);
-    document.querySelector('#chips [data-topic="' + topic + '"]')?.classList.toggle('is-done', count === length);
+    document.querySelector('#chips [data-topic="' + topic + '"]')?.classList.toggle('is-done', count >= length);
   }
 }

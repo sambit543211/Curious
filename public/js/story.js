@@ -17,7 +17,9 @@ export function cleanLabel(topic, label) {
 export function readingOrder(issue) {
   return sectionIds(issue).flatMap(topic => {
     const deck = getDeck(issue, topic);
-    return deck.map((card, index) => ({topic, index, total:deck.length, card, key:storyKey(topic, card, deck)}));
+    // The crux: the story in one line, from the writer's `crux` or its Top 3 line.
+    return deck.map((card, index) => ({topic, index, total:deck.length, card, key:storyKey(topic, card, deck),
+      crux:card.crux ?? issue.top3?.find(top => top.cardId === card.id)?.line ?? null}));
   });
 }
 
@@ -80,4 +82,26 @@ export function shareMessage(topic, card) {
     if (card.soWhat) lines.push('', 'Why it matters: ' + firstSentences(card.soWhat, 1));
   }
   return lines.filter((line, index, all) => line || all[index - 1]).join('\n').trim();
+}
+
+// "Today in 5": what a reader needs from the day in about five minutes. The three top stories (to know),
+// the market move (your money) and one psychology idea (learn one thing). Reading all five keeps the streak.
+const opening = text => String(text ?? '').trim().split(/(?<=[.!?])\s+(?=[A-Z0-9"‘“(₹])/)[0] ?? '';
+export function briefStories(issue, order) {
+  const items = topStories(issue, order).map(({story, line}) => ({story, line:line ?? story.crux ?? opening(story.card.summary), role:'Top story'}));
+  const used = new Set(items.map(item => item.story.key));
+  const add = (story, line, role) => {
+    if (!story || used.has(story.key) || items.length >= 5) return;
+    used.add(story.key);
+    items.push({story, line, role});
+  };
+  const market = order.find(story => story.topic === 'markets' && story.card.kind === 'dashboard') ?? order.find(story => story.topic === 'markets');
+  add(market, market?.crux ?? opening(market?.card.summary), 'Your money');
+  const idea = order.find(story => story.topic === 'mind');
+  add(idea, idea?.card.concept ? 'Today’s idea: ' + idea.card.concept : opening(idea?.card.summary), 'Learn one thing');
+  for (const topic of ['tech', 'world', 'india']) {
+    const lead = order.find(story => story.topic === topic && !used.has(story.key));
+    add(lead, lead?.crux ?? opening(lead?.card.summary), 'Also big');
+  }
+  return items;
 }

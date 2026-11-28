@@ -81,6 +81,8 @@ in `public/editions/`. The draft has:
 Every card: `id` (unique, e.g. `"<date>-akvan"`), `rank` (1–5 within its section), `label`, `headline` (12 words or
 fewer), `summary`, `why`, `soWhat`, `take`, `watch` (together 80–170 words; psychology cards use the lesson fields below instead), `terms` (array, may be empty), `image`
 (`null`; GitHub adds the photo, see below), `photo`, and `sources` (`[{label, url}]`, pages you actually opened).
+Also give every card except psychology a `crux`: **the whole story in one plain line** (up to 25 words). It's
+shown first, in an "In short" box, so a reader who stops there still knows what happened and why it matters.
 Optional: `keyNumber` and `chart` (see the writing guide).
 
 Section extras, as in the latest edition:
