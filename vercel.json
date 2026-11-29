@@ -46,7 +46,19 @@
     "remotePatterns": [
       {
         "protocol": "https",
+        "hostname": "about.fb.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "affle.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "api.samsungmobilepress.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "assets.claude.com"
       },
       {
         "protocol": "https",
@@ -78,6 +90,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "cdn.abcotvs.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "cdn.mos.cms.futurecdn.net"
       },
       {
@@ -94,14 +110,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net"
-      },
-      {
-        "protocol": "https",
-        "hostname": "global.unitednations.entermediadb.net"
-      },
-      {
-        "protocol": "https",
         "hostname": "hermes.media.static.aol.com"
       },
       {
@@ -111,10 +119,6 @@
       {
         "protocol": "https",
         "hostname": "im.rediff.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "images-r2.thebrag.com"
       },
       {
         "protocol": "https",
@@ -138,10 +142,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "media.openthemagazine.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "media.springernature.com"
       },
       {
@@ -150,7 +150,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "pequalnp.com"
+        "hostname": "news-images.tvbs.com.tw"
+      },
+      {
+        "protocol": "https",
+        "hostname": "pbs.twimg.com"
       },
       {
         "protocol": "https",
@@ -159,6 +163,10 @@
       {
         "protocol": "https",
         "hostname": "platform.theverge.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "res.cloudinary.com"
       },
       {
         "protocol": "https",
@@ -206,10 +214,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.ltts.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "www.media-marketing.com"
       },
       {
@@ -218,15 +222,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.notebookcheck.net"
-      },
-      {
-        "protocol": "https",
         "hostname": "www.peta.org.uk"
       },
       {
         "protocol": "https",
-        "hostname": "www.pwc.com"
+        "hostname": "www.retailgazette.co.uk"
       },
       {
         "protocol": "https",
@@ -234,7 +234,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.un.org"
+        "hostname": "www.tribuneindia.com"
       },
       {
         "protocol": "https",
