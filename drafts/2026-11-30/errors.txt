@@ -1,0 +1,10 @@
+Publishing 2026-11-30 failed at 10:02 IST. Fix the draft and save it again.
+
+file:///home/runner/work/Curious/Curious/lib/edition-v2.js:410
+  if (problems.length) throw new Error(problems.join('\n'));
+                             ^
+
+Error: 2026-11-30-ipo-calendar: invalid glossary
+2026-11-30-rocket-exit: invalid glossary
+
+Node.js v22.23.5
