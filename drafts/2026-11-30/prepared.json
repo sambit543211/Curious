@@ -1,0 +1,1427 @@
+{
+  "date": "2026-11-30",
+  "dashboard": null,
+  "picks": [
+    {
+      "symbol": "HSCL",
+      "sector": "Chemicals",
+      "kind": "non-financial",
+      "price": 549.25,
+      "quoteDate": "2026-11-27",
+      "dataDate": "2026-09-30",
+      "metrics": {
+        "marketCap": 27714,
+        "divYield": 0.15,
+        "roce5y": 16.2,
+        "de": 0.23,
+        "salesCagr5y": 23,
+        "profitCagr5y": 74,
+        "ocfPositiveYears": 5,
+        "profitYoY": 31.25,
+        "promoterHolding": 52.49,
+        "promoterChange": 0,
+        "eps": 16.94,
+        "peMedian5y": 39.3,
+        "avgDailyValue": 48.76,
+        "high52": 819.5,
+        "low52": 421,
+        "pe": 32.42
+      },
+      "metricSources": {
+        "marketCap": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "divYield": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "roce5y": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "de": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "salesCagr5y": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "profitCagr5y": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "ocfPositiveYears": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "profitYoY": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "promoterHolding": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "promoterChange": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "eps": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "peMedian5y": {
+          "url": "https://www.screener.in/company/HSCL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "avgDailyValue": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "pe": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "price": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "high52": {
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+          "asOf": "2026-11-27"
+        },
+        "low52": {
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+          "asOf": "2026-11-27"
+        }
+      },
+      "sources": [
+        {
+          "label": "Screener.in company pages, 2026-11-28",
+          "url": "https://www.screener.in/"
+        },
+        {
+          "label": "NSE Nifty 500 constituents",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+        },
+        {
+          "label": "Screener.in: Himadri Speciality Chemical Ltd.",
+          "url": "https://www.screener.in/company/HSCL/consolidated/"
+        },
+        {
+          "label": "NSE bhavcopy, 2026-11-27",
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip"
+        },
+        {
+          "label": "NSE adjusted 52-week high/low, 2026-11-27",
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv"
+        }
+      ],
+      "screen": {
+        "roce": true,
+        "debt": true,
+        "sales": true,
+        "profit": true,
+        "cash": true,
+        "valuation": true,
+        "pledge": null,
+        "liquidity": true
+      },
+      "pass": true,
+      "fairValue": 665.74,
+      "buyBelow": 532.59,
+      "verdict": "Wait",
+      "score": 0.635,
+      "group": "pick"
+    },
+    {
+      "symbol": "LTTS",
+      "sector": "Information Technology",
+      "kind": "non-financial",
+      "price": 4227.2,
+      "quoteDate": "2026-11-27",
+      "dataDate": "2026-09-30",
+      "metrics": {
+        "marketCap": 44848,
+        "divYield": 1.37,
+        "roce5y": 30,
+        "de": 0.08,
+        "salesCagr5y": 15,
+        "profitCagr5y": 16,
+        "ocfPositiveYears": 5,
+        "profitYoY": 66.87,
+        "promoterHolding": 73.51,
+        "promoterChange": -0.01,
+        "eps": 131.56,
+        "peMedian5y": 37.1,
+        "avgDailyValue": 40.25,
+        "high52": 4726,
+        "low52": 3010,
+        "pe": 32.13
+      },
+      "metricSources": {
+        "marketCap": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "divYield": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "roce5y": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "de": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "salesCagr5y": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "profitCagr5y": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "ocfPositiveYears": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "profitYoY": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "promoterHolding": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "promoterChange": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "eps": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "peMedian5y": {
+          "url": "https://www.screener.in/company/LTTS/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "avgDailyValue": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "pe": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "price": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "high52": {
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+          "asOf": "2026-11-27"
+        },
+        "low52": {
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+          "asOf": "2026-11-27"
+        }
+      },
+      "sources": [
+        {
+          "label": "Screener.in company pages, 2026-11-28",
+          "url": "https://www.screener.in/"
+        },
+        {
+          "label": "NSE Nifty 500 constituents",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+        },
+        {
+          "label": "Screener.in: L&T Technology Services Ltd.",
+          "url": "https://www.screener.in/company/LTTS/consolidated/"
+        },
+        {
+          "label": "NSE bhavcopy, 2026-11-27",
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip"
+        },
+        {
+          "label": "NSE adjusted 52-week high/low, 2026-11-27",
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv"
+        }
+      ],
+      "screen": {
+        "roce": true,
+        "debt": true,
+        "sales": true,
+        "profit": true,
+        "cash": true,
+        "valuation": true,
+        "pledge": null,
+        "liquidity": true
+      },
+      "pass": true,
+      "fairValue": 4880.88,
+      "buyBelow": 3904.7,
+      "verdict": "Wait",
+      "score": 0.595,
+      "group": "pick"
+    },
+    {
+      "symbol": "EIHOTEL",
+      "sector": "Consumer Services",
+      "kind": "non-financial",
+      "price": 337.75,
+      "quoteDate": "2026-11-27",
+      "dataDate": "2026-09-30",
+      "metrics": {
+        "marketCap": 21122,
+        "divYield": 0.44,
+        "roce5y": 16.2,
+        "de": 0.05,
+        "salesCagr5y": 43,
+        "profitCagr5y": 32,
+        "ocfPositiveYears": 4,
+        "profitYoY": 20.51,
+        "promoterHolding": 32.85,
+        "promoterChange": 0,
+        "eps": 12.06,
+        "peMedian5y": 34.8,
+        "avgDailyValue": 33.06,
+        "high52": 391.9,
+        "low52": 271.15,
+        "pe": 28.01
+      },
+      "metricSources": {
+        "marketCap": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "divYield": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "roce5y": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "de": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "salesCagr5y": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "profitCagr5y": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "ocfPositiveYears": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "profitYoY": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "promoterHolding": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "promoterChange": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "eps": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "peMedian5y": {
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+          "asOf": "2026-11-28"
+        },
+        "avgDailyValue": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "pe": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "price": {
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+          "asOf": "2026-11-27"
+        },
+        "high52": {
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+          "asOf": "2026-11-27"
+        },
+        "low52": {
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+          "asOf": "2026-11-27"
+        }
+      },
+      "sources": [
+        {
+          "label": "Screener.in company pages, 2026-11-28",
+          "url": "https://www.screener.in/"
+        },
+        {
+          "label": "NSE Nifty 500 constituents",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+        },
+        {
+          "label": "Screener.in: EIH Ltd.",
+          "url": "https://www.screener.in/company/EIHOTEL/consolidated/"
+        },
+        {
+          "label": "NSE bhavcopy, 2026-11-27",
+          "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip"
+        },
+        {
+          "label": "NSE adjusted 52-week high/low, 2026-11-27",
+          "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv"
+        }
+      ],
+      "screen": {
+        "roce": true,
+        "debt": true,
+        "sales": true,
+        "profit": true,
+        "cash": true,
+        "valuation": true,
+        "pledge": null,
+        "liquidity": true
+      },
+      "pass": true,
+      "fairValue": 419.69,
+      "buyBelow": 335.75,
+      "verdict": "Wait",
+      "score": 0.587,
+      "group": "pick"
+    }
+  ],
+  "facts": [
+    {
+      "value": 549.25,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 27714,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 0.15,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 16.2,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 0.23,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 23,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 74,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 5,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 31.25,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 52.49,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 0,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 16.94,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 39.3,
+      "url": "https://www.screener.in/company/HSCL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 48.76,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 819.5,
+      "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 421,
+      "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 32.42,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 4227.2,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 44848,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 1.37,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 30,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 0.08,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 15,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 16,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 5,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 66.87,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 73.51,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": -0.01,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 131.56,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 37.1,
+      "url": "https://www.screener.in/company/LTTS/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 40.25,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 4726,
+      "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 3010,
+      "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 32.13,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 337.75,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 21122,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 0.44,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 16.2,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 0.05,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 43,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 32,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 4,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 20.51,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 32.85,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 0,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 12.06,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 34.8,
+      "url": "https://www.screener.in/company/EIHOTEL/consolidated/",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 33.06,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 391.9,
+      "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 271.15,
+      "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 28.01,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 7570,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 7570,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 1538.1,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 31020,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 519,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 36.96,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 13120,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 222.78,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 3828.1,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 7090.5,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 113.15,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 419.05,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    },
+    {
+      "value": 0,
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+      "asOf": "2026-11-20"
+    }
+  ],
+  "selection": {
+    "dips": [],
+    "picks": [
+      "HSCL",
+      "LTTS",
+      "EIHOTEL"
+    ],
+    "counts": {
+      "universe": 493,
+      "verified": 493,
+      "passed": 67,
+      "buyOrWait": 59,
+      "heldBack": 37,
+      "dipEligible": 0
+    },
+    "shortfall": {
+      "dip": "Only 0 of 493 verified stocks met the quality screen and the 52-week-low rules on the latest session.",
+      "pick": null
+    },
+    "session": "2026-11-27",
+    "fundamentalsDate": "2026-11-28",
+    "missingFromNse": []
+  },
+  "watchlist": {
+    "dataDate": "2026-11-20",
+    "entries": [
+      {
+        "symbol": "POLYCAB",
+        "pickDate": "2026-11-18",
+        "status": "Active",
+        "price": 7570,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "POLYCAB",
+        "pickDate": "2026-11-19",
+        "status": "Active",
+        "price": 7570,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "INDIAMART",
+        "pickDate": "2026-11-20",
+        "status": "Active",
+        "price": 1538.1,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "PAGEIND",
+        "pickDate": "2026-11-20",
+        "status": "Active",
+        "price": 31020,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "KPITTECH",
+        "pickDate": "2026-11-20",
+        "status": "Active",
+        "price": 519,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "SUZLON",
+        "pickDate": "2026-11-20",
+        "status": "Active",
+        "price": 36.96,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "DIXON",
+        "pickDate": "2026-11-20",
+        "status": "Active",
+        "price": 13120,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "BLS",
+        "pickDate": "2026-11-21",
+        "status": "Active",
+        "price": 222.78,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "KEI",
+        "pickDate": "2026-11-21",
+        "status": "Active",
+        "price": 3828.1,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "GILLETTE",
+        "pickDate": "2026-11-21",
+        "status": "Active",
+        "price": 7090.5,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "IEX",
+        "pickDate": "2026-11-21",
+        "status": "Active",
+        "price": 113.15,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      },
+      {
+        "symbol": "HINDCOPPER",
+        "pickDate": "2026-11-21",
+        "status": "Active",
+        "price": 419.05,
+        "weekly": 0,
+        "reason": "NSE close at or below buy-below price"
+      }
+    ],
+    "picks": [
+      {
+        "date": "2026-11-18",
+        "symbol": "POLYCAB",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-18",
+        "symbol": "CAMS",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-18",
+        "symbol": "ECLERX",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-19",
+        "symbol": "POLYCAB",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-19",
+        "symbol": "CAMS",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-19",
+        "symbol": "ECLERX",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-20",
+        "symbol": "INDIAMART",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-20",
+        "symbol": "PAGEIND",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-20",
+        "symbol": "KPITTECH",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-20",
+        "symbol": "SUZLON",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-20",
+        "symbol": "DIXON",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-21",
+        "symbol": "BLS",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-21",
+        "symbol": "KEI",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-21",
+        "symbol": "GILLETTE",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-21",
+        "symbol": "IEX",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-21",
+        "symbol": "HINDCOPPER",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-22",
+        "symbol": "JUBLINGREA",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-22",
+        "symbol": "KSB",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-22",
+        "symbol": "LTM",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-22",
+        "symbol": "TRENT",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-22",
+        "symbol": "HINDZINC",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-23",
+        "symbol": "BSE",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-23",
+        "symbol": "POWERINDIA",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-23",
+        "symbol": "ABBOTINDIA",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-24",
+        "symbol": "APLAPOLLO",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-24",
+        "symbol": "DMART",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-24",
+        "symbol": "CRISIL",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-24",
+        "symbol": "VBL",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-24",
+        "symbol": "NATIONALUM",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-25",
+        "symbol": "SARDAEN",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-25",
+        "symbol": "TARIL",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-25",
+        "symbol": "PIDILITIND",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-25",
+        "symbol": "CHENNPETRO",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-26",
+        "symbol": "NATIONALUM",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-26",
+        "symbol": "CHENNPETRO",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-26",
+        "symbol": "OLECTRA",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-27",
+        "symbol": "COFORGE",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-27",
+        "symbol": "SOLARINDS",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-27",
+        "symbol": "TRITURBINE",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-28",
+        "symbol": "NATIONALUM",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-28",
+        "symbol": "ELGIEQUIP",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-28",
+        "symbol": "COFORGE",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-29",
+        "symbol": "HBLENGINE",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-29",
+        "symbol": "AFFLE",
+        "status": "Active"
+      },
+      {
+        "date": "2026-11-29",
+        "symbol": "HAVELLS",
+        "status": "Active"
+      }
+    ]
+  },
+  "recentConcepts": [
+    "Learning science",
+    "Choice psychology",
+    "Habits",
+    "Evolutionary biology",
+    "Evolutionary genetics",
+    "Decision psychology · 2015",
+    "Group behaviour · 2010",
+    "Work psychology · 2026",
+    "Evolution · 2022",
+    "Evolution · 2018",
+    "Human behaviour · 2026",
+    "Memory · 2015",
+    "Judgment · 1994",
+    "Human evolution · 2022",
+    "Evolution · 2021",
+    "Diffusion of responsibility",
+    "Endowment effect",
+    "Cognitive dissonance",
+    "Mobile internet restriction and attention",
+    "Chatbot attachment and voluntary use",
+    "Conformity under unanimous pressure",
+    "Obedience and delegated responsibility",
+    "Leading questions and reconstructive memory",
+    "Conversational persuasion and personalisation evidence",
+    "Universal human identity and cross-group cooperation",
+    "Peak-end rule",
+    "Foot-in-the-door technique",
+    "Intrinsic respect for rules",
+    "Pratfall effect",
+    "High-quality listening through follow-up questions",
+    "Implementation intentions",
+    "Sunk-cost effect",
+    "False-consensus effect",
+    "Immersive nature relaxation and subjective versus objective sleep",
+    "Relationship-focused gratitude content",
+    "Barnum or Forer personal-validation effect",
+    "Time pressure and helping behaviour",
+    "Spotlight effect",
+    "Boredom and social behaviour: registered-report null effects",
+    "Personalised social-media nudges and mixed well-being outcomes",
+    "Automatic reading and Stroop interference",
+    "Gain-loss framing in risky choice",
+    "Misattribution of physiological arousal",
+    "Sleep retention versus subsequent encoding",
+    "Smartphone time caps and post-intervention rebound",
+    "The IKEA effect",
+    "The planning fallacy",
+    "The illusion of transparency",
+    "Self-compassion",
+    "Reading subgroup results",
+    "Mere exposure",
+    "Overjustification",
+    "The illusory truth effect",
+    "Assisted performance versus independent learning",
+    "Learning to supervise AI-written code",
+    "The halo effect",
+    "Choice overload",
+    "The door-in-the-face technique",
+    "Anxiety-driven precrastination",
+    "Sycophancy in personal advice",
+    "Anchoring from arbitrary numbers",
+    "Change blindness across an interruption",
+    "Skill and self-assessment calibration",
+    "Music before learning and memory specificity",
+    "Peer experiences and the liking gap",
+    "The decoy effect",
+    "Present bias and immediate rewards",
+    "The self-reference effect",
+    "Awe and everyday attention",
+    "Nostalgia and self-humanity",
+    "The default effect",
+    "The illusion of control",
+    "The identifiable victim effect",
+    "Beliefs about solitude",
+    "Stress, time pressure and decision quality",
+    "Learning science",
+    "Metacognition",
+    "Social behaviour",
+    "Evolutionary biology",
+    "Natural selection"
+  ],
+  "trending": {
+    "checkedAt": "2026-11-30T04:15:31.103Z",
+    "source": "Google News (India edition) top headlines",
+    "items": [
+      {
+        "id": "india1",
+        "feed": "India",
+        "rank": 1,
+        "title": "Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation",
+        "source": "The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWVFxVXgyRTh0bDhIbW1DaV9jcURLaFNMQ1o2Sk9oS0Zsa1hJdUdvQmFqVENNODZhYnJ6UkJVREoyVE9nMzg1R0t4NVdhSUNIU0ttRllhcUtLVzJlUXVSREg0dEtYaUI2bGt6Q0I2OUZYSFAzSHJFWEkzZUtoUENUMzFKOEJNTm5uR1FScG9QVi1fVjkxRkFDX2RsbWVJUWxiZXJkVHVJeE9Ra2tlNGduOUR2LTM4eDhlOFVkZmd6WmJRUV83aWNxd2g0YWNSUdIB1AFBVV95cUxNQ3ZZNWNfelZDMTBxQWEtUU1CdlE4RGVyQ1NSUXU0VkVsQUJ1aTVsNnZnVjdlMGhnT0RkVlltRUY4ek5iU18zS2lZMjRpNUd0NFlPcVNoNGxtSk9MTVYzM3BVbUlFWkZkTnRmd2JoX0RBbGZad19FeWNoaVlYeWxpZW1KM1l5S3Rtai10Umx2TlBLYllwUDByVXQ2S0xiam1rajRZMko3NlJnT3gxX05fVnZtSXR2T3FmV2pTQ0l1eFB1VjZ1THI1N0ZDSktEc0dwbjZJZg?oc=5",
+        "published": "Mon, 30 Nov 2026 04:02:43 GMT",
+        "related": 5
+      },
+      {
+        "id": "india2",
+        "feed": "India",
+        "rank": 2,
+        "title": "Stalin says no change in DMK’s delimitation stance after meet with INDIA bloc leaders",
+        "source": "The News Minute",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHBMc0Y4a19CTE9xaVNRMm1OR0dwcTFzMGh2eVMzMlk1WDAzcUlwZEdRRlFTTlpGVXp3MFRRSUlwVk9QN25xN2hvdG9MYmZ4c3hwWW9ZMHJXYWc1b1hSTEc5dHdYUGVwTmZfb1dlSHBRbzZaZTFtVzctRy05ajNESlVkRWtubVNKa1NiTml4OW51ZC1MU1dOWGNsQTBoaklYLTNHX0dGdWN2MFQwV3EzdmhhT1BDYWxyU0FJ?oc=5",
+        "published": "Sun, 29 Nov 2026 13:17:04 GMT",
+        "related": 5
+      },
+      {
+        "id": "india3",
+        "feed": "India",
+        "rank": 3,
+        "title": "I was caught between Supreme Court and temple in deepam row, Madurai Collector tells Supreme Court",
+        "source": "The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYUg5UzVGZHJOX2RXdnBGb1FabXFCS0RabmxDcDFsNzBqRTc0R2V5aVlCcXpVRzVBaDVWc3FSSVlWUFEzYmdKOEpTTDhQZ1FZX2dZYnpfSVdLMDNaME9CQW91T21XeklINWZ4RVFwQ2ItUU1KQzdGbXlzckYwQnpQd2E2elRIeGQ2UmhjaXBIQXpPX0FSWU55YjRYQUtpQllmS2lTYWs2eDY2TnFGNWpYWXlteS00TTdhaVRoTFRWblduY2pUdVdVLVFVZllwZ2FQSkxsMERSZmNlcjBCOGV4c0l5Slo4Qk9CREVaTtIB8wFBVV95cUxOVkhESlRadXBJMjVid3l6R2ZqUjlfckpFTjA4aE1CeEhEamM4UHRSdW5uTWZlZVFHRlhXR0RNUnhSNWdWVVVOSXZIYnptTHZ1TUhNdEZ2Z0hlNzlwNkFVOEE1ZWx5RWFPalNnaG44NEstcl9VMWo5TGVMbk1rUTFHb1lDcnR6R1JJUExDNnJ2YktvV3I2dHJPSmdVLW9meGpYWDYwQ2FsWGJER2VWLUUzTHRRTlo1bG1feTZCVl9taGZRMlVaQjcyVXpwR0xsVk02Q2xYbUlhWHQ4eGFOM0ZBVE9ZOFJmeW1jS3hJbk82Rl9aRkE?oc=5",
+        "published": "Sun, 29 Nov 2026 17:10:46 GMT",
+        "related": 5
+      },
+      {
+        "id": "india4",
+        "feed": "India",
+        "rank": 4,
+        "title": "India’s economy is good; I'm a big Modi fan: Trump",
+        "source": "The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ0FlaE9DbF9JYjZoUzg3UEdqbjVtLUExd3RKcmxLaHlXaG9zLWFxSUNHenV5NG1IN3RQeUN2c1M4NXZqOWMwTzRkQ3RFRnM0MXZQSVFHSmtJSl95N2VFNGdyTTltcTIzd1V3dTZMeUh2c3hCM2tOYWtfX0JLLS1YOG5lenFKOVF2OXFLekFjc1VzemFaV05SeE1LN3AzRGhDQWo5aGhaV2U?oc=5",
+        "published": "Sun, 29 Nov 2026 23:30:18 GMT",
+        "related": 5
+      },
+      {
+        "id": "india5",
+        "feed": "India",
+        "rank": 5,
+        "title": "Special Parliament Session: Kakoli Dastidar Issues Whip To 27 TMC MPs As Abhishek Banerjee Seeks To Bar 20",
+        "source": "News18",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM3dlVHQ0bHZfRVltdnBXZnNOUzhlREVnb2xVWS1aSUJ2bldSb011MkhuMDlIOWNtRzdERWxaQUZrZVVhVlhESFRrb3hvN1NZUTFVYmh6TUhYd0NsV3dqOHpiT180ZW5iWnowbkV6TENKdUNJRTFGdDlvYUE2dDBzS2hiVFBrOEhFa2RVQjJjSjJWZk16V242dkN4Y0Z5SzhLVm1CTDU5d3VYbVctN2lvd0tFNXhKbGRjbWZWcWZYLTFWdTkyS2VzM0NYQm1Ebkt4UFB5aFhzN1IzazVyaUVnMm1KWGJjSlhQZ09fUnJlTEtzWkplcjZiQzFVNDlGQURldnJSdFl2NlZsUDNy0gGSAkFVX3lxTFBQQVhDN1J2dGFkOWw1NVJwWTdza2lBYmpQQnFuNXlqRFZ3NGZWMjZ4LU1HOU11UmpLTExDcVotREI2dnBYUlJEMzJ4c0NKcXg1MVBaYW9NcTVKYjZLeDVXUmJQNU9qN0JfZlRrVEtqbEFjNk9neXNCTEh0Z1ZzZ1d1VGFWVVJQMXZPcG9nTTRHYjJfT2FHb3d3NjNCanE4cmdxUGRnU2pUMmw3M01jV1lXZ2NiejFLMnZIeEo4WUQ3WG9adHp6WEhYckRHNGhMX1NzOEJYOV9XcWt0T21YT1BpSjF0S2tnLXdZTElwWkZvVnNRTVJUZENGZU5zcV93b1FFOXYwV3RUR3gwTzNNb3FOQlE?oc=5",
+        "published": "Sun, 29 Nov 2026 17:08:24 GMT",
+        "related": 5
+      },
+      {
+        "id": "world1",
+        "feed": "World",
+        "rank": 1,
+        "title": "Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader",
+        "source": "The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGhfVHJfRWVQamF4RWQ2MHJLd0FpMmdvUEpKRk9zNUtlSEVQNlYxeUJsWnBnYW41WlF1NEkyUUN2YTVweVNFOG5CZDJxYmluNTY4U2VXLUw4dERHNXJLVVBkYk10NWVha01rZlYtU1MyMlhnT04td1l0V2FhTUNPRzl0UlFNNjZtbEFScGVHbTh2UDM3WUJscnJzUTVNWGFMQTVwbjBRZzk4Zl9SZHZyekEyVmZXbENSbWdrX0NZaHQ1cERCNDctSWFlaFhlbFhmYzdGMVVEbzJGaVNORDVsNUpDS0hvYk9jZ1E?oc=5",
+        "published": "Sun, 29 Nov 2026 23:00:00 GMT",
+        "related": 5
+      },
+      {
+        "id": "world2",
+        "feed": "World",
+        "rank": 2,
+        "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+        "source": "Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGNOLWx2LUlQR2NrdUI3Nl9xRjAyUUJJSy1vUVAxZmszd2hXQktOYmFHRnpsc01wX2liQkRPcFFSUEplSXk0c2RFVTJBZnR5UkRiSXJFQTJOeGF3LUllWkpRaVdFem1WdDdydE9NWmp5R0RraDNWei02ek1Zc2ZXbXVkNHNiaWhuSzdrQ1NhekQyN2owWi1FN19kdWtUQ0d5ZVE4Q3EtYWJUR1IyZjdDbEhDYWbSAboBQVVfeXFMUDN6WVZCcHBGeldxMUtJalN3N09iMlFZcUlfQ0RsVDhWa3NiVUktdWQ2WGlJUGtYTU5PbHNfWUEyOTBiSGR0c01XdnI4UlFXR242djJiRWxHOEdwTjBVdEJSbUd1V1JCU2t4SmwyckVBb3pVWGtXSHhUWkJWNUN6dkhuaWl1M2UwRXhyQ3BpM0xGeFV3QkRKT1dEUXVZQ28taG1KcG80YlVRZURhcEZDdi1XdVhaNjlKdXhn?oc=5",
+        "published": "Mon, 30 Nov 2026 00:07:59 GMT",
+        "related": 5
+      },
+      {
+        "id": "world3",
+        "feed": "World",
+        "rank": 3,
+        "title": "\"Patently False\": SpaceX Denies Report Of Iran Using Starlink Against US",
+        "source": "NDTV",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONGhyaTFneUtDcGxnaW1GSnp0ZFltWWppVWRVNlNnUGl4S09qa3lsZUY4RE1LZFpval9NbVpIRmJzbU1jTnVZMVh2cDZ2WC0zNlhHZG82RjlEOHp2ZmlFdFE4SzVoRFVJM2pyUHV0bVdBRjNDbDM5aEEwczZaTEx6anBlM3JWa3ViXzFTc05lZGZOeEpibDE0blp0cm93WkpicW85a3ptZ2dvY3hDck1n0gG3AUFVX3lxTE1tRTlQbnA1WXpmQm11eWxyNmQzSGJTVDdjcDltTE9FdWNHTmlHem91Tk9YZENfaGZoQTdDTWtHVkF2cU9odjdCS0Y0XzQzaWVnc2tfOGlmR2RfMHNfaERRZlAyV2xnelhHSl8zTGI2UGJNc3paX2VZQzVsODZwUGFEZmF4MFdUWk1TN3BYZzNpeUJFbVEyZ1pmNF9oaTljYzBfVUlQRWFOVU40bFYxazloaXRpRFZoMA?oc=5",
+        "published": "Sun, 29 Nov 2026 18:52:36 GMT",
+        "related": 5
+      },
+      {
+        "id": "world4",
+        "feed": "World",
+        "rank": 4,
+        "title": "Iran says UN nuclear watchdog must condemn strikes before inspections",
+        "source": "Al Arabiya English",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3VGdFB3UUtiMmxnZDU1THdfMXhKRTJGZnozZ1kyd2tYUC1tUEhZcXhhRzJ3UVlTSnNBX2pEajY3Y2JzTG95eGFuRWs0U3VCOFp0SFhuNno2c1JLeVpMVXFFc0g2b0FWNHJ6NDZrNXh4Y05fbnUtUkFkNjVZUllfZXhzUXhwMHY1SlEwVzNJb3lQVE9EVVZWM3VwNnU2WWlzQ2w1S0tZcGxMZjNBM0lwcG1IdkFxT05pMnpsdWNfOGYzZ0VHT2fSAcsBQVVfeXFMTXRHdHJYSmtPOERIUDZuQ3BtS3JuOW1DbUV4azFFcDlJUDFFczcxNFJoZ1UyNkYyQl8yVzBObjBuQkN5TUxRVE9menVDZG1nN2ZsYVhwWEptMHdGV2s0VXNiazVXanAzNlVpZ2FiWF8xcWFtUWVPM2RLZWR6bmdPZlpaM1ZCUVBOcERJNHlycF9nTEpNOGl2bDNDc3JCNUZET0xfNkR4VkJhRTExeGxtUW9uVGo1OEJlR041bGdFWVR4WVdvbU5hVEJDVzQ?oc=5",
+        "published": "Sun, 29 Nov 2026 12:36:05 GMT",
+        "related": 5
+      },
+      {
+        "id": "world5",
+        "feed": "World",
+        "rank": 5,
+        "title": "Eisenkot, Netanyahu unity government talks hit roadblock over 'substantial policy differences': Report | World News",
+        "source": "Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY1RFQzBTMy1naEluTjgybExTSHJsME8wUjBKZnhiRW93Tlg2RlFLOVA3UmxMN2ZsS0FlOGhTc1pJTi12dHR5aHYtYTdMRTRzVlVSSnZwSkJvSHV4RG5XNm45enZXTlNQWks4OEVuSEhNeUJTenUyREFsRDViVDkzTnJnTV9BRndWRkNPaXdpTEE2V3ppMEdwQWJaZmFLTlVWNHZDSEd4NnFIRmppVWJ5OVN1cDdUdG1hOXU5dmlQdDV5NnZ4UDY5clRvOFFlY2lXRXhwM3ZPTVlfMFd5TlRwdzVnT1c1U3BPbTJMNk1UTWlBWlU?oc=5",
+        "published": "Sun, 29 Nov 2026 15:27:53 GMT",
+        "related": 5
+      },
+      {
+        "id": "business1",
+        "feed": "Business",
+        "rank": 1,
+        "title": "Pre-market action: Here's the trade setup for today's session",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGt4WDc0T2RLNEg2T0RQeDM3T21IVWhxa3cxLU5DQzZBVmJMVHN1cEZMVkJyNXQ5TzdLd2FZLXlBR3lFSXFKellxZ1lsUnhCOXFTR0FhNnJ4bW91WWMtVkRWeTBpcGZfWVdZQlVYbWlJc0tmNUk4OVg1VFlsNWdwR29MWTQwZjdwTTlwcDJkVldLYmpFckdBT0FhQ3JtbjNzVV9Qa0NYR09BU3lnTHpWN3BOeE9tSmlicm9UNENQbkcxV2k0ZDVKbFQ4bXHSAdIBQVVfeXFMUGcxMnRqQm1jN2RaX1gtVkZMM0ZNUFYyX0VtU29iNWotUmFaeUdsM3k3QTcyRkJxRGJ1bjE0N0xSSVN1cUNZVGxVQi1wVXB5VW5ybjRFdkdQWFdna0hrZ1JQMHoxeG1XQ1ZET3NLRktPZmVGaW9yVE8zSEN0WngtVjd1V2JaTWpfVmdJdjhjRWM4RjVmM3J6TTV0OWNFc09CcHFXTWJSQU9RWkItUDNtN1QtTnMybHNGWnRldVJrYlkwanJ5d2RnU01JeV9YRHl6Nm93?oc=5",
+        "published": "Mon, 30 Nov 2026 00:30:00 GMT",
+        "related": 5
+      },
+      {
+        "id": "business2",
+        "feed": "Business",
+        "rank": 2,
+        "title": "Tata Trusts vs. Tata Sons: Thirteen Senior Advocates, four law firms battle it out in Bombay High Court",
+        "source": "Bar and Bench",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd092VlZfZjAwdnB6Y19oUzJVanlaZFRsWGkxd2tLSUN5VW5YOHBReFIyeTBwUXB5cGRDTUNNS3J3bTRFTlhobFN1UUsxa0ZPZXprcnFUaUNMQUZQQkJHRzJHejl2eTVLWGNRbExOZ2NHSFdvMlBGM2lCM043cWx6ZXRaQnRYYjZLMU01ZVAwWUxFM3psZHpmTmhaUWg1a3ptV0tLVzRfenltdjRZS1NOSzhoLUJ6clhVWHNmTF9RVkdfeWtYSUIxM0hqYjJ0NXg1WFHSAd8BQVVfeXFMTzVwWDl4T013V19xakFPYTk2czFmRzFydWNqM2Q4VlUwbkduRjhfSWdyRE82VXFBYWQyX2NTc3Z4QVptRDFvUUJJQjVtQi1UYmo3X2JHZ2RMXy1BZXpienZIY3psZklybUJ3M1hiY0ZEVWVPNHRZLTR1Sm5Vc2hzdWpmZXRxekZOd2hxWE5kYk5TV0g3SFpLRDFXcm9vR2FvVFJqUlBhRlNjcElFRURMcVJYbHBMbnR6N3BMc2RfYTNmRFdPb1VDc2RYN1d6bU9PTXVuUHZwU3FVLWMxYVB1MA?oc=5",
+        "published": "Sun, 29 Nov 2026 12:19:32 GMT",
+        "related": 5
+      },
+      {
+        "id": "business3",
+        "feed": "Business",
+        "rank": 3,
+        "title": "SP Group asks Tata Sons for ₹25,000-crore buyback",
+        "source": "The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRXZBY0c4WFFlQVpuS2o0cERoV0dlNC1hR1ZNMzQxcnRlSjg1MkIwMnc3TWVzb1k4cjNPX3hna19NcGpKZ2ctd3o1WmpaSnJaYi10Q0pqZ3dPVndKSkY3THhRZXBrTUhmc1JhU3hCR1QxNzdTU295Q19rRFJmU1lTQjM5UmVDZ1JZanQyb2VSYVQ2YTE2TjFJYnBBZlpLeDhwbGJkTWVpejBwbnh5ZVp30gG2AUFVX3lxTE91UDRESXljalhDUWgyRDlOZTIwZHBrUERqQnpsbVJRQnpFMTdNbGtiWm5tZzNOZ01GOWRuUUZjTGZpY2Q0U2FXQ2o5WlZKNUVoMUtzZUk5MGNBY1dlX05MbFFmSEtSVFRRMGVMVlNmbkd3U1RyR3hOdnN3TVc3OGkzcmNfbzNjZEtHUW42TF9ucWZFbEZxYUpfRkpQcHNwQU1vblNBZTRrMXQ5aW12Nno0SDFhOExn?oc=5",
+        "published": "Sun, 29 Nov 2026 17:22:43 GMT",
+        "related": 5
+      },
+      {
+        "id": "business4",
+        "feed": "Business",
+        "rank": 4,
+        "title": "Elon Musk’s rumours about AI lab cracking RSA-2048 remain unproven",
+        "source": "Ticker News",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHlfaVMzd2s4Wmtydl9EbVA5TXRlS1NmdlBvdUtYWENQWm12b3dpMVVHNnhmOGlvU01ueVdXNlJET25EY2hBWHFXMV9jRlh3ZnFhSmowLXVibzlyTFFaSnpqLVQ3R21YUUVOQ1Y2eGxUR0QzSTdTV3p5LUpuRk1qeG1jRmoyajdVOHlPVGo3ZlJVdw?oc=5",
+        "published": "Sun, 29 Nov 2026 22:45:50 GMT",
+        "related": 5
+      },
+      {
+        "id": "business5",
+        "feed": "Business",
+        "rank": 5,
+        "title": "Tata Steel-APL Apollo: Reading Between The Deal Lines",
+        "source": "BusinessLine",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT1JSYkp5Y0h1a19vX2MwVkdnb2pURTcweW5IVlQtblNPVzFaaVQyQkpCVkYzbGJ6c2YtS1h1aFJJMlVZR3hzSWFpdlUxejZmd2RsbEc4czU3dlNzbXVsbDU3WkFIVFRCV3U3SnV4RjRNMGJ0Ukh2NktqY3hRVDdqdG5xYzc2X3YyLWJCbkpKcFpTd09nTjRmQkM5eWRvMVJ0OW95WXQzRWtaaUFyR0x0Wi1vdU51SENka1E4Wk1QYmpCa1N4M3lwOFVzTnFtYVlwanRkZE5aaXNDZDFCNmp4SUtieWRvaTDSAe4BQVVfeXFMTm8ybWU5ZUllSVI1N0pEV1g3WXB6RG9jeldvVW5qblBySzNfSFEtcGlDY0ZDRnR5R0JZWXZrUUJNd3ZZYzZMY2ZuQVlNcTItVWNPTlNJSmEzeE9BWU1ObGZNc2NtaHpVOXlLeDhXNHU0bEZ4TE1oYUFGa0xNNWRGSkRub25ZWlNibk9MWlVJYmxBTWZyMTNfcXBFV2lTMndpRXN5N0ZwUE5xQ1d5QWFZcEFhZVVtVlM5VVVTUVg1amtGQTJYX0VqSlZ2eHdVaHJ4ZUNtVHUyOWczSWVCSUI3WEZsOGZwMldLZEt5dmdrUQ?oc=5",
+        "published": "Sat, 28 Nov 2026 16:27:17 GMT",
+        "related": 5
+      },
+      {
+        "id": "tech1",
+        "feed": "Technology",
+        "rank": 1,
+        "title": "Today’s NYT Wordle Hints, Answer and Help for Monday, Nov. 30, #1990",
+        "source": "CNET",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUndjRVhTVVZtXzBoWENtX2VJTm10NDBFTDhnMUVpSlFoZEdGLUVzUXBnTmtCOGpnU1MxU2lvbHVIQm12dkRKaVRHWm9aRE5VMXkxOTdzbEZGUUdwdVFtcjdxUE04NzdNX1NnOUlzajc5UVN0UDBpVEpSRHY2ejBYVXdwZUJuM0VHNVNnSA?oc=5",
+        "published": "Sun, 29 Nov 2026 21:00:04 GMT",
+        "related": 5
+      },
+      {
+        "id": "tech2",
+        "feed": "Technology",
+        "rank": 2,
+        "title": "Gaming sound without the extra spend",
+        "source": "The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc3NYT3oyLUZucWNjVVJIY2pKYWhuSmw4dzROel9pNWJMZkVmZl8ydVZETlhKLUcwcjVKVzlIZ3dUclN2T1lJU2s1NTJLclptNEotWmN3cmNjUS0yc2ZZMjZ0UmFMejJndVd1YjZObmwwNDlfdjRfTWd2ZTdVb081RmlOWW9FRzVoelJiZDg4cjZkMUMzRi1GdTRn0gGgAUFVX3lxTFAyVURWYkNLVjZUVFAzcExtT1gxRS1UWmJnNnU0V3FaZVZ2Z2ZNamxkOVhOcHVhbnJ3N2JwNTE3NXBtRi12U2dPY2ZDc0xIX0ljdy1oWlF3YWJjZmw2R0VCOTNab3JZRXhxMWg5d1NXU3FsZzUxNW5ER1k5bzdtcUZMd0doSjRQeThkRXlSVnhPUXBUNEs1VnMyQjFFR1MtazQ?oc=5",
+        "published": "Sun, 29 Nov 2026 18:54:55 GMT",
+        "related": 2
+      },
+      {
+        "id": "tech3",
+        "feed": "Technology",
+        "rank": 3,
+        "title": "Hedge Fund Manager Secretly Recorded Dates and Fed Them to AI, Gets Banned by Hinge and Match-Owned Platforms",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OOWRScDNJUkVzNlJmMjA1OVRRQlhyX1Jvd2F4NjV0Sy1jY0taM1ItY1dJZ3gxdDAzTm1zUEo4cWJ6aXYxRDFTdVVhX0s2U2M1bUxlanQ0RlVUTGMwSFNOMUNNRHRIOXluejR6OXdvSXh6dlRYZ2c?oc=5",
+        "published": "Mon, 30 Nov 2026 00:05:00 GMT",
+        "related": 4
+      },
+      {
+        "id": "tech4",
+        "feed": "Technology",
+        "rank": 4,
+        "title": "The Best Apple Cyber Monday Deals, All in One Place",
+        "source": "WIRED",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DVzlYWWFYSEcyMnpabnpkaEQ3M3pZTmVRYVYtZnFGRTNPREN0dmNXbEVJREhvcFg3b2xpSHpNNEtnZEotZTNxUjZ6Wk9rUWEwbjJ6MWtqdFd3ODgzUVlkUzhJVGdOaURveGo1T2VOdmtUZw?oc=5",
+        "published": "Mon, 30 Nov 2026 00:58:00 GMT",
+        "related": 5
+      },
+      {
+        "id": "tech5",
+        "feed": "Technology",
+        "rank": 5,
+        "title": "CEO, founder of social media platform, warns iPhone users that they are getting massively hacked",
+        "source": "PhoneArena",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzREa0ZTY1RYblZpelhjSS1wLXpJM0xrazNoZGtGaXhubGs1ZWdCMThfRC1Kb1dZZ3lHdVM2akFvQXByanpoa3Byc0NVcXRDakxmQ1NwYjNTRG44SGlwc0NLa3M1RVFLNkZmMzlRdkRVMm1DM2ZQX3RTSW1xeXU4M2dMNVRXUlUwaURtZGFrcE5hSU1BTVBxOER3?oc=5",
+        "published": "Sun, 29 Nov 2026 22:22:53 GMT",
+        "related": 5
+      }
+    ],
+    "unavailable": [
+      "Top stories: HTTP 429"
+    ]
+  }
+}
