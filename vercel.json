@@ -54,7 +54,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "api.samsungmobilepress.com"
+        "hostname": "app-aardman-ui-prod.azurewebsites.net"
       },
       {
         "protocol": "https",
@@ -62,19 +62,15 @@
       },
       {
         "protocol": "https",
-        "hostname": "assets.upstox.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "bharatgen.com"
       },
       {
         "protocol": "https",
-        "hostname": "blog.playstation.com"
+        "hostname": "bsmedia.business-standard.com"
       },
       {
         "protocol": "https",
-        "hostname": "bsmedia.business-standard.com"
+        "hostname": "c.ndtvimg.com"
       },
       {
         "protocol": "https",
@@ -90,15 +86,15 @@
       },
       {
         "protocol": "https",
+        "hostname": "cdn-thumbnails.huggingface.co"
+      },
+      {
+        "protocol": "https",
         "hostname": "cdn.abcotvs.com"
       },
       {
         "protocol": "https",
         "hostname": "cdn.mos.cms.futurecdn.net"
-      },
-      {
-        "protocol": "https",
-        "hostname": "cdn.pixelbin.io"
       },
       {
         "protocol": "https",
@@ -110,7 +106,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "hermes.media.static.aol.com"
+        "hostname": "efe.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "i.brecorder.com"
       },
       {
         "protocol": "https",
@@ -130,7 +130,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "madaboutmarketing.com"
+        "hostname": "img.etimg.com"
       },
       {
         "protocol": "https",
@@ -170,6 +170,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "static.pib.gov.in"
+      },
+      {
+        "protocol": "https",
         "hostname": "static.prod.iranwire.com"
       },
       {
@@ -194,7 +198,15 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.adsoftheworld.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.aljazeera.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.cpplusworld.com"
       },
       {
         "protocol": "https",
@@ -206,7 +218,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.frontiersin.org"
+        "hostname": "www.granola.ai"
       },
       {
         "protocol": "https",
@@ -214,7 +226,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.media-marketing.com"
+        "hostname": "www.media4growth.com"
       },
       {
         "protocol": "https",
@@ -222,27 +234,15 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.peta.org.uk"
-      },
-      {
-        "protocol": "https",
         "hostname": "www.retailgazette.co.uk"
       },
       {
         "protocol": "https",
-        "hostname": "www.thenews.com.pk"
+        "hostname": "www.thenationalnews.com"
       },
       {
         "protocol": "https",
         "hostname": "www.tribuneindia.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.videogameschronicle.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.wfp.org"
       }
     ]
   }
