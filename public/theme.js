@@ -7,7 +7,19 @@
   // Opened inside another app (Sky's Brief tab): that app already handles the status bar.
   let embedded = false;
   try { embedded = window.self !== window.top; } catch { embedded = true; }
-  if (embedded) root.dataset.embed = '';
+  if (embedded) {
+    root.dataset.embed = '';
+    // Sky lays this page over the whole screen, under its own switch, and says how much room
+    // its switch takes (top) and the home bar needs (bottom). Those set the insets here.
+    addEventListener('message', event => {
+      if (event.source !== window.parent || event.data?.type !== 'sky:frame') return;
+      const px = value => typeof value === 'number' && value >= 0 && value < 400 ? `${Math.round(value)}px` : null;
+      const top = px(event.data.top), bottom = px(event.data.bottom);
+      if (top) root.style.setProperty('--top', top);
+      if (bottom) root.style.setProperty('--bottom', bottom);
+    });
+    try { window.parent.postMessage({type:'sky:ready'}, '*'); } catch { /* Sky also sends on load. */ }
+  }
   // Dark is the default; "system" follows the device.
   const resolve = value => value === 'light' || value === 'system' ? value : 'dark';
   let choice = 'dark';
