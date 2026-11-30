@@ -77,6 +77,11 @@
   --tabbar: calc(60px + var(--bottom));
   --topbar: calc(var(--top) + 52px);
 }
+/* Inside Sky's Brief tab: Sky draws the status-bar area, so no top inset here.
+   Home Screen setup and alerts belong to the standalone app. */
+:root[data-embed] { --top: 0px; }
+:root[data-embed] #alerts,
+:root[data-embed] .setting:has(#install-title) { display: none !important; }
 :root[data-appearance="light"] {
   color-scheme: light;
   --bg: #fafaf7;
