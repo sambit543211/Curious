@@ -77,9 +77,10 @@
   --tabbar: calc(60px + var(--bottom));
   --topbar: calc(var(--top) + 52px);
 }
-/* Inside Sky's Brief tab: Sky draws the status-bar area, so no top inset here.
-   Home Screen setup and alerts belong to the standalone app. */
-:root[data-embed] { --top: 0px; }
+/* Inside Sky's Brief tab this page fills the screen under Sky's switch. Until Sky sends its
+   exact sizes (theme.js), assume the switch's usual height. Home Screen setup and alerts
+   belong to the standalone app. */
+:root[data-embed] { --top: calc(env(safe-area-inset-top, 0px) + 58px); }
 :root[data-embed] #alerts,
 :root[data-embed] .setting:has(#install-title) { display: none !important; }
 :root[data-appearance="light"] {
