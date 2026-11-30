@@ -1,0 +1,540 @@
+{
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T09:51:32+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE live indices · quote 09:45 IST, retrieved 09:46:07 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "Yahoo Finance / BSE · delayed Sensex quote 09:30:39 IST, retrieved 09:45:41 IST",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "Yahoo Finance / BSE · dated session closes",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=5d",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "NSE official index close · 2026-11-27",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "NSE official index close · 2026-11-23",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "NSE official index close · 2026-10-30",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "NSE official index close · 2025-12-31",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "Yahoo Finance · ₹/US$ observation 2026-11-30T09:51:26+05:30",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "Yahoo Finance · Brent observation 2026-11-30T09:36:31+05:30",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "IBJA · 27 Nov PM rates; 30 Nov rates not posted at 09:48:57 IST",
+      "url": "https://ibjarates.com/",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "RBI market statistics · no same-day benchmark observation collected",
+      "url": "https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "NSE provisional institutional trading · 27 Nov",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "BPCL exchange filing · 28 Nov board approval",
+      "url": "https://nsearchives.nseindia.in/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf",
+      "accessedOn": "2026-11-30"
+    },
+    {
+      "label": "Matangi Rubber official price-band advertisement",
+      "url": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Price-band-AD.pdf",
+      "accessedOn": "2026-11-30"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25839.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 25607.2,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 25349.65,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 23053.1,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 26129.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE quote 30 Nov 09:45 IST; collected 09:46:07 IST. Earlier dates are official session closes."
+    },
+    "Bank Nifty": {
+      "level": 63986.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 63040.9,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 62585.35,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 54686.95,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 59581.85,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE quote 30 Nov 09:45 IST; collected 09:46:07 IST. Earlier dates are official session closes."
+    },
+    "Nifty Midcap 150": {
+      "level": 22857.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 22652.7,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 22542.45,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 21047.5,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 22276.9,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE quote 30 Nov 09:45 IST; collected 09:46:07 IST. Earlier dates are official session closes."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18011.95,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 17829.9,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 17662.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 16764.55,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 16684.75,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE quote 30 Nov 09:45 IST; collected 09:46:07 IST. Earlier dates are official session closes."
+    },
+    "India VIX": {
+      "level": 15.86,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 16.55,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 17.7,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 15.3,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 9.48,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE quote 30 Nov 09:45 IST; collected 09:46:07 IST. Earlier dates are official session closes."
+    },
+    "Sensex": {
+      "level": 84122.74,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "level": 82435.99,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=5d"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 83938.28,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=5d"
+        },
+        {
+          "date": "2026-11-26",
+          "level": 84328.59,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=5d"
+        },
+        {
+          "date": "2026-11-27",
+          "level": 83339.26,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=5d"
+        }
+      ],
+      "note": "Delayed BSE quote 30 Nov 09:30:39 IST, retrieved 09:45:41 IST; not a 09:45 quote. Weekly/monthly/YTD gaps remain unavailable."
+    },
+    "₹/US$": {
+      "level": 92.8325,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 92.98,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d"
+        }
+      ],
+      "note": "USD/INR indicative currency feed; not RBI/FBIL reference fixing. Quote 2026-11-30T09:51:26+05:30; retrieved 30 Nov 09:51:32 IST. Previous close is the feed previous-session reference, 27 Nov."
+    },
+    "Brent": {
+      "level": 91.73,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 90.84,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d"
+        }
+      ],
+      "note": "NYMEX Brent financial futures feed BZ=F, USD/barrel; not an ICE January contract quote. Quote 2026-11-30T09:36:31+05:30; retrieved 30 Nov 09:51:32 IST. Previous close is the feed previous-session reference, 27 Nov."
+    },
+    "Gold (₹/10 g)": {
+      "level": 126299,
+      "url": "https://ibjarates.com/",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "level": 122641,
+          "url": "https://ibjarates.com/"
+        }
+      ],
+      "note": "999-purity gold, rupees per ten grams, excluding GST and making charges. Last published PM rate 27 Nov, compared with 26 Nov PM; not live 30 Nov. Retrieved 30 Nov 09:48:57 IST."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4",
+      "unavailableReason": "A same-day benchmark bond yield and dated comparable close were not obtained; no older weekly series is presented as today’s yield."
+    }
+  },
+  "facts": [
+    {
+      "value": 25607.2,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 25349.65,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "asOf": "2026-11-23"
+    },
+    {
+      "value": 23053.1,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "asOf": "2026-10-30"
+    },
+    {
+      "value": 26129.6,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "asOf": "2025-12-31"
+    },
+    {
+      "value": 25839.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 0.91,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 63040.9,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 62585.35,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "asOf": "2026-11-23"
+    },
+    {
+      "value": 54686.95,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "asOf": "2026-10-30"
+    },
+    {
+      "value": 59581.85,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "asOf": "2025-12-31"
+    },
+    {
+      "value": 63986.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 1.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 22652.7,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 22542.45,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "asOf": "2026-11-23"
+    },
+    {
+      "value": 21047.5,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "asOf": "2026-10-30"
+    },
+    {
+      "value": 22276.9,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "asOf": "2025-12-31"
+    },
+    {
+      "value": 22857.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 0.9,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 17829.9,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 17662.6,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "asOf": "2026-11-23"
+    },
+    {
+      "value": 16764.55,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "asOf": "2026-10-30"
+    },
+    {
+      "value": 16684.75,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "asOf": "2025-12-31"
+    },
+    {
+      "value": 18011.95,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 1.02,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 16.55,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 17.7,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "asOf": "2026-11-23"
+    },
+    {
+      "value": 15.3,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "asOf": "2026-10-30"
+    },
+    {
+      "value": 9.48,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "asOf": "2025-12-31"
+    },
+    {
+      "value": 15.86,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": -4.17,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 84122.74,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 0.94,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 83339.26,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=5d",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 92.8325,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 92.98,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 91.73,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 90.84,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 126299,
+      "url": "https://ibjarates.com/",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 1634.33,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": -556.42,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 20.86,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 126656,
+      "url": "https://nsearchives.nseindia.in/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 20,
+      "url": "https://nsearchives.nseindia.in/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 44330,
+      "url": "https://nsearchives.nseindia.in/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 9,
+      "url": "https://nsearchives.nseindia.in/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 2032,
+      "url": "https://nsearchives.nseindia.in/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf",
+      "asOf": "2026-11-28"
+    },
+    {
+      "value": 163,
+      "url": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Price-band-AD.pdf",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 172,
+      "url": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Price-band-AD.pdf",
+      "asOf": "2026-11-30"
+    }
+  ],
+  "flows": {
+    "fii": 1634.33,
+    "dii": -556.42,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-11-27",
+    "unavailableReason": "Month-to-date totals on the same NSE provisional cash-market basis were not collected. Daily figures are Friday 27 Nov in rupees crore, not Monday trading."
+  },
+  "niftyPE": {
+    "now": 20.86,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+    "asOf": "2026-11-27",
+    "unavailableReason": "The five-year median was not obtained. The displayed trailing P/E is the official Friday close, not a live Monday valuation."
+  }
+}
