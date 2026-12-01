@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-01",
+  "timestamp": "2026-12-01T09:53:18+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE indices · observed 09:47 IST; retrieved 09:49:20 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "Yahoo / BSE Sensex · observed 09:34:15 IST; retrieved 09:49:17 IST",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "Yahoo / BSE dated daily closes",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "NSE official index close · 2026-11-30",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "NSE official index close · 2026-11-23",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "NSE official index close · 2026-10-30",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "NSE official index close · 2025-12-31",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "Indicative USD/INR feed, rupees per dollar; not RBI/FBIL reference fixing. Observation 2026-12-01T09:53:12+05:30",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "NYMEX Brent last-day financial futures BZ=F in US dollars per barrel; not an ICE spot or January-contract quote. Observation 2026-12-01T09:38:24+05:30",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "Dated company or market evidence · 2026-11-30",
+      "url": "https://ibjarates.com/",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "RBI market statistics · no same-day benchmark collected",
+      "url": "https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "NSE · provisional institutional activity, 30 Nov",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "Dated company or market evidence · 2026-11-30",
+      "url": "https://www.moneycontrol.com/news/business/companies/tata-sons-to-pump-in-rs-11-500-crore-into-air-india-14092146.html",
+      "accessedOn": "2026-12-01"
+    },
+    {
+      "label": "Dated company or market evidence · 2026-11-27",
+      "url": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Price-band-AD.pdf",
+      "accessedOn": "2026-12-01"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 26033.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 26150.55,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 25349.65,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 23053.1,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 26129.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 1 Dec 09:47 IST, retrieved 09:49:20 IST. Historical values are official session closes; the earlier weekly comparison uses the available 23 Nov close."
+    },
+    "Bank Nifty": {
+      "level": 64345.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 64787.15,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 62585.35,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 54686.95,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 59581.85,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 1 Dec 09:47 IST, retrieved 09:49:20 IST. Historical values are official session closes; the earlier weekly comparison uses the available 23 Nov close."
+    },
+    "Nifty Midcap 150": {
+      "level": 23032.2,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 23037.7,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 22542.45,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 21047.5,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 22276.9,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 1 Dec 09:47 IST, retrieved 09:49:20 IST. Historical values are official session closes; the earlier weekly comparison uses the available 23 Nov close."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18097.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 17943.45,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 17662.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 16764.55,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 16684.75,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 1 Dec 09:47 IST, retrieved 09:49:20 IST. Historical values are official session closes; the earlier weekly comparison uses the available 23 Nov close."
+    },
+    "India VIX": {
+      "level": 16.11,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 16.16,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 17.7,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 15.3,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 9.48,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 1 Dec 09:47 IST, retrieved 09:49:20 IST. Historical values are official session closes; the earlier weekly comparison uses the available 23 Nov close."
+    },
+    "Sensex": {
+      "level": 84809.19,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "level": 82435.99,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-30",
+          "level": 85021.02,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        }
+      ],
+      "note": "Delayed BSE observation 1 Dec 09:34:15 IST, retrieved 09:49:17 IST. Not a 09:45 quote. Earlier monthly and year-end levels were not obtained; these comparisons remain unavailable."
+    },
+    "₹/US$": {
+      "level": 91.6975,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 92.29,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d"
+        }
+      ],
+      "note": "Indicative USD/INR feed, rupees per dollar; not RBI/FBIL reference fixing. Quote 2026-12-01T09:53:12+05:30; retrieved 1 Dec 09:53:13 IST. Comparison is the feed previous-session reference."
+    },
+    "Brent": {
+      "level": 89.25,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 87.96,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d"
+        }
+      ],
+      "note": "NYMEX Brent last-day financial futures BZ=F in US dollars per barrel; not an ICE spot or January-contract quote. Quote 2026-12-01T09:38:24+05:30; retrieved 1 Dec 09:53:13 IST. Comparison is the feed previous-session reference."
+    },
+    "Gold (₹/10 g)": {
+      "level": 125131,
+      "url": "https://ibjarates.com/",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "level": 126299,
+          "url": "https://ibjarates.com/"
+        }
+      ],
+      "note": "999-purity gold in rupees per ten grams, excluding GST and making charges. Last posted PM rate 30 Nov against 27 Nov PM. Not live 1 Dec; retrieved 09:53:18 IST."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4",
+      "unavailableReason": "A same-day benchmark yield and a dated comparable close were not obtained; no weekly observation is labelled as today’s yield."
+    }
+  },
+  "flows": {
+    "fii": 6305.37,
+    "dii": -2305.55,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-11-30",
+    "unavailableReason": "Daily figures are 30 Nov provisional cash-market net purchases in rupees crore. Comparable December month-to-date totals are not yet available; no November total is presented as December."
+  },
+  "niftyPE": {
+    "now": 21.3,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv",
+    "asOf": "2026-11-30",
+    "unavailableReason": "The five-year median was not obtained. The displayed trailing P/E is the 30 Nov closing valuation, not an intraday multiple."
+  },
+  "facts": [
+    {
+      "value": -1.09,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-01"
+    },
+    {
+      "value": -0.68,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-01"
+    },
+    {
+      "value": 11500,
+      "url": "https://www.moneycontrol.com/news/business/companies/tata-sons-to-pump-in-rs-11-500-crore-into-air-india-14092146.html",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 22238,
+      "url": "https://www.moneycontrol.com/news/business/companies/tata-sons-to-pump-in-rs-11-500-crore-into-air-india-14092146.html",
+      "asOf": "2026-11-30"
+    },
+    {
+      "value": 163,
+      "url": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Price-band-AD.pdf",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 172,
+      "url": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Price-band-AD.pdf",
+      "asOf": "2026-11-27"
+    },
+    {
+      "value": 125131,
+      "url": "https://ibjarates.com/",
+      "asOf": "2026-11-30"
+    }
+  ]
+}
