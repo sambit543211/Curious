@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T09:50:08+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "nse · dated public observations",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "sensex · dated public observations",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "sensexdaily · dated public observations",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "fx · dated public observations",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "brent · dated public observations",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "gold · dated public observations",
+      "url": "https://ibjarates.com/",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "flows · dated public observations",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "rbi · dated public observations",
+      "url": "https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "prev · dated public observations",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "week · dated public observations",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "month · dated public observations",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_02112026.csv",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "ytd · dated public observations",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "buffett · company announcement or reported offer terms",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "accessedOn": "2026-12-02"
+    },
+    {
+      "label": "ipo · company announcement or reported offer terms",
+      "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+      "accessedOn": "2026-12-02"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25649.2,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "level": 25893.25,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 25819.25,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv"
+        },
+        {
+          "date": "2026-11-02",
+          "level": 23440.8,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_02112026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 26129.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 2 Dec 09:48 IST, retrieved 09:50:08 IST. Historical levels are official closing observations on the dates shown."
+    },
+    "Sensex": {
+      "level": 83650.92,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "level": 75692.78,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-03",
+          "level": 76917.85,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-04",
+          "level": 77301.4,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-05",
+          "level": 79310.01,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-06",
+          "level": 81028.02,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-09",
+          "level": 81106.65,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-11",
+          "level": 81879.4,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-12",
+          "level": 81911.01,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-13",
+          "level": 81592.45,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-16",
+          "level": 82104.79,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-17",
+          "level": 82532.19,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-18",
+          "level": 82031.81,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-19",
+          "level": 83021.75,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-20",
+          "level": 83919.71,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 82435.99,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 83938.28,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-26",
+          "level": 84328.59,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-27",
+          "level": 83339.26,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-11-30",
+          "level": 85021.02,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        },
+        {
+          "date": "2026-12-01",
+          "level": 84483.08,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=1mo"
+        }
+      ],
+      "note": "Delayed Yahoo/BSE index observation 2 Dec 09:35:03 IST, retrieved 09:50:06 IST; not simultaneous with NSE. Previous close 1 Dec 84,483.08, also cross-checked against Reuters reporting. December-2025 baseline unavailable; no YTD return is inferred."
+    },
+    "Bank Nifty": {
+      "level": 63617.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "level": 64168.05,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 63703.25,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv"
+        },
+        {
+          "date": "2026-11-02",
+          "level": 55002.2,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_02112026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 59581.85,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 2 Dec 09:48 IST, retrieved 09:50:08 IST. Historical levels are official closing observations on the dates shown."
+    },
+    "Nifty Midcap 150": {
+      "level": 22796.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "level": 22945.15,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 22591.4,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv"
+        },
+        {
+          "date": "2026-11-02",
+          "level": 21310.75,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_02112026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 22276.9,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 2 Dec 09:48 IST, retrieved 09:50:08 IST. Historical levels are official closing observations on the dates shown."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18066,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "level": 18098.95,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 17630.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv"
+        },
+        {
+          "date": "2026-11-02",
+          "level": 16991.0,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_02112026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 16684.75,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 2 Dec 09:48 IST, retrieved 09:50:08 IST. Historical levels are official closing observations on the dates shown."
+    },
+    "₹/US$": {
+      "level": 92.8,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "level": 92.49,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d"
+        }
+      ],
+      "note": "Indicative Yahoo currency quote 2 Dec 09:49:52 IST; not an RBI/FBIL fixing. Retrieved 09:50 IST; comparison uses the feed’s previous-session close."
+    },
+    "Brent": {
+      "level": 92.45,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "level": 92.18,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d"
+        }
+      ],
+      "note": "Delayed NYMEX Brent financial futures BZ=F, USD per barrel, observed 2 Dec 09:31:58 IST; not an ICE spot quote. Retrieved 09:50 IST; comparison uses the feed’s previous-session close."
+    },
+    "Gold (₹/10 g)": {
+      "level": 125271,
+      "url": "https://ibjarates.com/",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "level": 125131,
+          "url": "https://ibjarates.com/"
+        }
+      ],
+      "note": "Latest posted IBJA 999 gold PM rate is 1 Dec, compared with 30 Nov PM. No 2 Dec rate was posted at retrieval 09:50 IST. Rupees per ten grams, excluding GST and making charges. This is an older bullion fixing, not a live 2 Dec quote."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4",
+      "unavailableReason": "A same-day benchmark yield and a comparable prior-session close were not obtained from the RBI table checked; older weekly observations are not presented as today’s yield."
+    },
+    "India VIX": {
+      "level": 15.99,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "level": 15.77,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 17.67,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv"
+        },
+        {
+          "date": "2026-11-02",
+          "level": 15.5,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_02112026.csv"
+        },
+        {
+          "date": "2025-12-31",
+          "level": 9.48,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        }
+      ],
+      "note": "NSE observation 2 Dec 09:48 IST, retrieved 09:50:08 IST. Historical levels are official closing observations on the dates shown."
+    }
+  },
+  "facts": [
+    {
+      "value": 96,
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "asOf": "2026-12-01"
+    },
+    {
+      "value": 60,
+      "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": 65,
+      "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": 175.5,
+      "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": 52.58,
+      "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": 4,
+      "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": -1.76,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": -1.09,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": -1.11,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": 92.45,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "asOf": "2026-12-02"
+    },
+    {
+      "value": 125271,
+      "url": "https://ibjarates.com/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "flows": {
+    "fii": 604.06,
+    "dii": -119.36,
+    "fiiMtd": 604.06,
+    "diiMtd": -119.36,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-01",
+    "note": "Provisional cash-market net purchases, rupees crore. December month-to-date contains only its first completed trading session, 1 Dec. No 2 Dec intraday flows are implied."
+  },
+  "niftyPE": {
+    "now": 21.09,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv",
+    "asOf": "2026-12-01",
+    "unavailableReason": "The trailing P/E is the 1 Dec closing valuation; a comparable five-year median was not obtained. It is not today’s intraday valuation."
+  }
+}
