@@ -1,0 +1,1750 @@
+{
+  "date": "2026-12-02",
+  "top3": [
+    {
+      "cardId": "2026-12-02-parliament-vote",
+      "line": "Lok Sabha clears the expansion bill; Rajya Sabha comes next."
+    },
+    {
+      "cardId": "2026-12-02-ukraine-strikes",
+      "line": "Russian strikes damage Ukrainian homes, campuses and a bridge."
+    },
+    {
+      "cardId": "2026-12-02-buffett-succession",
+      "line": "Warren Buffett dies; Berkshire’s leadership transition was already in place."
+    }
+  ],
+  "coverage": {
+    "top1": "2026-12-02-parliament-vote",
+    "top2": "2026-12-02-parliament-vote",
+    "top3": "2026-12-02-parliament-vote",
+    "top4": "2026-12-02-parliament-vote",
+    "top5": "2026-12-02-israel-coalition",
+    "india1": "2026-12-02-parliament-vote",
+    "india2": "2026-12-02-parliament-vote",
+    "india3": "2026-12-02-parliament-vote",
+    "india4": "skip: Routine Raising Day greetings add no new policy or operational development; the institutional parliamentary vote receives the available space.",
+    "india5": "skip: This is party-political commentary in the same parliamentary debate, rather than a separate new decision; the vote and its consequences are covered.",
+    "world1": "2026-12-02-london-consular",
+    "world2": "2026-12-02-israel-coalition",
+    "world3": "skip: Yesterday’s edition already covered the same reported Caribbean boat strike and six deaths; no separately confirmed new development was found for this angle.",
+    "world4": "2026-12-02-australia-visa",
+    "world5": "2026-12-02-china-security",
+    "business1": "2026-12-02-sector-driver",
+    "business2": "2026-12-02-tata-steel-reset",
+    "business3": "2026-12-02-china-security",
+    "business4": "2026-12-02-us-job-openings",
+    "business5": "2026-12-02-security-action",
+    "tech1": "skip: Yesterday’s edition already explained Google’s search-history and AI-training separation; this is the same control change, not a new release.",
+    "tech2": "2026-12-02-dorpo-local-media",
+    "tech3": "2026-12-02-samsung-india",
+    "tech4": "skip: Yesterday’s marketing section already covered Apple’s same RED launch and contribution terms; no new campaign outcome was found.",
+    "tech5": "2026-12-02-security-action"
+  },
+  "sections": {
+    "india": [
+      {
+        "id": "2026-12-02-parliament-vote",
+        "rank": 1,
+        "label": "2 Dec 2026",
+        "headline": "Lok Sabha clears the expansion bill; Rajya Sabha comes next",
+        "crux": "The lower House approved the constitutional change, but the proposed seat expansion and women’s quota still need further legal steps.",
+        "summary": "The government won Tuesday’s Lok Sabha vote on the Constitution’s 132nd Amendment Bill, with 363 supporting it and 166 opposing it. Companion delimitation and Union Territories bills passed by voice vote. The package links a larger Parliament and redrawn constituencies with women’s reservation. It moves to the Rajya Sabha today; yesterday’s vote has not itself changed constituency boundaries.",
+        "why": "Delimitation redraws electoral seats. The dispute concerns states’ political weight as well as women’s representation. Kamal Haasan backed the change; RJD MPs tore a copy. Rohit Pawar alleged inducements and Rahul Gandhi alleged obstruction of MP Padole’s vote. Neither allegation is an established finding.",
+        "soWhat": "Your constituency’s future representation depends on the final allocation rules and implementation timetable, rather than the victory speeches.",
+        "take": "I would judge the actual state-by-state formula before celebrating the package.",
+        "watch": "Follow the Rajya Sabha division and the published seat-allocation text.",
+        "terms": [
+          {
+            "term": "Delimitation",
+            "meaning": "Redrawing electoral boundaries and allocating representative seats."
+          }
+        ],
+        "image": null,
+        "photo": "Parliament of India",
+        "sources": [
+          {
+            "label": "Akashvani · completed parliamentary votes",
+            "url": "https://newsonair.gov.in/lok-sabha-passes-constitution-132nd-amendment-bill-providing-33-reservation-for-women-also-passes-uts-laws-amendment-2nd-bill-delimitation-2nd-bill-2026-by-voice-vote/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "The Tribune · debate and divisions",
+            "url": "https://www.tribuneindia.com/delimitation-bill/special-parliament-session-day-2-live-lok-sabha-set-to-vote-on-delimitation-bills-today",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "PTI / New Indian Express · Rohit Pawar’s allegation",
+            "url": "https://www.newindianexpress.com/india/2026/Dec/01/3-mps-offered-rs-90-130-crore-each-rohit-pawar-alleges-horse-trading-ahead-of-delimitation-bill-vote",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-02-messaging-security",
+        "rank": 2,
+        "label": "2 Dec 2026",
+        "headline": "SIM rules approach as iPhone users face a separate security warning",
+        "crux": "India’s SIM-binding deadline raises access questions; WhatsApp’s separate iPhone warning requires an operating-system update, not a new SIM.",
+        "summary": "India’s January deadline for keeping messaging accounts tied to their registered SIM is drawing fresh concern over travellers and people using several devices. The government says binding accounts to a working Indian number helps fight fraud. Separately, WhatsApp’s security notice says malicious websites can infect older iPhones. It is logging out suspected compromised accounts until their operating software is updated.",
+        "why": "These address different problems. A phone number helps establish an account’s connection to a subscriber; it cannot repair vulnerable software. Continuous checks also create practical questions when someone replaces a SIM or travels. Neither measure guarantees that a message or its sender is trustworthy.",
+        "soWhat": "Small businesses relying on WhatsApp should plan account continuity and install phone updates through Settings, without following forwarded repair links.",
+        "take": "I would fix exposed devices now and demand clear access safeguards.",
+        "watch": "Check the final compliance directions and the next official device-security update.",
+        "terms": [],
+        "image": null,
+        "photo": "SIM card",
+        "sources": [
+          {
+            "label": "WhatsApp · malware notice",
+            "url": "https://faq.whatsapp.com/239772381906374/?cms_platform=iphone",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Tech-ish · current warning and forced updates",
+            "url": "https://tech-ish.com/2026/12/01/whatsapp-iphone-older-ios-malware-update/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "The420 · December policy coverage",
+            "url": "https://the420.in/government-plans-mandatory-24-hour-sim-binding-for-whatsapp-and-messaging-apps-from-2027/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "New Indian Express · announced rule and deadline",
+            "url": "https://www.newindianexpress.com/business/2026/Oct/22/govt-to-enforce-sim-binding-for-whatsapp-telegram-from-jan-1-to-curb-cyber-fraud",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-02-tata-steel-reset",
+        "rank": 3,
+        "label": "2 Dec 2026",
+        "headline": "Tata Steel cancels the asset sale and narrows its Apollo deal",
+        "crux": "The companies have unwound the proposed asset transfers while retaining a revised share investment, changing the deal investors had priced.",
+        "summary": "Tata Steel has cancelled its proposed ₹28,000 crore sale of the colour-coated and tubes businesses to APL Apollo. Tuesday’s board filing also changes the planned purchase of promoter shares. This is a reset of the transaction, not the end of every financial link: the revised investment and open-offer obligations need to be read separately.",
+        "why": "Selling assets and buying a stake put cash, control and operating responsibility in different places. Once the asset transfers are terminated, assumptions about who will fund or run those businesses change. An open offer gives eligible public shareholders a chance to sell under its stated terms.",
+        "soWhat": "For employees, suppliers and shareholders, the revised legal agreements matter more than the original headline transaction value.",
+        "take": "I would rebuild the business case from the amended documents.",
+        "watch": "Read the next exchange notices for revised commitments and offer terms.",
+        "terms": [
+          {
+            "term": "open offer",
+            "meaning": "A regulated offer to buy public shareholders’ shares."
+          }
+        ],
+        "image": null,
+        "photo": "Tata Steel",
+        "sources": [
+          {
+            "label": "Tata Steel · board filing, 1 Dec",
+            "url": "https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_01122026173747_OUTCOME_OF_BM_SIGNED.pdf",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Moneycontrol · transaction reset",
+            "url": "https://www.moneycontrol.com/news/business/companies/tata-steel-scraps-rs-28-000-crore-asset-sale-to-apl-apollo-cuts-promoter-stake-purchase-14093146.html/amp",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "business"
+      },
+      {
+        "id": "2026-12-02-human-development",
+        "rank": 4,
+        "label": "2 Dec 2026",
+        "headline": "India reaches high human development, with large gaps still visible",
+        "crux": "UNDP’s new report places India above the high-development threshold, but inequality still erases a substantial part of the gain.",
+        "summary": "India entered the high human development category in UNDP’s report released Tuesday. Its index reached 0.700 for 2025, against 0.632 in 2015, and its rank is 127 out of 193 countries. The index combines health, education and income. Adjusting for inequality removes 30% of India’s score, less than the 33% loss a decade earlier.",
+        "why": "National averages can rise while opportunity remains uneven between households and regions. School attendance is different from useful learning, and longer lives need affordable care. This report uses a revised historical series, so comparisons should stay within that series rather than mixing previous report vintages.",
+        "soWhat": "For families, better schooling and health access affect earning chances and medical risk more directly than an international rank.",
+        "take": "I would celebrate the threshold while tracking the remaining gaps.",
+        "watch": "Compare the next learning, employment and health outcomes with these baselines.",
+        "terms": [
+          {
+            "term": "UNDP",
+            "meaning": "United Nations Development Programme."
+          }
+        ],
+        "image": null,
+        "photo": "Education in India",
+        "sources": [
+          {
+            "label": "UNDP · report release and revised historical series",
+            "url": "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Akashvani · current report",
+            "url": "https://newsonair.gov.in/india-enters-high-human-development-category-for-first-time-with-its-human-development-index-rising-11-to-0-700/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "society",
+        "economicData": true,
+        "previousValue": "2015 HDI 0.632; inequality-related loss 33%, in the report’s revised series.",
+        "trend": "2025 HDI 0.700; inequality-related loss 30%. Improvement over a decade, not a one-day change.",
+        "keyNumber": {
+          "value": "0.700",
+          "label": "India’s human development index"
+        }
+      },
+      {
+        "id": "2026-12-02-london-consular",
+        "rank": 5,
+        "label": "2 Dec 2026",
+        "headline": "Indian officials seek details after London stabbing charges",
+        "crux": "Three Indian men were remanded after charges in London; consular contact is under way, and guilt remains for the courts.",
+        "summary": "Three Indian men were remanded in London after being charged over a stabbing outside a Houndsditch hotel on Saturday. The Hindu reports that City of London Police confirmed their court appearance on Monday. On Tuesday, the Indian High Commission said it was contacting local authorities for details and would assist as needed. Charges are not convictions.",
+        "why": "Remand concerns where an accused person stays while a case proceeds. It does not decide the evidence at trial. Consular assistance can help with access and communication, but it cannot cancel local criminal proceedings. Social-media claims about motives or collective blame go beyond the information reported.",
+        "soWhat": "For Indians abroad, know the local emergency number and consular contact; a viral account is no substitute for legal advice.",
+        "take": "I would follow the court record and avoid assigning guilt online.",
+        "watch": "Look for the next hearing and a fuller police or consular statement.",
+        "terms": [
+          {
+            "term": "Remand",
+            "meaning": "Court-ordered custody while a case continues."
+          }
+        ],
+        "image": null,
+        "photo": "City of London",
+        "sources": [
+          {
+            "label": "The Hindu report reproduced by Googl3 · police and consular statements",
+            "url": "https://www.googl3.in/news/three-indians-in-custody-in-london-after-violent-crime/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "wildcard"
+      }
+    ],
+    "world": [
+      {
+        "id": "2026-12-02-ukraine-strikes",
+        "rank": 1,
+        "label": "2 Dec 2026",
+        "headline": "Russian strikes damage Ukrainian homes, campuses and a bridge",
+        "crux": "Ukraine reports civilian injuries and damaged infrastructure after another mass attack; winter makes power and transport repairs more urgent.",
+        "summary": "Ukraine’s president said Tuesday’s Russian attacks damaged homes, university buildings, kindergartens and a bridge crossing. He reported more than sixty injured in Kyiv alone and deaths, without giving a nationwide toll in that address. Repairs were under way in several cities. His warning of additional prepared missiles is the Ukrainian government’s assessment, not confirmation that another strike has occurred.",
+        "why": "Cold weather increases the consequences of losing heating, electricity or a route across a river. Repair crews must restore services while air defence remains stretched. Diplomatic contacts can continue during attacks; meetings alone do not protect a power station or establish a ceasefire.",
+        "soWhat": "For India, sustained fighting can prolong energy and freight risks, alongside immediate safety concerns for people in affected Ukrainian cities.",
+        "take": "I would judge diplomacy by fewer attacks and restored civilian services.",
+        "watch": "Track local repair updates, new casualties and any documented ceasefire terms.",
+        "terms": [],
+        "image": null,
+        "photo": "Kyiv",
+        "sources": [
+          {
+            "label": "Ukraine presidency · evening address, 1 Dec",
+            "url": "https://www.president.gov.ua/en/news/na-zhal-mozhut-buti-she-j-inshi-rosijski-udari-rosiyani-pidg-107589",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Reuters · infrastructure threat and Kyiv response",
+            "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "Civilian protection comes first; prolonged disruption can also affect India’s energy and trade costs."
+      },
+      {
+        "id": "2026-12-02-israel-coalition",
+        "rank": 2,
+        "label": "2 Dec 2026",
+        "headline": "Eisenkot secures a coalition deal but still needs a majority",
+        "crux": "Bennett and Lapid have agreed terms with Eisenkot; a government still depends on further partners and a parliamentary majority.",
+        "summary": "Israel’s Gadi Eisenkot announced a coalition agreement with Naftali Bennett and Yair Lapid’s B’Yachad party on Tuesday. The agreement brings him closer to forming a government after the election, but the bloc still needs additional support for a parliamentary majority. Reports of his conversation with Donald Trump do not amount to a signed US–Israel policy agreement.",
+        "why": "Winning seats and assembling a governing majority are different jobs in Israel’s coalition system. Cabinet posts, military-service rules and the commitments of religious parties can determine whether a deal survives. A partner’s announcement is meaningful, but confidence in Parliament is the stronger test.",
+        "soWhat": "For Indian businesses, actual decisions on regional security and bilateral projects matter more than guessing policy from proposed ministers.",
+        "take": "I would distinguish a coalition agreement from a government taking office.",
+        "watch": "Follow additional signed partners and the date of the confidence vote.",
+        "terms": [],
+        "image": null,
+        "photo": "Gadi Eisenkot",
+        "sources": [
+          {
+            "label": "Jerusalem Post · coalition agreement and remaining conditions",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916727",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Times of Israel · party announcement",
+            "url": "https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "Government formation can shape bilateral defence, technology and regional-security cooperation with India."
+      },
+      {
+        "id": "2026-12-02-us-job-openings",
+        "rank": 3,
+        "label": "2 Dec 2026",
+        "headline": "US job openings rise, but hiring gives a quieter signal",
+        "crux": "October’s US vacancies reached 7.7 million; hiring changed little, so the release does not establish a broad hiring boom.",
+        "summary": "American employers reported about 7.7 million job openings in October, up from a revised 7.5 million in September. Tuesday’s official release describes openings and hiring as little changed overall; hires were about 5.4 million. Vacancies are jobs employers say they want to fill, not people who have already started work. The figures describe October, not this morning’s economy.",
+        "why": "Employers can keep a vacancy open while delaying recruitment or seeking a scarce skill. That is why openings, hires and resignations need to be read together. Interest-rate expectations react to the wider labour picture, including wages and payrolls, rather than this release alone.",
+        "soWhat": "US demand and borrowing costs can affect Indian exporters, technology service clients and the direction of overseas investment flows.",
+        "take": "I would avoid turning a vacancy headline into a hiring-boom claim.",
+        "watch": "Check the next payroll release, wage growth and revisions to these figures.",
+        "terms": [],
+        "image": null,
+        "photo": "United States Bureau of Labor Statistics",
+        "sources": [
+          {
+            "label": "US Bureau of Labor Statistics · October release",
+            "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Quiver Quantitative · report on the release",
+            "url": "https://www.quiverquant.com/news/U.S.%2BJob%2BOpenings%2BReach%2B7.74%2BMillion%2Bin%2BOctober%2C%2BHighest%2BSince%2BMay%2B2024",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "economy",
+        "indiaLink": "US demand influences Indian service exports and global financing conditions."
+      },
+      {
+        "id": "2026-12-02-china-security",
+        "rank": 4,
+        "label": "2 Dec 2026",
+        "headline": "Xi hosts Kim while Washington questions Nvidia’s chip safeguards",
+        "crux": "Beijing reinforced ties with North Korea as US lawmakers examined Nvidia’s safeguards; neither event proves a new export-policy change.",
+        "summary": "Xi Jinping held talks with Kim Jong Un in Beijing on Tuesday, calling for protected strategic interests and stable trade ties. Separately, Nvidia’s Jensen Huang faced US congressional scrutiny over alleged Chinese access and chip diversion. Huang said he did not knowingly share confidential information or know the alleged intelligence connection. Those allegations have not become a finding of guilt.",
+        "why": "The events are separate, but both expose the tension between commercial connections and national security. China values a close neighbour on the Korean peninsula; Washington wants advanced computing controls to work. Diplomatic assurances and a company’s denials must be tested against agreements, investigation findings and enforcement.",
+        "soWhat": "Indian technology buyers should track actual licensing and supply changes, rather than assume a summit or hearing has already restricted chips.",
+        "take": "I would separate documented policy from claims made during political scrutiny.",
+        "watch": "Look for published export-control decisions and the investigation’s supported findings.",
+        "terms": [],
+        "image": null,
+        "photo": "Xi Jinping",
+        "sources": [
+          {
+            "label": "Chinese government / Xinhua · completed talks",
+            "url": "https://english.www.gov.cn/news/202612/01/content_WS6b0e8c0ac6d00ca5f9a0eadf.html",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Al Jazeera and Reuters · summit details",
+            "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Indian Express · Huang’s statement and congressional scrutiny",
+            "url": "https://indianexpress.com/article/world/nvidia-ceo-jensen-huang-breaks-silence-on-alice-huang-says-he-didnt-know-she-was-a-chinese-spy-10987057/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "us-china",
+        "indiaLink": "Changes in chip availability and Asian security can affect India’s computing investment and supply chains."
+      },
+      {
+        "id": "2026-12-02-australia-visa",
+        "rank": 5,
+        "label": "2 Dec 2026",
+        "headline": "Australia adds an onshore visa charge for specified applicants",
+        "crux": "An additional A$1,500 charge applies to specified in-country applications; students should check the category and exemptions before budgeting.",
+        "summary": "Australia has added an A$1,500 charge to specified visa applications made by people already inside the country, reporting published Tuesday explains. It took effect on November 28 and is additional to ordinary application fees. Covered categories include student, graduate and certain family visas. Exemptions exist, so this is not a charge on every foreign visitor or every application.",
+        "why": "An application lodged inside a country can have different costs and conditions from one lodged overseas. Staying for further study or moving to a graduate visa therefore needs a fresh budget. The relevant course, nationality and visa stream matter; the headline cannot establish an individual’s entitlement.",
+        "soWhat": "Indian students and families should check the current official pricing table before committing tuition or planning an extension.",
+        "take": "I would calculate the complete cost before treating an extension as affordable.",
+        "watch": "Check the applicable stream, exemption and fee at the actual filing date.",
+        "terms": [],
+        "image": null,
+        "photo": "Department of Home Affairs (Australia)",
+        "sources": [
+          {
+            "label": "Financial Express · changed charge and exemptions",
+            "url": "https://www.financialexpress.com/immigration/australia-adds-aud-1500-onshore-visa-charge-for-students-graduates-and-families/4398878/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Absolute Immigration · application-charge notice",
+            "url": "https://absoluteimmigration.com/news/new-1500-onshore-application-charge-for-australian-visas",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "wildcard",
+        "indiaLink": "Indian students extending their stay may face a higher total application bill."
+      }
+    ],
+    "markets": {
+      "dashboard": {
+        "id": "2026-12-02-market-dashboard",
+        "rank": 1,
+        "label": "2 Dec 2026",
+        "headline": "Indian shares retreat as IT leads the early decline",
+        "crux": "Both benchmarks were lower in separately timed morning readings; the index table preserves those times and the previous-session baselines.",
+        "summary": "Nifty fell to 25,649.20 in NSE’s morning reading, while the delayed Sensex feed showed 83,650.92. IT shares led the measured sector declines, while company news produced different signals within the Tata group. Rising oil and a weaker indicative rupee were additional cost risks, though these observations alone do not establish what caused each equity move.",
+        "why": "Index readings combine many businesses, so a falling benchmark can conceal a company-specific gain. TCS and Infosys depend partly on overseas spending, while HDFC Bank responds to domestic lending conditions. Today’s collection uses different quote clocks, including an older gold fixing, rather than pretending every asset was measured together.",
+        "soWhat": "Use the dashboard as a dated market reading, then separate a company’s earnings outlook from the direction of the whole index.",
+        "take": "I would avoid changing a long-term plan on one early reading.",
+        "watch": "Compare the closing breadth and sector moves with this morning’s observations.",
+        "terms": [],
+        "image": null,
+        "photo": "National Stock Exchange of India",
+        "sources": [
+          {
+            "label": "NSE · 09:48 IST observation",
+            "url": "https://www.nseindia.com/api/allIndices",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Yahoo · delayed Sensex, 09:35:03 IST",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Reuters / Business Recorder · previous-session context",
+            "url": "https://www.brecorder.com/news/40451547/indian-shares-drop-after-november-rally-most-tata-stocks-rise",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "dashboard",
+        "evidence": [
+          {
+            "value": 25649.2,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-02"
+          },
+          {
+            "value": 83650.92,
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "asOf": "2026-12-02"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "id": "2026-12-02-sector-driver",
+          "rank": 2,
+          "label": "2 Dec 2026",
+          "headline": "IT weakens while Tata listing expectations create a separate catalyst",
+          "crux": "IT and consumer indices fell this morning; Tuesday’s Tata listing reaction was a separate company catalyst, not proof of today’s cause.",
+          "summary": "NSE’s IT index fell 1.76%, consumer staples 1.09% and oil-and-gas 1.11% in the morning collection. Separately, Tuesday’s reporting linked gains in Tata Investment Corporation and Tata Chemicals to Tata Sons listing expectations. Brent financial futures were $92.45 a barrel at their earlier quote time. Gold’s latest posted PM rate was ₹1,25,271 per ten grams, from Tuesday, excluding taxes and making charges.",
+          "why": "A holding company can respond to hopes of unlocking investment value, while fuel users face a different cost calculation. InterGlobe Aviation is exposed to fuel costs; ONGC has upstream oil exposure. These business sensitivities are analysis, not evidence that either stock moved for that reason today.",
+          "soWhat": "Keep the company catalyst, sector decline and differently timed commodities separate when interpreting a portfolio’s movement.",
+          "take": "I would require the filing before valuing a possible listing benefit.",
+          "watch": "Check Tata’s exchange notices and the next posted bullion fixing.",
+          "terms": [],
+          "image": null,
+          "photo": "Tata Group",
+          "sources": [
+            {
+              "label": "NSE · sector changes",
+              "url": "https://www.nseindia.com/api/allIndices",
+              "accessedOn": "2026-12-02"
+            },
+            {
+              "label": "Reuters / Business Recorder · Tata shares and listing expectations",
+              "url": "https://www.brecorder.com/news/40451523/tata-group-stocks-add-834-million-as-tata-sons-moves-towards-listing",
+              "accessedOn": "2026-12-02"
+            },
+            {
+              "label": "Yahoo · dated Brent financial futures",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+              "accessedOn": "2026-12-02"
+            },
+            {
+              "label": "IBJA · latest posted gold fixing",
+              "url": "https://ibjarates.com/",
+              "accessedOn": "2026-12-02"
+            }
+          ],
+          "beat": "sectors",
+          "evidence": [
+            {
+              "value": -1.76,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": -1.09,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": -1.11,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 92.45,
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 125271,
+              "url": "https://ibjarates.com/",
+              "asOf": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-buffett-succession",
+          "rank": 3,
+          "label": "2 Dec 2026",
+          "headline": "Warren Buffett dies; Berkshire’s leadership transition was already in place",
+          "crux": "Berkshire confirmed Buffett’s death at 96; Greg Abel remains chief executive and Howard Buffett was already board chairman.",
+          "summary": "Berkshire Hathaway announced that Warren Buffett died peacefully on Tuesday at 96. The company called him chairman emeritus, meaning a retired honorary leader. Greg Abel is chief executive, and Howard Buffett was already board chairman after Warren’s earlier retirement from that role. The announcement does not describe an emergency replacement of a serving chief executive.",
+          "why": "A famous investor’s reputation and the systems of a large operating group are different assets. Succession arrangements reduce one source of uncertainty, but shareholders still need to assess capital allocation and business performance under existing leaders. Indian holding-company investors face the same question of institutional depth.",
+          "soWhat": "Readers studying Berkshire or holding companies such as Tata Investment should examine governance continuity, without assuming an Indian share-price effect.",
+          "take": "I would honour Buffett’s process without treating his name as a valuation.",
+          "watch": "Read Berkshire’s next governance and capital-allocation statements under its existing leaders.",
+          "terms": [],
+          "image": null,
+          "photo": "Warren Buffett",
+          "sources": [
+            {
+              "label": "Berkshire Hathaway · official announcement",
+              "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+              "accessedOn": "2026-12-02"
+            },
+            {
+              "label": "Akashvani · report, 2 Dec IST",
+              "url": "https://newsonair.gov.in/american-investor-and-philanthropist-warren-buffett-dies-at-96/",
+              "accessedOn": "2026-12-02"
+            }
+          ],
+          "beat": "result",
+          "evidence": [
+            {
+              "value": 96,
+              "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+              "asOf": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-monomark-bidding",
+          "rank": 4,
+          "label": "2 Dec 2026",
+          "headline": "Monomark opens bidding after raising money from anchor investors",
+          "crux": "Monomark’s fresh-share offer opens today; money raised funds the company, but allocation demand does not establish a listing gain.",
+          "summary": "Monomark Engineering’s public offer opens today at ₹60–65 a share, after raising ₹52.58 crore from anchor investors. The company provides industrial maintenance, project execution and metal-fabrication services. The offer is entirely fresh shares, with proceeds intended for the business rather than an existing shareholder’s exit. Bidding is scheduled to finish on December 4; final listing remains a separate exchange step.",
+          "why": "Anchor investors receive an allocation before public bidding under the offer rules. Their participation indicates demand, not a promise about future returns. For engineering-service firms, working capital matters because wages and materials may need payment before a customer settles its bill.",
+          "soWhat": "Compare Monomark’s customer concentration and cash collection with established engineering businesses, rather than use subscription excitement as a valuation method.",
+          "take": "I would read receivables and use of funds before the demand headlines.",
+          "watch": "Check final subscription, allotment and the exchange-confirmed listing notice.",
+          "terms": [
+            {
+              "term": "Anchor investors",
+              "meaning": "Institutions allocated shares before public bidding opens."
+            }
+          ],
+          "image": null,
+          "photo": "Initial public offering",
+          "sources": [
+            {
+              "label": "Moneycontrol · offer opening and anchor allocation",
+              "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+              "accessedOn": "2026-12-02"
+            },
+            {
+              "label": "RR Finance · dated offer fact sheet",
+              "url": "https://www.rrfinance.com/OurProducts/IPO_Upload_image/FactSheetSCH-1549.pdf",
+              "accessedOn": "2026-12-02"
+            }
+          ],
+          "beat": "ipo",
+          "evidence": [
+            {
+              "value": 60,
+              "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 65,
+              "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 52.58,
+              "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 4,
+              "url": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-india-mobilises-rs-52-6-crore-from-7-anchor-investors-ahead-of-ipo-14093338.html/amp",
+              "asOf": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-institutional-flows",
+          "rank": 5,
+          "label": "2 Dec 2026",
+          "headline": "Foreign buying slows sharply from Monday’s level",
+          "crux": "Tuesday’s foreign institutions remained net buyers, but bought much less than Monday; domestic institutions were modest net sellers.",
+          "summary": "Foreign institutions bought a net ₹604.06 crore in Tuesday’s cash-market session, while domestic institutions sold a net ₹119.36 crore. That is foreign buying, but much smaller than Monday’s reported buying. December’s month-to-date figure currently contains only its first completed trading day. None of these numbers measures orders arriving during this morning’s decline.",
+          "why": "Net purchases subtract a group’s total sales from purchases. They conceal disagreement between funds and cannot identify which companies attracted money. Large liquid names such as Reliance Industries and ICICI Bank are exposed to changing fund demand, but this report does not establish either as a beneficiary.",
+          "soWhat": "For your portfolio, compare several completed sessions alongside earnings and valuation; a positive flow number cannot certify a stock’s quality.",
+          "take": "I would treat flows as demand context rather than an investment thesis.",
+          "watch": "Read the next NSE release for today’s completed-session purchases and sales.",
+          "terms": [
+            {
+              "term": "Net purchases",
+              "meaning": "Purchases minus sales over the stated period."
+            }
+          ],
+          "image": null,
+          "photo": "National Stock Exchange of India",
+          "sources": [
+            {
+              "label": "NSE · completed-session institutional activity",
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "accessedOn": "2026-12-02"
+            }
+          ],
+          "beat": "flows",
+          "evidence": [
+            {
+              "value": 604.06,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-01"
+            },
+            {
+              "value": -119.36,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    "investing": [
+      {
+        "id": "2026-12-02-dip-slot-one",
+        "rank": 1,
+        "label": "2 Dec · dip research unavailable · session 1 Dec",
+        "headline": "No stock met the first near-low research slot",
+        "crux": "The price and business-quality rules produced no eligible dip candidate; the slot stays empty rather than substituting a weaker company.",
+        "summary": "A falling share price can mean a bargain, a damaged business or simply a lower growth expectation. Today’s near-low search found no company meeting all its price and business-quality rules. This research slot therefore stays unavailable. The exact screening shortfall is shown with the card, and there is no replacement symbol, valuation or verdict.",
+        "why": "Cheapness needs a comparison with earning power, debt and cash generation. Being close to an earlier low says only where the price sits in its own recent range. It does not explain why the market lowered its assessment.",
+        "soWhat": "An empty research slot is permission to wait, not a reason to relax your standards for the next falling stock.",
+        "take": "I would rather leave a slot blank than manufacture conviction.",
+        "watch": "Revisit the next screen after new closing prices and company disclosures.",
+        "terms": [],
+        "image": null,
+        "photo": "Value investing",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Screener.in: ITC Ltd.",
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "slot": "unavailable",
+        "unavailableReason": "Only 0 of 493 verified stocks met the quality screen and the 52-week-low rules on the latest session."
+      },
+      {
+        "id": "2026-12-02-dip-slot-two",
+        "rank": 2,
+        "label": "2 Dec · dip research unavailable · session 1 Dec",
+        "headline": "The second near-low slot also remains unfilled",
+        "crux": "No additional company passed the same dip rules, so this slot provides research context without a stock recommendation.",
+        "summary": "There is no second eligible near-low candidate today. This card does not nominate a company merely to fill the page. A business can pass a broad quality review yet fail the stricter price-position conditions used for these dip slots. The quality picks below are a different group and retain their original order.",
+        "why": "A watchlist is useful when it preserves a decision rule before excitement arrives. Changing the rule because a favourite share appears cheap makes past discipline meaningless. Fresh earnings, borrowing changes or a new closing price can justify another review; impatience cannot.",
+        "soWhat": "Keep your own research notes on what must improve before a company earns further attention, including how the thesis might fail.",
+        "take": "I would make the missing opportunity explicit rather than invent one.",
+        "watch": "Read the next dated results and price update before revisiting eligibility.",
+        "terms": [],
+        "image": null,
+        "photo": "Value investing",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Screener.in: ITC Ltd.",
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "slot": "unavailable",
+        "unavailableReason": "Only 0 of 493 verified stocks met the quality screen and the 52-week-low rules on the latest session."
+      },
+      {
+        "id": "2026-12-02-itc",
+        "rank": 3,
+        "label": "2 Dec · close 1 Dec · histories collected 28 Nov",
+        "headline": "ITC’s strong cash engine faces taxes and slower recent profit",
+        "crux": "ITC trades below its historical earnings multiple, but tobacco policy and the recent profit decline deserve equal attention.",
+        "summary": "ITC sells cigarettes, packaged consumer products, paper and agricultural products. Over five years, sales and profit each grew about 10% annually. Average return on capital was 36.8%, roughly that many rupees earned for each hundred committed. Debt was minimal and operating cash stayed positive in every year. The latest year-on-year profit comparison, however, fell about 18%.",
+        "why": "Tobacco generates cash but faces taxation, regulation and health-related demand risks. Expanding food and household brands needs advertising, shelf space and reliable execution. Those businesses can diversify revenue without immediately matching the economics of the established cigarette operation.",
+        "soWhat": "The earnings multiple is about 20.5 against a five-year median of 24.7; a lower multiple still needs a durable earnings case.",
+        "take": "I would balance the cash-generating franchise against policy and profit risks.",
+        "watch": "Check the next results for segment margins and operating cash generation.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings relative to money committed to the business."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by yearly profit per share."
+          },
+          {
+            "term": "operating cash",
+            "meaning": "Cash generated by the normal business before investment."
+          }
+        ],
+        "image": null,
+        "photo": "ITC Limited",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Screener.in: ITC Ltd.",
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "slot": "pick",
+        "symbol": "ITC",
+        "moat": "Brand",
+        "moatWhy": "Its established cigarette and consumer brands and retail presence support recognition and distribution. The company overview supports a brand advantage, not immunity from taxes or competing products.",
+        "thesis": [
+          "The longer sales and profit record shows steady expansion.",
+          "Operating cash generation remained positive throughout the period.",
+          "Established brands and distribution support repeat customer access."
+        ],
+        "breakers": [
+          "A lasting tobacco tax or regulatory shock would weaken cash generation.",
+          "Persistent profit decline alongside weaker operating cash would undermine the valuation case."
+        ],
+        "evidence": [
+          {
+            "value": 381871,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 4.76,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 36.8,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.01,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 10,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 10,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": -18.47,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 15.06,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 24.7,
+            "url": "https://www.screener.in/company/ITC/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 728.96,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "asOf": "2026-11-27"
+          },
+          {
+            "value": 409.5,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "asOf": "2026-12-01"
+          },
+          {
+            "value": 252.8,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "asOf": "2026-12-01"
+          },
+          {
+            "value": 20.47,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "asOf": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-02-tube-investments",
+        "rank": 4,
+        "label": "2 Dec · close 1 Dec · histories collected 28 Nov",
+        "headline": "Tube Investments grows quickly, but its valuation still asks a lot",
+        "crux": "The engineering group has strong historical growth and modest debt, while its earnings multiple still demands continued delivery.",
+        "summary": "Tube Investments makes engineering products including precision tubes, metal components and bicycles, with a wider industrial investment portfolio. Over five years, sales grew about 30% annually and profit about 17%. Average return on capital was 24.6%, with debt-to-equity at 0.11. Operating cash was positive in all five years. The latest year-on-year profit comparison rose about 39%.",
+        "why": "Industrial customers care about consistent quality, reliable delivery and production costs. Established manufacturing relationships can help, but demand remains linked to customers’ investment and vehicle cycles. New ventures can widen the opportunity while consuming cash before they earn satisfactory returns.",
+        "soWhat": "Its earnings multiple is about 64.5 against a five-year median of 73.2; below its own normal does not mean inexpensive.",
+        "take": "I would demand useful returns from expansion rather than admire growth alone.",
+        "watch": "Track segment earnings, investment spending and cash collection in the next filing.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings relative to money committed to the business."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by yearly profit per share."
+          },
+          {
+            "term": "operating cash",
+            "meaning": "Cash generated by the normal business before investment."
+          },
+          {
+            "term": "debt-to-equity",
+            "meaning": "Borrowing compared with shareholders’ capital."
+          }
+        ],
+        "image": null,
+        "photo": "Tube Investments of India",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Screener.in: Tube Investments of India Ltd.",
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "slot": "pick",
+        "symbol": "TIINDIA",
+        "moat": "None",
+        "moatWhy": "Its engineering capabilities and customer relationships are useful, but these sources do not establish an exclusive or lasting cost advantage across the whole group.",
+        "thesis": [
+          "Sales and profits expanded strongly over the longer period.",
+          "Borrowing remained modest against the equity base.",
+          "The business generated operating cash in every year reviewed."
+        ],
+        "breakers": [
+          "Rising investment without adequate cash generation would weaken the growth case.",
+          "A prolonged customer-demand slowdown could squeeze manufacturing utilisation and margins."
+        ],
+        "evidence": [
+          {
+            "value": 43422,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.16,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 24.6,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.11,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 30,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 17,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 39.4,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 44.1,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": -0.01,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 35.6,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 73.2,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 89.99,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "asOf": "2026-11-27"
+          },
+          {
+            "value": 3335.2,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "asOf": "2026-12-01"
+          },
+          {
+            "value": 2005.2,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "asOf": "2026-12-01"
+          },
+          {
+            "value": 64.47,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "asOf": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-02-navin-fluorine",
+        "rank": 5,
+        "label": "2 Dec · close 1 Dec · histories collected 28 Nov",
+        "headline": "Navin Fluorine’s growth comes with customer and plant-execution risks",
+        "crux": "The fluorochemicals business combines historical growth with a lower-than-usual multiple, while plant execution and cash conversion remain central.",
+        "summary": "Navin Fluorine makes fluorine-based chemicals used in industrial products and specialist applications. Over five years, sales grew about 23% annually and profit about 22%. Average return on capital was 16.4%; debt-to-equity was 0.28. Operating cash was positive in four of five years. The latest year-on-year profit comparison rose about 82%, which should not be projected indefinitely.",
+        "why": "Specialist chemical plants need safe operations, reliable product quality and customers willing to qualify the output. Capacity has to become usable sales before investment earns its keep. A large percentage profit rebound can also reflect a weak earlier comparison rather than a permanently faster growth rate.",
+        "soWhat": "The earnings multiple is about 59.4 against a five-year median of 70.5; the discount still leaves substantial growth expectations.",
+        "take": "I would follow plant delivery and cash, not extrapolate the rebound.",
+        "watch": "Check the next filing for commissioning progress, customer demand and operating cash.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings relative to money committed to the business."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by yearly profit per share."
+          },
+          {
+            "term": "operating cash",
+            "meaning": "Cash generated by the normal business before investment."
+          },
+          {
+            "term": "debt-to-equity",
+            "meaning": "Borrowing compared with shareholders’ capital."
+          }
+        ],
+        "image": null,
+        "photo": "Navin Fluorine International",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Screener.in: Navin Fluorine International Ltd.",
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "slot": "pick",
+        "symbol": "NAVINFLUOR",
+        "moat": "None",
+        "moatWhy": "Specialised chemistry and customer qualification may make replication difficult, but the cited history does not establish durable exclusivity or quantify customer switching costs.",
+        "thesis": [
+          "Longer-period sales and profit growth have both been strong.",
+          "Average returns on capital cleared the screen’s quality threshold.",
+          "Specialist chemical applications provide several routes for future demand."
+        ],
+        "breakers": [
+          "Commissioning delays or safety failures would damage the expansion case.",
+          "Persistent cash weakness or loss of key customer demand would weaken earnings quality."
+        ],
+        "evidence": [
+          {
+            "value": 53682,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.14,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 16.4,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.28,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 23,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 22,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 4,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 81.76,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 27.07,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": -0.01,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 178.65,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 70.5,
+            "url": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 241.47,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "asOf": "2026-11-27"
+          },
+          {
+            "value": 10614,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "asOf": "2026-12-01"
+          },
+          {
+            "value": 5440,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01122026.csv",
+            "asOf": "2026-12-01"
+          },
+          {
+            "value": 59.38,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+            "asOf": "2026-12-01"
+          }
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "2026-12-02-security-action",
+        "rank": 1,
+        "label": "2 Dec 2026",
+        "headline": "Update vulnerable iPhones; encryption research is a different kind of warning",
+        "crux": "WhatsApp describes active device malware requiring updates; cryptographers describe an impractical quantum attack, not broken internet banking.",
+        "summary": "WhatsApp is requiring affected iPhone users to update old operating software after detecting malware spread through infected websites. That is an active device risk. Separately, Anthropic’s newly reported research describes a theoretical quantum attack on certain lattice-based encryption mathematics. The Cryptography Incident Review Group says the attack is far beyond practical reach. It is not evidence that today’s banking encryption has been cracked.",
+        "why": "Security responses should follow the threat’s actual conditions. A software update can close a present weakness. A mathematical result may instead guide future standards and research, especially when it needs machines unavailable at useful scale. Conflating the two creates panic while delaying a fix people can install.",
+        "soWhat": "Update through your phone’s Settings and treat forwarded encryption-emergency links as suspicious; organisations should follow their security team’s guidance.",
+        "take": "I would prioritise a real patch over an alarming speculative headline.",
+        "watch": "Track official patched-device guidance and independent review of the research.",
+        "terms": [
+          {
+            "term": "lattice-based encryption",
+            "meaning": "Data protection built on difficult mathematical grid problems."
+          }
+        ],
+        "image": null,
+        "photo": "Computer security",
+        "sources": [
+          {
+            "label": "WhatsApp · device-protection notice",
+            "url": "https://faq.whatsapp.com/239772381906374/?cms_platform=iphone",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "SecurityWeek · research and expert response",
+            "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Cryptography Incident Review Group · original assessment",
+            "url": "https://cirg.org/statements/1/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "policy",
+        "tryThis": "Open Settings, General, Software Update, and install the latest version offered for your phone."
+      },
+      {
+        "id": "2026-12-02-amazon-ergo",
+        "rank": 2,
+        "label": "2 Dec 2026",
+        "headline": "Amazon releases model weights and announces a faster inference chip",
+        "crux": "Ergo offers downloadable coding-model weights, while Trainium3SR targets running AI more efficiently; company benchmarks still need testing on your work.",
+        "summary": "Amazon introduced Ergo on Tuesday, a model aimed at coding and longer software tasks whose weights can be downloaded. Weights are the learned settings needed to run the model. It also announced Trainium3SR, a chip designed for inference, meaning running an already trained model. Amazon reports strong coding results; those scores are not a guarantee on your own software.",
+        "why": "A business’s AI bill depends on more than answer quality. Hardware, time taken, repeated attempts and supervision all count. Hosting a model yourself can offer control over data and deployment, but adds infrastructure work. An announced chip is not the same as capacity already available everywhere.",
+        "soWhat": "Indian engineering teams can test a contained coding task before assuming a cheaper model reduces their total delivery cost.",
+        "take": "I would compare completed, checked work rather than headline benchmark rankings.",
+        "watch": "Check model licensing, regional availability and independent real-task evaluations.",
+        "terms": [
+          {
+            "term": "inference",
+            "meaning": "Running a trained model to produce an answer."
+          }
+        ],
+        "image": null,
+        "photo": "Amazon Web Services",
+        "sources": [
+          {
+            "label": "Amazon · Ergo model release",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Amazon · chip announcement",
+            "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Reuters · re:Invent coverage",
+            "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Try Ergo on a public test repository; compare correctness, review time and total cost with your current tool."
+      },
+      {
+        "id": "2026-12-02-aws-openai",
+        "rank": 3,
+        "label": "2 Dec 2026",
+        "headline": "AWS and OpenAI expand security tools and joint engineering support",
+        "crux": "Eligible AWS customers gain access to cyber models and a new joint deployment service; credits and model access have conditions.",
+        "summary": "AWS and OpenAI expanded their partnership Tuesday to help businesses use AI inside existing cloud systems. Eligible customers can access GPT-6 Cyber through Amazon Bedrock, while the newer GPT-6.2 Cyber is described as coming soon. The companies also announced joint engineering support inside customer environments. A credits programme targets eligible essential-services customers; it is not free, unrestricted access for everyone.",
+        "why": "A model demonstration can work while a production system fails on permissions, integration or review. Engineers who understand the customer’s infrastructure may close that gap. Security models also need clear authorisation and testing boundaries: finding a potential flaw is different from showing that a repair works.",
+        "soWhat": "Indian enterprises already using AWS can examine eligibility, data controls and integration costs before commissioning another stand-alone AI pilot.",
+        "take": "I would measure the repaired workflow rather than the model announcement.",
+        "watch": "Check regional availability, access requirements and customer results from completed deployments.",
+        "terms": [],
+        "image": null,
+        "photo": "Amazon Web Services",
+        "sources": [
+          {
+            "label": "Amazon · partnership terms and eligible access",
+            "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Indian Express · Bedrock cyber-model coverage",
+            "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-brings-gpt-6-cyber-to-amazon-bedrock-sam-altman-10987387/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "deal",
+        "tryThis": "Ask your cloud team to identify one authorised internal workflow, its baseline error rate and its review owner."
+      },
+      {
+        "id": "2026-12-02-samsung-india",
+        "rank": 4,
+        "label": "2 Dec · Indian availability began 1 Dec",
+        "headline": "Samsung’s smaller Galaxy Book reaches Indian shops",
+        "crux": "The new entry model went on sale in India yesterday; price, memory and real battery use matter more than its AI label.",
+        "summary": "Samsung’s new 14-inch Galaxy Book6 became available in India yesterday, starting at ₹74,990. The company announced it on November 30, with different memory and storage options. It offers connected Galaxy features and AI-assisted tools such as image cut-outs. Samsung claims up to 25 hours of video playback, which is a test condition rather than a promise for video calls and office work.",
+        "why": "Laptop families often share a name while using different processors, screens and memory. A lower entry price can therefore involve trade-offs that matter more than branding. Tools connected to a phone or tablet also need compatible devices and software, so their value depends on what you already own.",
+        "soWhat": "Students and office users should compare the exact configuration, warranty and total cost against their actual workload before paying for ecosystem convenience.",
+        "take": "I would choose useful memory and support before an AI badge.",
+        "watch": "Check independent battery tests and availability of the configuration you need.",
+        "terms": [],
+        "image": null,
+        "photo": "Samsung Galaxy Book",
+        "sources": [
+          {
+            "label": "Samsung · specifications, tests and availability",
+            "url": "https://news.samsung.com/in/samsung-makes-its-ai-enabled-laptop-series-more-accessible-with-the-latest-additions-to-its-galaxy-book6-lineup-in-india",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Mint · availability coverage",
+            "url": "https://www.livemint.com/technology/tech-news/samsung-expands-galaxy-book6-lineup-in-india-with-more-affordable-ai-laptop-check-price-and-features-11796121541110.html",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "india",
+        "tryThis": "At a store, open your usual browser tabs and document workload on the exact configuration under consideration."
+      },
+      {
+        "id": "2026-12-02-dorpo-local-media",
+        "rank": 5,
+        "label": "2 Dec · November launch · covered 1 Dec",
+        "headline": "Dorpo’s new player puts large film libraries inside the box",
+        "crux": "A November product announcement resurfaced in Tuesday’s coverage: local storage and playback support matter only with compatible files, screens and audio.",
+        "summary": "Tuesday’s technology coverage highlighted Dorpo’s UHP-3003SE, announced in November for the UK and Europe. The media player supports 8K video decoding and internal storage up to 48TB, according to the manufacturer. It is designed for stored film and music collections. This is not a newly launched Indian streaming service, and the original announcement predates today.",
+        "why": "Playing a high-resolution file requires a compatible chain: the file format, player, cable, display and audio system must work together. More pixels do not create missing detail in a poor source. Local storage can avoid repeated downloading, but adds storage management and hardware costs.",
+        "soWhat": "For Indian home-cinema buyers, confirm import support and actual format compatibility before comparing specification numbers with everyday streaming needs.",
+        "take": "I would spend on the viewing bottleneck before the largest specification.",
+        "watch": "Look for independent compatibility tests and any authorised Indian availability announcement.",
+        "terms": [],
+        "image": null,
+        "photo": "Digital media player",
+        "sources": [
+          {
+            "label": "Dorpo · original November product announcement",
+            "url": "https://dorpodigital.eu/dorpo-digital-announces-the-uhp-3003se/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "TechRadar · Tuesday coverage",
+            "url": "https://www.techradar.com/televisions/home-theater/dorpo-new-8k-player-2026",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "List the file formats, screen and audio connections you actually use before comparing a dedicated player."
+      }
+    ],
+    "psychology": [
+      {
+        "id": "2026-12-02-role-and-person",
+        "rank": 1,
+        "label": "2 Dec · 1967",
+        "headline": "A person’s assigned words can look like their private beliefs",
+        "concept": "Correspondence bias under an assigned role",
+        "study": {
+          "authors": "Edward E. Jones and Victor A. Harris",
+          "year": 1967,
+          "published": "1967-01-01",
+          "sample": 51,
+          "era": "classic"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Fundamental attribution error",
+        "sources": [
+          {
+            "label": "Jones and Harris · original paper, January issue",
+            "url": "https://crowdcognition.net/wp-content/uploads/2020/11/attributionOfAttitudes.pdf",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "summary": "A customer-service agent refuses a refund. You decide she is unhelpful, even though her employer wrote the rule. You can see what she did. You cannot directly see how much freedom she had, or what she would have done with different instructions.",
+        "belief": "We usually assume that someone’s argument or action reveals the attitude they chose to express, even when the setting constrains them.",
+        "experiment": "Jones and Harris asked 51 Duke students to judge a writer after reading an essay for or against Castro. Some readers were told the writer chose the position. Others saw instructions assigning it. Everyone then estimated the writer’s own view on a scale running from 10 to 70.",
+        "finding": "Even without choice, a pro-Castro essay produced an average inferred attitude of 44.10, against 22.87 for an anti-Castro essay. Readers noticed the constraint, but the words still strongly shaped their judgment of the person.",
+        "why": "Behaviour is the visible clue, while instructions and incentives sit in the background. Starting from what someone said is easy; reconstructing the alternatives they actually had takes additional thought. This is a useful explanation of the pattern, not a brain mechanism demonstrated by this experiment.",
+        "examples": [
+          "A bank employee follows a lending rule; ask about discretion before deciding the person dislikes your application.",
+          "A colleague argues the management position in a meeting; privately ask what options were available."
+        ],
+        "soWhat": "Before making a lasting judgment about character, separate the person’s decision from the role’s requirements.",
+        "useThisWeek": "In one frustrating interaction, ask what the other person was actually allowed to do.",
+        "limits": "This was a small US student study using political essays. It does not excuse harmful conduct or prove every judgment ignores context.",
+        "take": "Ask about the constraint before deciding what the action reveals."
+      },
+      {
+        "id": "2026-12-02-generate-an-answer",
+        "rank": 2,
+        "label": "2 Dec · 1978",
+        "headline": "An answer you produce can stick better than one you read",
+        "concept": "The generation effect",
+        "study": {
+          "authors": "Norman J. Slamecka and Peter Graf",
+          "year": 1978,
+          "published": "1978-11-01",
+          "sample": 24,
+          "era": "classic"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Generation effect",
+        "sources": [
+          {
+            "label": "Slamecka and Graf · original paper, November issue",
+            "url": "https://srh.agency/wp-content/uploads/2025/06/The_Generation_Effect_Delineation_of_a_Phenomenon.pdf",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "summary": "You read a neat explanation and feel you have learned it. Later, the sentence disappears. Yet a word you struggled briefly to supply can remain available. The difference may be what you did during learning, rather than how polished the explanation looked.",
+        "belief": "It seems sensible that seeing a complete answer should teach it at least as well as filling in part of it yourself.",
+        "experiment": "In their first experiment, Slamecka and Graf tested 24 Toronto students. Some read complete word pairs; others generated the second word from a cue and initial letter. A prompt such as rapid–f called for fast. The study used 100 items across five rules, followed by a recognition test.",
+        "finding": "Students recognised more generated answers than read answers across the different rules. Generation errors had a median rate of 6% and were excluded from recognition scoring. The advantage appeared under both timed and self-paced presentation, rather than depending on unlimited time.",
+        "why": "Supplying an answer makes you use a relationship, such as meaning or rhyme, instead of only looking at printed words. That extra connection can provide another route back to the answer. The exact mechanism remains debated; effort alone is not a guarantee of useful learning.",
+        "examples": [
+          "Before opening a training slide’s answer, complete its missing business term from a clue.",
+          "When learning Hindi vocabulary, produce the word from a meaning before displaying the full pair."
+        ],
+        "soWhat": "Make a small, answerable gap in your learning material, then check what you produced against a reliable explanation.",
+        "useThisWeek": "Convert a few notes into cue-and-answer pairs, and attempt each cue before revealing its answer.",
+        "limits": "The first experiment was small and used word recognition. Generating an incorrect complex explanation without correction may produce a different outcome.",
+        "take": "Give yourself a useful blank before revealing the answer."
+      },
+      {
+        "id": "2026-12-02-retrieval-practice",
+        "rank": 3,
+        "label": "2 Dec · 2006",
+        "headline": "Closing the notes can improve what you remember next week",
+        "concept": "Retrieval practice after studying",
+        "study": {
+          "authors": "Henry L. Roediger III and Jeffrey D. Karpicke",
+          "year": 2006,
+          "published": "2006-03-01",
+          "sample": 120,
+          "era": "classic"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Testing effect",
+        "sources": [
+          {
+            "label": "Roediger and Karpicke · original paper, experiment one",
+            "url": "https://www.homeworkforyou.com/static_media/uploadedfiles/Roediger_Karpicke_2006.pdf",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "summary": "You reread a briefing until it feels familiar, then struggle to explain it over dinner. Familiarity while the text is visible is different from retrieving its ideas later. A small test can be part of learning rather than just an exam of what you already know.",
+        "belief": "We tend to think another reading strengthens memory, while a test merely reveals how much learning has already happened.",
+        "experiment": "Roediger and Karpicke’s first experiment involved 120 Washington University students. They studied short passages, then either read them again or tried writing the ideas from memory without feedback. Later, they recalled the passages after five minutes, two days or a week. The final score counted correctly remembered ideas.",
+        "finding": "After five minutes, rereading led, 81% to 75%. A week later, the earlier-test condition remembered 56%, while rereading remembered 42%. The immediate feeling of fluency and the later ability to retrieve therefore pointed in different directions.",
+        "why": "Looking at a page supplies cues you will not have when speaking or solving a problem. Trying to retrieve rehearses the later demand of bringing information back without those cues. A failed attempt also exposes a gap worth repairing, although the experiment’s tests themselves offered no feedback.",
+        "examples": [
+          "After reading today’s policy card, close it and explain the change to a friend.",
+          "Before a client meeting, recall the key customer facts without reopening the presentation."
+        ],
+        "soWhat": "When the goal is remembering next week, include recall practice rather than judging learning only by how easy rereading feels.",
+        "useThisWeek": "Close one card, write its main point from memory, then reopen it to correct any error.",
+        "limits": "These were student experiments with short passages. The precise gain is not a promise for every subject, learner or exam.",
+        "take": "Practise bringing the idea back, not just seeing it again."
+      },
+      {
+        "id": "2026-12-02-emotion-measures",
+        "rank": 4,
+        "label": "2 Dec · 2026",
+        "headline": "A brain scan does not give a simple emotional-control score",
+        "concept": "Different measures of emotional control need not agree",
+        "study": {
+          "authors": "Maurizio Sicorello, Jenny Zaehringer and the NIDER Consortium",
+          "year": 2026,
+          "published": "2026-10-28",
+          "sample": 2175,
+          "era": "recent"
+        },
+        "terms": [
+          {
+            "term": "amygdala",
+            "meaning": "A brain region involved in emotional processing."
+          }
+        ],
+        "image": null,
+        "photo": "Emotion regulation",
+        "sources": [
+          {
+            "label": "Sicorello and colleagues · open original Nature paper",
+            "url": "https://www.nature.com/articles/s41586-026-11203-1?error=cookies_not_supported",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "summary": "Someone says they are good at staying calm. Another person feels calmer during a difficult task. A brain scan shows a different pattern again. It is tempting to treat these as interchangeable scores for one hidden ability. A large new analysis asks whether that shortcut works.",
+        "belief": "We often assume that self-reports, changes in feelings and activity in supposed control regions all measure the same emotional-control skill.",
+        "experiment": "Sicorello and colleagues brought together 40 brain-imaging datasets involving 2,175 people. They compared questionnaires about reframing situations, reported feelings during tasks, and changes in the amygdala, a region involved in emotion. They also tested links with the brain regions commonly described as supporting regulation.",
+        "finding": "The three measures did not converge on a common core, and none showed the expected link with the usual control circuits. Some pairwise relationships existed; the finding is not that every measure is unrelated to everything else. It challenges a single-score interpretation.",
+        "why": "Saying how you usually cope, describing one immediate feeling and measuring a response during a laboratory task are different jobs. A signal can distinguish conditions within one person without ranking people accurately. The lesson is about matching a measurement to its claim, rather than dismissing emotional skills.",
+        "examples": [
+          "A workplace wellness score should not become a judgment that a colleague cannot manage emotions.",
+          "After a difficult family conversation, judge the response and its consequences rather than a personality label."
+        ],
+        "soWhat": "Ask what an emotional-control score actually measures before accepting it as a broad description of yourself or someone else.",
+        "useThisWeek": "Choose one coping goal you can observe, such as pausing before a reply, and record its real-life outcome.",
+        "limits": "The analysis concerns these laboratory tasks and measures. It does not show that reframing never helps or that psychological care is ineffective.",
+        "take": "A precise-looking measure still needs a precise claim."
+      },
+      {
+        "id": "2026-12-02-guided-procrastination",
+        "rank": 5,
+        "label": "2 Dec · 2025",
+        "headline": "Guided online help reduced students’ procrastination in a trial",
+        "concept": "Guided support for persistent procrastination",
+        "study": {
+          "authors": "Arpana Amarnath, Sevin Ozmen, Chris van Klaveren and colleagues",
+          "year": 2025,
+          "published": "2025-09-29",
+          "sample": 403,
+          "era": "recent"
+        },
+        "terms": [
+          {
+            "term": "effect size",
+            "meaning": "A standardised measure of a difference’s magnitude."
+          }
+        ],
+        "image": null,
+        "photo": "Procrastination",
+        "sources": [
+          {
+            "label": "Amarnath and colleagues · original trial",
+            "url": "https://www.sciencedirect.com/science/article/pii/S221478292500079X",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Europe PMC · original-paper abstract and publication date",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41080972&resultType=core&format=json",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "summary": "You know the assignment matters and still postpone starting. Another productivity tip may briefly feel motivating, then disappear when the work feels uncomfortable. A recent trial tested a guided programme rather than assuming that knowing the right advice is enough to change a repeated habit.",
+        "belief": "It is easy to treat persistent delay as laziness and assume students simply need a firmer reminder to get on with it.",
+        "experiment": "Amarnath and colleagues randomly assigned 403 university students to the guided online GetStarted programme or a waiting list. There were 199 students in the programme group and 204 controls. The main comparison measured self-reported procrastination after four weeks. Researchers also followed the programme group for six months.",
+        "finding": "The programme reduced procrastination relative to the waiting list, with an effect size of 0.40, a moderate-sized difference. The programme group’s improvement persisted at follow-up. That later finding lacked the same untreated comparison and should not be read as identical evidence of long-term cause.",
+        "why": "Knowing that a task matters does not remove the discomfort of starting or provide support when a plan slips. Structured practice and guidance can help turn advice into repeated behaviour. This trial tested a package, so it cannot identify one ingredient as the sole reason people improved.",
+        "examples": [
+          "A student can bring a repeatedly delayed assignment into a structured support programme instead of collecting more motivational videos.",
+          "At work, a regular review can focus on the actual starting barrier rather than another vague promise to be disciplined."
+        ],
+        "soWhat": "Persistent procrastination may respond to organised support; this study does not establish that one quick productivity hack produces the same benefit.",
+        "useThisWeek": "Name one repeated delay, identify its starting barrier and arrange a specific support check-in.",
+        "limits": "The study used self-reported student outcomes and a waiting-list comparison. Benefits cannot be assumed for every worker or for unrelated mental-health outcomes.",
+        "take": "Treat repeated delay as a problem to support, not a character verdict."
+      }
+    ],
+    "marketing": [
+      {
+        "id": "2026-12-02-clear-water",
+        "rank": 1,
+        "label": "India · 27 Nov 2026",
+        "headline": "CLEAR uses a burger-joint joke to make water hygiene visible",
+        "crux": "CLEAR’s recent Hrithik film borrows an obvious food-hygiene concern to prompt the same question about packaged drinking water.",
+        "summary": "CLEAR Premium Water’s Paani Ho Toh CLEAR film, reported on November 27, places Hrithik Roshan at a burger joint. He rejects unhygienic food handling, turning a familiar objection into a question about drinking water. The Indian campaign promotes the brand’s purification and bottling process through a humorous film. The available reports do not name an agency or publish sales results.",
+        "why": "Water quality is difficult to judge by looking at a sealed bottle. Food handling gives the audience a visible comparison before the message moves to a less visible production process. The psychological interpretation is a transfer of an existing hygiene concern, not a measured change in behaviour.",
+        "soWhat": "Marketers can start with a concrete scene customers already understand, then explain the product’s less visible promise with evidence.",
+        "take": "I would borrow the demonstration structure, then substantiate the hygiene claim.",
+        "watch": "Look for published brand-lift or sales results beyond the launch coverage.",
+        "terms": [],
+        "image": null,
+        "photo": "Bottled water",
+        "sources": [
+          {
+            "label": "ET Brand Equity · campaign and brand statements",
+            "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/clear-premium-water-unveils-paani-ho-toh-clear-campaign-ft-hrithik-roshan/136209182",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "IMPACT · film description",
+            "url": "https://www.impactonnet.com/more-from-impact/hrithik-roshan-serves-up-a-hygiene-lesson-in-clears-paani-ho-toh-clear-tvc-17832.html",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "region": "India",
+        "brand": "CLEAR Premium Water",
+        "agency": "No agency was named in the campaign reports checked.",
+        "objective": "Make water hygiene salient and strengthen trust in the brand’s bottling process.",
+        "insight": "People readily reject visibly unhygienic food but may not examine how their drinking water was handled.",
+        "channels": "Brand film and digital video; the reports also describe it as a television commercial.",
+        "results": "No measured sales, brand-lift or campaign-conversion results were published in the sources checked."
+      },
+      {
+        "id": "2026-12-02-licious-choice",
+        "rank": 2,
+        "label": "India · 26 Nov 2026",
+        "headline": "Licious makes being fussy a reason to open its app",
+        "crux": "The recent campaign turns picky meat preferences into a positive identity and connects that identity to the app’s product choice.",
+        "summary": "Licious launched Choosy Logon Ki Choice in coverage dated November 26. Its Hinglish films celebrate people who care about particular meat and seafood preferences, then point to product choice on the app. Distribution spans YouTube, Meta, MyGate and JioHotstar. The company described reach ambitions, but the reports checked do not publish achieved reach, sales or customer-acquisition results.",
+        "why": "A shopper can hear fussy as criticism or as evidence of good judgment. Reframing that identity lets the brand make detailed preferences socially acceptable. The product range then supplies a practical reason to act. This is an interpretation of the creative idea, not proof that the framing increased orders.",
+        "soWhat": "For Indian marketers, connect an audience identity to a real product capability instead of stopping at an amusing character sketch.",
+        "take": "I would test whether the story changes app discovery and repeat orders.",
+        "watch": "Ask for achieved campaign reach and repeat-purchase results after the rollout.",
+        "terms": [],
+        "image": null,
+        "photo": "Licious",
+        "sources": [
+          {
+            "label": "afaqs · campaign and quoted company plans",
+            "url": "https://www.afaqs.com/news/advertising/licious-puts-choosy-meat-buyers-at-the-centre-of-new-campaign-12843545",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Licious · campaign film",
+            "url": "https://www.youtube.com/embed/pZD6bltQR18",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "region": "India",
+        "brand": "Licious",
+        "agency": "No external creative agency was named in the report checked.",
+        "objective": "Make the app the preferred destination for customers with specific meat and seafood preferences.",
+        "insight": "A picky preference can be a badge of discernment when the product genuinely offers enough choice.",
+        "channels": "Two Hinglish films across YouTube, Meta, MyGate and JioHotstar.",
+        "results": "No achieved campaign outcomes were published. Company reach aims and delivery-service claims are plans or product claims, not measured advertising results."
+      },
+      {
+        "id": "2026-12-02-duolingo-visa",
+        "rank": 3,
+        "label": "India · 24 Nov 2026",
+        "headline": "Duolingo turns a visa prayer into a first language lesson",
+        "crux": "Visa Paath meets prospective migrants at a familiar cultural touchpoint, using translated prayers to introduce language practice.",
+        "summary": "Duolingo and agency Talented’s Visa Paath campaign, reported on November 24, offers free prayer booklets at Indian visa temples. The prayers are translated into nine foreign languages and offered in print and audio. The idea connects an existing ritual around moving abroad with a first step into language learning. It does not claim that learning or praying changes a visa decision.",
+        "why": "People preparing to migrate already have motivation, but an app can still feel like another task. Meeting them at a familiar moment reduces the distance between intention and a small action. The cultural link works only if it feels respectful and the next learning step is easy.",
+        "soWhat": "Marketers can find the moment customers are already preparing for a change, then offer a useful, low-effort beginning.",
+        "take": "I would borrow the timing insight without assuming cultural relevance guarantees adoption.",
+        "watch": "Look for reported booklet use and subsequent learning activity, not impressions alone.",
+        "terms": [],
+        "image": null,
+        "photo": "Duolingo",
+        "sources": [
+          {
+            "label": "MediaNews4u · brand and agency account of the campaign",
+            "url": "https://www.medianews4u.com/duolingo-and-talented-launch-visa-paath-to-turn-visa-prayers-into-language-lessons/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "BestMediaInfo · campaign mechanism",
+            "url": "https://bestmediainfo.com/ad-craft/duolingo-taps-indias-visa-temple-culture-for-its-latest-campaign-12836920",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "region": "India",
+        "brand": "Duolingo",
+        "agency": "Talented",
+        "objective": "Introduce language learning to Indians preparing to live abroad.",
+        "insight": "A familiar visa-prayer ritual marks an existing moment of motivation to prepare for a new country.",
+        "channels": "Free printed and audio booklets at visa temples, a campaign film and a route into app learning.",
+        "results": "No measured booklet uptake, app conversion or learning-retention results were published in the sources checked."
+      },
+      {
+        "id": "2026-12-02-mcdonalds-home-alone",
+        "rank": 4,
+        "label": "Global · 17 Nov announcement · US offer 1 Dec 2026",
+        "headline": "McDonald’s brings Kevin back to turn nostalgia into a meal",
+        "crux": "The November campaign announcement became a US menu launch yesterday, linking familiar film memories to a specific product and collectibles.",
+        "summary": "McDonald’s Home Alone campaign brings Macaulay Culkin back as Kevin McCallister, then connects the film’s playful spirit to a limited-time meal and collectible socks. Announced on November 17, the US offer started yesterday at participating restaurants. Wieden+Kennedy Toronto created the wider campaign, with Leo UK adapting UK work. No completed sales-lift result was published in the sources checked.",
+        "why": "Familiar characters give a brand a shared emotional shortcut, but recognition alone does not create a purchase reason. A named meal, physical collectible and retail availability turn the memory into an action. Nostalgia is the creative mechanism here; an uplift in emotion or sales has not been demonstrated.",
+        "soWhat": "Indian marketers can connect an established cultural memory to a clear product experience, while checking rights and local relevance.",
+        "take": "I would judge the product connection rather than celebrity recognition alone.",
+        "watch": "Look for incremental sales and customer response after the seasonal offer.",
+        "terms": [],
+        "image": null,
+        "photo": "Home Alone",
+        "sources": [
+          {
+            "label": "McDonald’s · original campaign and US availability",
+            "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "LBB · credited agencies and creative production",
+            "url": "https://lbbonline.com/news/macaulay-culkin-Kevin-McCallister-mcdonald-christmas?edition=usa",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "Creative Salon · UK adaptation",
+            "url": "https://creative.salon/articles/work/mcdonald-s-home-alone-campaign-leo-uk",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "region": "Global",
+        "brand": "McDonald’s",
+        "agency": "Wieden+Kennedy Toronto; Leo UK for the UK adaptation.",
+        "objective": "Make the holiday menu and restaurant experience feel playful and worth revisiting.",
+        "insight": "Shared childhood entertainment can make a seasonal product immediately recognisable across generations.",
+        "channels": "Campaign film, limited-time restaurant meal, collectible socks, digital and in-person fan experiences.",
+        "results": "No measured campaign sales lift or incremental customer visits were published in the sources checked."
+      },
+      {
+        "id": "2026-12-02-globalgiving-match",
+        "rank": 5,
+        "label": "Global · 1–2 Dec 2026",
+        "headline": "GlobalGiving gives donors a deadline and a shared matching pool",
+        "crux": "The ongoing GivingTuesday appeal combines a timed fundraising window with proportional matching; the final match is not a guaranteed one-for-one bonus.",
+        "summary": "GlobalGiving’s GivingTuesday appeal runs December 1–2, ending at noon US Eastern time today. It offers a $500,000 matching pool shared proportionally between eligible projects, not a guaranteed equal match for every gift. The website combines project choice, donor stories and social reminders. No agency is credited, and final campaign results were not available at the morning reading.",
+        "why": "A deadline supplies a reason to act now, while matching makes a donor feel their contribution goes further. The exact rule matters: a proportional pool changes with everyone else’s donations. AP’s reporting also describes pressure on small donors, making clear communication more useful than exaggerated urgency.",
+        "soWhat": "NGOs can borrow the clear action window and visible mechanism, while showing eligibility and reporting how funds are used.",
+        "take": "I would make the matching arithmetic as visible as the emotional appeal.",
+        "watch": "Check the final fundraising total and allocated matches after the window closes.",
+        "terms": [],
+        "image": null,
+        "photo": "GlobalGiving",
+        "sources": [
+          {
+            "label": "GlobalGiving · live campaign, rules and channels",
+            "url": "https://icl.globalgiving.org/giving-tuesday/",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "AP / Spectrum News · small-donor fundraising context",
+            "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/01/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices",
+            "accessedOn": "2026-12-02"
+          },
+          {
+            "label": "GlobalGiving · detailed matching terms",
+            "url": "https://www.globalgiving.org/leaderboards/givingtuesday-2026/terms/",
+            "accessedOn": "2026-12-02"
+          }
+        ],
+        "region": "Global",
+        "brand": "GlobalGiving",
+        "agency": "GlobalGiving’s own team; no external agency was credited.",
+        "objective": "Mobilise donations to participating nonprofit projects during GivingTuesday.",
+        "insight": "A time limit and additional matching funds give existing goodwill a specific moment and mechanism for action.",
+        "channels": "Campaign website and project pages, donor stories, social updates and reminders on Facebook, Instagram and LinkedIn.",
+        "results": "The matching pool is an announced incentive, not a campaign outcome. No final fundraising total or incremental donation lift was available at the morning reading."
+      }
+    ]
+  }
+}
