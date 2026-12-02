@@ -18,7 +18,15 @@
       if (top) root.style.setProperty('--top', top);
       if (bottom) root.style.setProperty('--bottom', bottom);
     });
-    try { window.parent.postMessage({type:'sky:ready'}, '*'); } catch { /* Sky also sends on load. */ }
+    // Hello to Sky, with the bottom bar's colour so Sky can carry it on behind the home bar.
+    const hello = () => {
+      const bar = document.querySelector('.sectionbar');
+      const color = bar ? getComputedStyle(bar).backgroundColor : '';
+      try { window.parent.postMessage({type:'sky:ready', bar: color}, '*'); } catch { /* Sky also sends on load. */ }
+    };
+    hello();
+    document.addEventListener('DOMContentLoaded', hello, {once:true});
+    new MutationObserver(hello).observe(root, {attributes:true, attributeFilter:['data-appearance']});
   }
   // Dark is the default; "system" follows the device.
   const resolve = value => value === 'light' || value === 'system' ? value : 'dark';
