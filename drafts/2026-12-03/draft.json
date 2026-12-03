@@ -1,0 +1,1744 @@
+{
+  "date": "2026-12-03",
+  "top3": [
+    {
+      "cardId": "2026-12-03-parliament-next",
+      "line": "The seat changes face their next parliamentary hurdle."
+    },
+    {
+      "cardId": "2026-12-03-hormuz-energy",
+      "line": "A tanker strike and Iran’s threats keep energy routes exposed."
+    },
+    {
+      "cardId": "2026-12-03-hasina-threat",
+      "line": "A Bangladeshi aide’s threat against Hasina raises diplomatic stakes."
+    }
+  ],
+  "coverage": {
+    "top1": "2026-12-03-coalition-fallout",
+    "top2": "2026-12-03-parliament-next",
+    "top3": "2026-12-03-coalition-fallout",
+    "top4": "2026-12-03-parliament-next",
+    "top5": "2026-12-03-coalition-fallout",
+    "india1": "2026-12-03-parliament-next",
+    "india2": "skip: The halwai jibe adds party rhetoric to the same parliamentary dispute, without a distinct policy or economic development. The edition covers the vote, legal steps and coalition consequences instead.",
+    "india3": "2026-12-03-coalition-fallout",
+    "india4": "2026-12-03-coalition-fallout",
+    "india5": "skip: A relative losing a party position is a narrower internal-party consequence. The recorded-vote dispute is covered, while the family angle does not merit a separate card.",
+    "world1": "2026-12-03-us-defense-budget",
+    "world2": "2026-12-03-israel-transition",
+    "world3": "skip: Yesterday’s edition already covered Russian attacks on Ukrainian civilian infrastructure. This supplied headline does not establish a distinct new development beyond that coverage.",
+    "world4": "2026-12-03-epstein-disclosure",
+    "world5": "2026-12-03-hormuz-energy",
+    "business1": "skip: Yesterday’s edition already covered Warren Buffett’s death and succession implications. The supplied headline repeats that development rather than adding a new verified consequence.",
+    "business2": "2026-12-03-jio-accenture",
+    "business3": "2026-12-03-hormuz-energy",
+    "business4": "2026-12-03-honda-alpha",
+    "business5": "2026-12-03-sector-and-input-costs",
+    "tech1": "2026-12-03-gta-boxed-sales",
+    "tech2": "skip: This Cricinfo playing-eleven item is sports coverage placed in the technology feed, without a consequential AI or technology development.",
+    "tech3": "2026-12-03-chrome-security",
+    "tech4": "2026-12-03-gta-boxed-sales",
+    "tech5": "skip: The Galaxy colour leak is an unconfirmed cosmetic detail. Security fixes, enterprise deployment, clinical validation and distribution rights have greater demonstrated consequences."
+  },
+  "sections": {
+    "india": [
+      {
+        "id": "2026-12-03-parliament-next",
+        "rank": 1,
+        "label": "3 Dec 2026",
+        "headline": "Rajya Sabha’s vote is the next hurdle for the seat changes",
+        "crux": "The Upper House resumes consideration today; passing it would still leave state ratification and presidential assent before the constitutional change becomes law.",
+        "summary": "Rajya Sabha is due to continue debating and vote on the delimitation-linked bills today after Wednesday’s debate. The proposed constitutional change would still need approval from at least half the states before presidential assent. That separates today’s parliamentary contest from actual implementation. Meanwhile, RJD leaders’ accounts of their Lok Sabha votes conflict with paper-slip records reported by The Indian Express.",
+        "why": "The central dispute is how a larger legislature preserves states’ relative political voice while introducing women’s reservation. The government’s claim of empowerment and opponents’ electoral concerns address different parts of that design. A speech, a disputed vote account and a legally completed amendment are different kinds of evidence.",
+        "soWhat": "Your future constituency and representation depend on the final rules and timetable, not simply which side wins a television argument.",
+        "take": "I would read the allocation rules before treating the dispute as settled.",
+        "watch": "Follow the official division record and subsequent state-ratification notices.",
+        "terms": [
+          {
+            "term": "delimitation",
+            "meaning": "Redrawing electoral boundaries and allocating representative seats."
+          },
+          {
+            "term": "ratification",
+            "meaning": "Formal approval by the required state legislatures."
+          }
+        ],
+        "image": null,
+        "photo": "Parliament of India",
+        "sources": [
+          {
+            "label": "DD India · parliamentary proceedings",
+            "url": "https://ddindia.co.in/2026/12/final-lap-for-delimitation-womens-reservation-bills-rajya-sabha-to-hold-16-hour-debate-today-after-lok-sabha-nod/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Indian Express · today’s remaining legal steps",
+            "url": "https://indianexpress.com/article/india/delimitation-linked-bills-in-rajya-sabha-today-what-next-10989129/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Indian Express · disputed recorded votes",
+            "url": "https://indianexpress.com/article/political-pulse/rjd-misa-bharti-abhay-sinha-voted-yes-delimitation-lok-sabha-records-tejashwi-yadav-10988344/lite/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-03-wilful-default-draft",
+        "rank": 2,
+        "label": "3 Dec 2026",
+        "headline": "RBI proposes a higher threshold for naming wilful defaulters",
+        "crux": "A draft raises the reporting threshold from ₹25 lakh to ₹50 lakh; it changes a proposed classification rule, not the obligation to repay.",
+        "summary": "The Reserve Bank of India proposes raising the minimum outstanding amount for wilful-default classification from ₹25 lakh to ₹50 lakh. The draft was released Wednesday, with comments due by December 28 and a proposed start next April. It also proposes replacing the existing committee process with a board-designated authority and safeguards. These are consultation proposals, not rules already in force.",
+        "why": "Wilful default is different from being unable to pay: the classification concerns deliberate non-payment or misuse under the applicable rules. RBI says smaller cases consume substantial administrative effort while representing a small share of liabilities. Streamlining that work still requires fair hearings and consistent decisions.",
+        "soWhat": "Borrowers below the proposed threshold would still owe their loans; banks and small businesses should examine the final procedural safeguards.",
+        "take": "I would judge efficiency and due process together, rather than the threshold alone.",
+        "watch": "Read the final directions after the public-comment deadline closes.",
+        "terms": [
+          {
+            "term": "Wilful default",
+            "meaning": "Deliberate failure to repay under the lending rules."
+          }
+        ],
+        "image": null,
+        "photo": "Reserve Bank of India",
+        "sources": [
+          {
+            "label": "RBI · original draft announcement",
+            "url": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64107",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "ANI / The Tribune · proposal and consultation",
+            "url": "https://www.tribuneindia.com/news/business/rbi-proposes-doubling-wilful-defaulter-threshold-to-rs-50-lakh/amp/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "policy",
+        "economicData": true,
+        "previousValue": "Existing wilful-default classification and reporting threshold: ₹25 lakh.",
+        "trend": "Draft proposes ₹50 lakh prospectively from 1 April 2027; it is not a debt waiver."
+      },
+      {
+        "id": "2026-12-03-honda-alpha",
+        "rank": 3,
+        "label": "3 Dec 2026",
+        "headline": "Honda’s Indian electric SUV offers two very different price models",
+        "crux": "Honda launched the locally made Alpha, but the lower battery-service headline is not the same as buying the car and battery outright.",
+        "summary": "Honda launched its India-made Alpha electric SUV Wednesday, with an introductory purchase price starting at ₹18.99 lakh. A separate battery-service model starts at ₹10.89 lakh and adds battery-financing costs linked to usage. Bookings have opened, with deliveries planned for January. The company says production will be in Tapukara, Rajasthan; announced range and ownership benefits remain subject to their stated conditions.",
+        "why": "An electric vehicle’s affordability depends on financing, charging access, distance travelled and resale terms, as well as the showroom price. Separating the battery bill lowers the initial amount without making energy storage free. Local production also brings another competitor into India’s electric-car market.",
+        "soWhat": "Compare total costs over your expected usage, including charging and battery terms, before comparing the two advertised entry prices.",
+        "take": "I would price the whole ownership period before choosing a financing model.",
+        "watch": "Check the signed battery terms and actual delivery schedule before paying.",
+        "terms": [
+          {
+            "term": "battery-service model",
+            "meaning": "A separate arrangement for financing or using the battery."
+          }
+        ],
+        "image": null,
+        "photo": "Honda Cars India",
+        "sources": [
+          {
+            "label": "Honda Cars India · launch terms and delivery plan",
+            "url": "https://www.hondacarindia.com/press-release/honda-partners-with-leading-charging-infrastructure-players",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Autocar India · launch reporting",
+            "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "business"
+      },
+      {
+        "id": "2026-12-03-coalition-fallout",
+        "rank": 4,
+        "label": "3 Dec 2026",
+        "headline": "The delimitation vote fractures parties and spills into protests",
+        "crux": "Resignations and graffiti followed the vote, showing its political cost; criticism of a decision does not justify intimidation at someone’s home.",
+        "summary": "Support for the delimitation bills has triggered resignations within NCP(SP), including Clyde Crasto and Natasha Awhad, and a public break with parts of the opposition. Youth Congress workers also painted a hostile slogan outside Kanimozhi’s Delhi residence. Rahul Gandhi said the political fight was not over. Stalin defended the DMK’s vote as protecting Tamil Nadu’s interests, rather than settling scores with Congress.",
+        "why": "A coalition can agree to oppose a government yet disagree about a specific constitutional bargain. Party discipline, regional demands and activists’ expectations then pull in different directions. Public anger at a recorded vote should be distinguished from pressure directed at private homes or threats against individual representatives.",
+        "soWhat": "For voters, compare the revised seat guarantees and each party’s explanation rather than assuming every opposition party accepted the same bargain.",
+        "take": "I would defend political disagreement while rejecting intimidation as a campaign tactic.",
+        "watch": "Track formal resignations, disciplinary decisions and the next official parliamentary votes.",
+        "terms": [
+          {
+            "term": "NCP(SP)",
+            "meaning": "Nationalist Congress Party led by Sharad Pawar."
+          },
+          {
+            "term": "DMK",
+            "meaning": "Dravida Munnetra Kazhagam, a Tamil Nadu political party."
+          }
+        ],
+        "image": null,
+        "photo": "Kanimozhi",
+        "sources": [
+          {
+            "label": "Scroll · named resignations and party response",
+            "url": "https://scroll.in/latest/1097470/ncp-sp-hit-by-more-resignations-over-support-for-delimitation-bills-tally-rises-to-five",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "The News Minute · protests and leaders’ statements",
+            "url": "https://www.thenewsminute.com/tamil-nadu/youth-congress-paints-traitor-outside-kanimozhis-house-after-dmk-delimitation-vote",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "society"
+      },
+      {
+        "id": "2026-12-03-hasina-threat",
+        "rank": 5,
+        "label": "3 Dec 2026",
+        "headline": "A Bangladeshi aide threatens Hasina over a possible return",
+        "crux": "A political aide’s execution threat raises the stakes of Hasina’s exile in India; it is not an Indian extradition decision or a completed execution.",
+        "summary": "A political aide to Bangladesh’s prime minister said Wednesday that Sheikh Hasina would be arrested if she returned from India and claimed preparations existed to carry out her death sentence. Reports also describe his threat to broadcast an execution. These are the aide’s claims. They do not establish that India has agreed to transfer her or that every legal dispute has been resolved.",
+        "why": "Hasina’s exile connects Bangladesh’s domestic political conflict with India’s diplomatic and border interests. Threatening language can inflame supporters and opponents before any formal action occurs. A political statement cannot substitute for the documents, court processes and government decisions governing a cross-border transfer.",
+        "soWhat": "For Indians following bilateral ties or travelling near the border, rely on official advisories rather than viral claims of an imminent handover.",
+        "take": "I would separate the threat from the legal and diplomatic record.",
+        "watch": "Check the next foreign-ministry briefings and any formal transfer or border advisory.",
+        "terms": [],
+        "image": null,
+        "photo": "Sheikh Hasina",
+        "sources": [
+          {
+            "label": "PTI / The Samaja · aide’s remarks and legal dispute",
+            "url": "https://www.thesamaja.com/en/news/sheikh-hasina-will-be-arrested-if-she-returns-from-exile-bdesh-pms-aide",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Khaborwala · reported original public statement",
+            "url": "https://khaborwala.com/bangladesh-official-claims-sheikh-hasinas-execution-will-be-televised-live/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "wildcard"
+      }
+    ],
+    "world": [
+      {
+        "id": "2026-12-03-hormuz-energy",
+        "rank": 1,
+        "label": "3 Dec 2026",
+        "headline": "A tanker attack and Iran’s warning deepen Gulf energy risks",
+        "crux": "A projectile struck an LNG tanker, with crew reported safe; Iran separately threatened regional energy assets if its facilities were attacked.",
+        "summary": "An LNG tanker was struck by an unidentified projectile while leaving the Strait of Hormuz on Wednesday. Maritime authorities reported the crew safe and said damage and environmental effects were not yet known. Separately, Iran threatened regional energy facilities if its own infrastructure came under attack. The threat is a stated contingency, not confirmation that those additional attacks have occurred.",
+        "why": "The Gulf supplies fuel while the narrow shipping route concentrates transport risk. A threatened terminal, a delayed voyage and an actual loss of export capacity have different effects on prices. Insurance, freight and buyer caution can react before the volume of fuel available has measurably changed.",
+        "soWhat": "India faces exposure through imported oil and gas, shipping costs and the safety of its seafarers working in the region.",
+        "take": "I would follow actual cargo disruption alongside the threatening statements.",
+        "watch": "Track the next maritime damage report and confirmed terminal or voyage disruptions.",
+        "terms": [
+          {
+            "term": "LNG",
+            "meaning": "Liquefied natural gas transported in specialised tankers."
+          }
+        ],
+        "image": null,
+        "photo": "Strait of Hormuz",
+        "sources": [
+          {
+            "label": "UKMTO · original incident warning",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf?rev=4159e6c35bbe467b90e52e4bd0b3401d",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Gulf News · Wednesday’s regional developments",
+            "url": "https://gulfnews.com/uae/middle-east-war-9-things-uae-residents-need-to-know-tonight-december-2-1.500769170",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Reuters · attributed Iranian warning",
+            "url": "https://www.reuters.com/world/middle-east/iran-threatens-destroy-regional-energy-infrastructure-if-its-own-facilities-are-2026-12-02/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "economy",
+        "indiaLink": "Imported fuel, freight bills and Indian crews connect this regional conflict directly to India."
+      },
+      {
+        "id": "2026-12-03-mauritania-disaster",
+        "rank": 2,
+        "label": "3 Dec 2026",
+        "headline": "Migrant deaths off Mauritania expose a disaster with disputed totals",
+        "crux": "More than a hundred deaths are feared, but reported totals conflict; survivors’ arrival and continuing checks should not be confused with a final toll.",
+        "summary": "A migrant boat reached Mauritania after people reportedly ran out of food and water. IOM, the UN migration agency, reported 176 people aboard on arrival and two later deaths. More than a hundred deaths at sea are feared. A Senegalese official gave a much higher toll to the BBC, but agencies and local accounts disagree about numbers and the circumstances.",
+        "why": "Overloaded boats, long Atlantic crossings and scarce provisions can turn a migration attempt into a prolonged emergency. In clandestine departures, passenger lists are often incomplete. Families need a reconciled account of who left, arrived, died or remains missing; subtracting conflicting estimates cannot produce a dependable final count.",
+        "soWhat": "For Indian readers, this is a humanitarian emergency, not simply a border-policy story; missing people must not be silently counted as confirmed dead.",
+        "take": "I would keep the uncertainty visible while prioritising survivors and families.",
+        "watch": "Look for reconciled passenger lists and a joint official casualty update.",
+        "terms": [],
+        "image": null,
+        "photo": "Nouadhibou",
+        "sources": [
+          {
+            "label": "AFP · IOM statement, survivors and disputed totals",
+            "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "BBC report / Hiiraan · local official’s higher estimate",
+            "url": "https://www.hiiraan.net/world4/2026/Dec/206898/more_than_220_migrants_die_after_boat_capsizes_off_mauritania_official_says.aspx",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "The wider lesson concerns safe migration and humanitarian protection, including for countries with large migrant populations."
+      },
+      {
+        "id": "2026-12-03-israel-transition",
+        "rank": 3,
+        "label": "3 Dec 2026",
+        "headline": "Netanyahu rallies opposition while Eisenkot seeks the votes to govern",
+        "crux": "The coalition contest has moved into protests and renewed unity appeals; a majority and confidence vote still determine who takes office.",
+        "summary": "Benjamin Netanyahu renewed his call for a unity government Wednesday as Gadi Eisenkot pushed towards an alternative administration. Eisenkot said another private meeting showed no genuine willingness to share power, while Netanyahu attacked dependence on Arab-led parties. Protests outside Parliament have intensified the dispute. These are competing leaders’ positions; neither a rally nor a coalition announcement replaces a parliamentary confidence vote.",
+        "why": "A minority government can sometimes take office with outside support, making those supporting votes crucial even without cabinet membership. That creates bargaining power and a target for political attacks. The institutional question is whether enough lawmakers will sustain the proposed administration, rather than which leader draws the louder crowd.",
+        "soWhat": "India’s defence, technology and regional-security relationships depend on the government’s actual decisions after formation, not assumptions about every proposed coalition partner.",
+        "take": "I would judge the transition by its lawful parliamentary milestones.",
+        "watch": "Track final support agreements and the scheduled confidence vote.",
+        "terms": [],
+        "image": null,
+        "photo": "Knesset",
+        "sources": [
+          {
+            "label": "Times of Israel · dated statements and government-formation developments",
+            "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "Government formation can shape bilateral cooperation and security decisions relevant to India."
+      },
+      {
+        "id": "2026-12-03-us-defense-budget",
+        "rank": 4,
+        "label": "3 Dec 2026",
+        "headline": "Trump renews his demand for a larger military budget",
+        "crux": "Trump pressed Congress for the existing $1.5 trillion request; this was renewed political pressure, not approval of a new spending law.",
+        "summary": "Donald Trump urged Congress Wednesday to approve a $1.5 trillion military funding request, presenting it as necessary against China. The request was already part of his budget proposal; Wednesday’s message did not make it enacted spending. His accompanying claim about China’s military costs is not treated here as a comparable official budget figure.",
+        "why": "A president proposes spending, while legislators decide what funding and conditions become law. Defence outlays also compete with other priorities and need industrial capacity to become ships, equipment or capability. Comparing countries requires consistent treatment of purchasing power, subsidies and categories, rather than pairing incompatible headline totals.",
+        "soWhat": "For India, sustained US–China military competition can affect regional partnerships, technology controls and defence supply chains, but the exact funding remains a legislative question.",
+        "take": "I would follow enacted allocations before treating a requested sum as capacity.",
+        "watch": "Read the congressional funding text and any approved conditions or reductions.",
+        "terms": [],
+        "image": null,
+        "photo": "United States Capitol",
+        "sources": [
+          {
+            "label": "White House · original budget request",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Anadolu · Wednesday’s renewed demand",
+            "url": "https://www.aa.com.tr/en/americas/trump-urges-congress-to-approve-15t-military-budget/4145984",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "us-china",
+        "indiaLink": "US–China security competition affects India’s strategic environment, technology access and defence partnerships."
+      },
+      {
+        "id": "2026-12-03-epstein-disclosure",
+        "rank": 5,
+        "label": "3 Dec 2026",
+        "headline": "The Senate advances stronger enforcement of Epstein-file disclosure",
+        "crux": "The bill has cleared both chambers and goes to the president; it would create ways to challenge withheld records, with protections still relevant.",
+        "summary": "The US Senate passed the second Epstein transparency bill unanimously Wednesday, following the House’s approval. It now goes to the president. The proposal would let survivors, state attorneys general and members of Congress challenge failures to release required records in court. As of the reporting checked, presidential approval remained uncertain; passage by Congress is not the same as a signed law.",
+        "why": "A disclosure obligation is difficult to enforce if the people affected lack a route to challenge non-compliance. Giving them standing means allowing them to bring that dispute before a court. Disclosure must still protect survivors, and a person’s appearance in a document is not itself proof of criminal conduct.",
+        "soWhat": "For Indian readers, the institutional lesson is that transparency needs an enforcement mechanism and careful handling of victims’ information.",
+        "take": "I would assess the release process without treating names as verdicts.",
+        "watch": "Check the president’s decision and any resulting court or disclosure deadlines.",
+        "terms": [
+          {
+            "term": "standing",
+            "meaning": "The legal right to bring a court challenge."
+          }
+        ],
+        "image": null,
+        "photo": "United States Department of Justice",
+        "sources": [
+          {
+            "label": "Senator Luján · Senate passage and legal mechanism",
+            "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-secures-passage-of-legislation-to-hold-trumps-doj-accountable-and-release-all-the-epstein-files/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "KPBS / NPR · latest legislative status",
+            "url": "https://www.kpbs.org/news/politics/2026/12/02/second-epstein-transparency-bill-heads-to-trump-after-a-unanimous-senate-vote",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "wildcard",
+        "indiaLink": "The broader relevance is how institutions enforce transparency while protecting victims and due process."
+      }
+    ],
+    "markets": {
+      "dashboard": {
+        "id": "2026-12-03-market-dashboard",
+        "rank": 1,
+        "label": "3 Dec 2026",
+        "headline": "Early benchmark readings split as the rate decision approaches",
+        "crux": "Nifty was nearly flat while the earlier delayed Sensex quote was higher; the different quote times are shown rather than treated as simultaneous.",
+        "summary": "Nifty stood at 25,660.80 in the morning collection, just below its previous close, while an earlier delayed Sensex quote showed 83,959.37. Caution over borrowing costs and Gulf energy risks followed Wednesday’s decline, although today’s index readings alone cannot identify every cause. IT was slightly higher and Bank Nifty lower in NSE’s observation, showing that the market was not moving uniformly.",
+        "why": "Friday’s RBI decision is still ahead, so an expected rate move is not an announced one. HDFC Bank and ICICI Bank face lending and funding conditions; TCS and Infosys face overseas spending. These business exposures help frame the risks without proving why a particular share moved.",
+        "soWhat": "Use the table’s individual observation times and the final policy announcement before interpreting a short morning move as a new trend.",
+        "take": "I would distinguish a mixed early reading from a market-wide reversal.",
+        "watch": "Compare closing breadth and the actual RBI decision with current expectations.",
+        "terms": [],
+        "image": null,
+        "photo": "National Stock Exchange of India",
+        "sources": [
+          {
+            "label": "NSE · 09:48 IST indices",
+            "url": "https://www.nseindia.com/api/allIndices",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Yahoo · delayed Sensex at 09:34:18 IST",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "DD India · previous close and reported drivers",
+            "url": "https://ddindia.co.in/2026/12/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "dashboard",
+        "evidence": [
+          {
+            "value": 25660.8,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-03"
+          },
+          {
+            "value": 83959.37,
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "asOf": "2026-12-03"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "id": "2026-12-03-sector-and-input-costs",
+          "rank": 2,
+          "label": "3 Dec 2026",
+          "headline": "IT edges higher while banks and fuel users face different pressures",
+          "crux": "The IT index rose slightly and banks fell; oil, currency and cloud-provider news describe separate business exposures, not a single proven market cause.",
+          "summary": "NSE’s IT index was up 0.21%, while Bank Nifty fell 0.40%. Separately, Groq named former Google executive Sachin Gupta chief executive, outlining plans to expand its AI cloud. Brent financial futures were $92.52 a barrel and the indicative dollar cost ₹93.048. Gold’s latest posted PM fixing was ₹1,24,933 per ten grams, from Wednesday, excluding taxes and making charges.",
+          "why": "More cloud capacity can change the tools and prices available to Indian technology-service firms, but a provider’s plan does not prove a cause for today’s index move. InterGlobe Aviation faces fuel costs, while ONGC has upstream exposure. The bullion fixing also belongs to a different clock from today’s currency and oil quotes.",
+          "soWhat": "Separate the business sensitivity from the observed move when comparing technology, banking and fuel-exposed holdings.",
+          "take": "I would compare costs and contracts before drawing a sector conclusion.",
+          "watch": "Track the next fixing and company commentary on demand and margins.",
+          "terms": [],
+          "image": null,
+          "photo": "Information technology in India",
+          "sources": [
+            {
+              "label": "NSE · sector observations",
+              "url": "https://www.nseindia.com/api/allIndices",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "Groq · new chief executive’s statement",
+              "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "IBJA · latest posted gold fixing",
+              "url": "https://ibjarates.com/",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "Yahoo · Brent financial futures",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "Yahoo · indicative currency",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+              "accessedOn": "2026-12-03"
+            }
+          ],
+          "beat": "sectors",
+          "evidence": [
+            {
+              "value": 0.21,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-03"
+            },
+            {
+              "value": -0.4,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-03"
+            },
+            {
+              "value": 92.52,
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+              "asOf": "2026-12-03"
+            },
+            {
+              "value": 93.048,
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+              "asOf": "2026-12-03"
+            },
+            {
+              "value": 124933,
+              "url": "https://ibjarates.com/",
+              "asOf": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-salesforce-results",
+          "rank": 3,
+          "label": "3 Dec 2026",
+          "headline": "Salesforce grows revenue, but cash and guidance complicate the picture",
+          "crux": "Revenue rose and the annual outlook improved, yet quarterly cash fell and the next-quarter forecast disappointed the market.",
+          "summary": "Salesforce reported quarterly revenue of about $11.6 billion, up 13% from a year earlier. Operating cash was $1.6 billion, down 29%. The company raised its annual revenue midpoint, but forecast next-quarter revenue of $12.14–12.29 billion; reporting says that range disappointed market expectations. These are different signals, rather than one unqualified record-growth story.",
+          "why": "Acquisitions, currency movements and the timing of cash receipts can affect the gap between reported growth and the underlying business. Indian integrators such as TCS and Infosys work in the enterprise-software ecosystem, but Salesforce’s result cannot establish either company’s own order growth or margins.",
+          "soWhat": "For technology-sector research, compare cash conversion, customer demand and next-quarter expectations instead of extrapolating one company’s headline revenue.",
+          "take": "I would read cash and the forecast alongside the growth figure.",
+          "watch": "Check the next bookings, cash-flow update and Indian vendors’ client commentary.",
+          "terms": [],
+          "image": null,
+          "photo": "Salesforce",
+          "sources": [
+            {
+              "label": "Salesforce · quarterly results and guidance",
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "Yahoo Finance · reported market expectations and reaction",
+              "url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
+              "accessedOn": "2026-12-03"
+            }
+          ],
+          "beat": "result",
+          "evidence": [
+            {
+              "value": 11.6,
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 13,
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 1.6,
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": -29,
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 12.14,
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 12.29,
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+              "asOf": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-encube-offer",
+          "rank": 4,
+          "label": "3 Dec 2026",
+          "headline": "Encube’s offer opens, with existing owners selling the shares",
+          "crux": "The offer starts today at ₹625–657; it is an offer for sale, so the proceeds go to selling shareholders rather than fresh company funding.",
+          "summary": "Encube Ethicals’ public offer opens today with a published price band of ₹625–657 a share. The business develops and manufactures products such as creams, gels and transdermal patches, which deliver medicine through the skin. The offer consists of shares sold by existing owners, with no fresh issue. Its published listing timetable is tentative rather than an exchange-confirmed trading outcome.",
+          "why": "An owner’s sale changes who holds the business; a fresh issue instead adds money to the company. Both can be legitimate, but they create different funding stories. For a pharmaceutical manufacturer, product approvals, customer dependence and quality compliance matter more than whether the application window attracts attention.",
+          "soWhat": "Readers comparing this with listed drug manufacturers should examine the business mix and selling-shareholder terms before making valuation comparisons.",
+          "take": "I would distinguish a shareholder exit from capital for expansion.",
+          "watch": "Check final subscription, allotment and the exchange-confirmed listing notice.",
+          "terms": [
+            {
+              "term": "fresh issue",
+              "meaning": "New shares that raise money for the company."
+            }
+          ],
+          "image": null,
+          "photo": "Initial public offering",
+          "sources": [
+            {
+              "label": "Encube Ethicals · red herring prospectus",
+              "url": "https://www.encubeethicals.com/assets/ipo/Encube%20Ethicals%20Limited%20-%20RHP.pdf",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "Groww · published price band and schedule",
+              "url": "https://groww.in/blog/encube-ethicals-ipo-to-open-on-december-3-2026-check-price-band-issue-size-and-key-details",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "RR Finance · offer details",
+              "url": "https://www.rrfinance.com/OurProducts/PublicIssues/Ongoing-Public-Issue-Details.aspx?Pname=ENCUBE+ETHICALS+LIMITED&sch_code=SCH-1552",
+              "accessedOn": "2026-12-03"
+            }
+          ],
+          "beat": "ipo",
+          "evidence": [
+            {
+              "value": 625,
+              "url": "https://groww.in/blog/encube-ethicals-ipo-to-open-on-december-3-2026-check-price-band-issue-size-and-key-details",
+              "asOf": "2026-11-30"
+            },
+            {
+              "value": 657,
+              "url": "https://groww.in/blog/encube-ethicals-ipo-to-open-on-december-3-2026-check-price-band-issue-size-and-key-details",
+              "asOf": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-institutional-flow",
+          "rank": 5,
+          "label": "3 Dec 2026",
+          "headline": "Domestic funds joined foreign buyers in Wednesday’s cash market",
+          "crux": "Both institutional groups were net buyers in the completed session; the December total here adds only the two completed trading days.",
+          "summary": "Foreign institutions bought a net ₹1,288.40 crore in Wednesday’s cash market, and domestic institutions bought ₹2,268.03 crore. Adding the two completed December sessions gives ₹1,892.46 crore of foreign buying and ₹2,148.67 crore of domestic buying. The earlier observation is preserved in yesterday’s dated input. These totals do not include orders placed this morning.",
+          "why": "Institutions can buy while a broad index falls because other sellers, sector weights and individual stock prices also matter. Aggregate purchases do not identify beneficiaries. Liquid names such as Reliance Industries and HDFC Bank are sensitive to changing fund demand, but this report cannot show who bought either share.",
+          "soWhat": "Compare several completed sessions and company earnings before treating a positive institutional total as proof that your own holding improved.",
+          "take": "I would use flows to understand demand, not replace a business thesis.",
+          "watch": "Read the next completed-session release and compare it on the same basis.",
+          "terms": [],
+          "image": null,
+          "photo": "National Stock Exchange of India",
+          "sources": [
+            {
+              "label": "NSE · latest completed-session flows",
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "accessedOn": "2026-12-03"
+            },
+            {
+              "label": "Archived prior NSE observation · dated input",
+              "url": "https://github.com/sambit543211/Curious/blob/main/drafts/2026-12-02/market.json",
+              "accessedOn": "2026-12-03"
+            }
+          ],
+          "beat": "flows",
+          "evidence": [
+            {
+              "value": 1288.4,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 2268.03,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 1892.46,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-02"
+            },
+            {
+              "value": 2148.67,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
+    "investing": [
+      {
+        "id": "2026-12-03-dip-one",
+        "rank": 1,
+        "label": "3 Dec · dip slot unavailable · session 2 Dec",
+        "headline": "No company qualified for the first near-low stock slot",
+        "crux": "The combined quality and near-low price rules found no eligible dip candidate; the slot stays empty rather than loosening the conditions.",
+        "summary": "No company qualified for the first near-low research slot today. The selection applies business-quality conditions as well as a price-position test. A share can be near an earlier low and still fail the overall review. This card therefore has no replacement symbol, valuation or verdict. The precise shortfall is displayed so the absence is visible.",
+        "why": "An earlier trading range describes past prices, not a business’s earning power. Debt, customer demand and cash generation can change while a price falls. The reason for the fall matters before calling it an opportunity, especially when weak operations and a cheap-looking multiple appear together.",
+        "soWhat": "Keep the research standard in place rather than treat an empty card as pressure to find something to own.",
+        "take": "I would prefer a clear shortfall to an improvised stock idea.",
+        "watch": "Revisit the next screen after new closing prices and company disclosures.",
+        "terms": [],
+        "image": null,
+        "photo": "Value investing",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Screener.in: Multi Commodity Exchange of India Ltd.",
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "slot": "unavailable",
+        "unavailableReason": "Only 0 of 493 verified stocks met the quality screen and the 52-week-low rules on the latest session."
+      },
+      {
+        "id": "2026-12-03-dip-two",
+        "rank": 2,
+        "label": "3 Dec · dip slot unavailable · session 2 Dec",
+        "headline": "The second near-low slot also stays unfilled",
+        "crux": "There is no additional eligible dip candidate; the quality picks that follow are a separate group, preserved in their selected order.",
+        "summary": "The second near-low slot is also unavailable today. Companies selected for the quality group below have not been moved into it to fill space. The two groups answer different research questions: a strong business at a reasonable assessment is not necessarily close enough to its recent low to satisfy a dip rule. There is no substitute stock here.",
+        "why": "A decision rule is useful because it constrains enthusiasm before a tempting story arrives. New earnings or a changed market price can justify another review; the desire to finish a list cannot. Keeping those distinctions makes later comparisons more meaningful.",
+        "soWhat": "Use the gap to define what would improve a company’s case, rather than relax the conditions after seeing an attractive name.",
+        "take": "I would let new evidence change the list, not impatience.",
+        "watch": "Check the next dated results and closing-price review for changed eligibility.",
+        "terms": [],
+        "image": null,
+        "photo": "Value investing",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Screener.in: Multi Commodity Exchange of India Ltd.",
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "slot": "unavailable",
+        "unavailableReason": "Only 0 of 493 verified stocks met the quality screen and the 52-week-low rules on the latest session."
+      },
+      {
+        "id": "2026-12-03-mcx",
+        "rank": 3,
+        "label": "3 Dec · close 2 Dec · histories collected 28 Nov",
+        "headline": "MCX benefits from busy commodity markets, but its valuation stays demanding",
+        "crux": "The exchange has strong historical growth and no debt, while trading activity and operating reliability remain central risks.",
+        "summary": "MCX operates a market for commodity contracts, including gold and energy products. Customers use those contracts to manage price risk or take a trading view. Over five years, sales grew about 43% annually and profit about 49%. Average return on capital was 29.6%, roughly that many rupees earned for each hundred committed. The history shows no debt and positive operating cash each year.",
+        "why": "An exchange earns from participation and trading activity, rather than simply benefiting whenever gold or oil rises. Liquidity helps attract more counterparties, but technology failures or changed trading rules can interrupt that cycle. A recent profit surge also need not continue at the same pace.",
+        "soWhat": "Its earnings multiple is about 55.7 against a five-year median of 59.3; that modest discount still leaves high expectations.",
+        "take": "I would follow trading durability and system reliability alongside growth.",
+        "watch": "Check the next disclosed volumes, operating costs and service interruptions.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings relative to capital committed to the business."
+          },
+          {
+            "term": "operating cash",
+            "meaning": "Cash generated by normal business operations before investment."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by yearly profit per share."
+          }
+        ],
+        "image": null,
+        "photo": "Multi Commodity Exchange",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Screener.in: Multi Commodity Exchange of India Ltd.",
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "slot": "pick",
+        "symbol": "MCX",
+        "thesis": [
+          "Longer-period sales and profit growth have both been strong.",
+          "The exchange generated operating cash in every year reviewed.",
+          "Established trading liquidity can draw additional hedgers and counterparties."
+        ],
+        "breakers": [
+          "Repeated outages or restrictive rule changes would weaken participation and trust.",
+          "A sustained fall in contract activity alongside weaker cash generation would damage the growth case."
+        ],
+        "moat": "Network effect",
+        "moatWhy": "A deep pool of commodity traders and hedgers attracts counterparties seeking liquidity, reinforcing the exchange’s established market position. Regulation, outages and competing contracts can still weaken that advantage.",
+        "evidence": [
+          {
+            "value": 99447,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.21,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 29.6,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 43,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 49,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 130.96,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 70.55,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 59.3,
+            "url": "https://www.screener.in/company/MCX/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 982.41,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "asOf": "2026-11-27"
+          },
+          {
+            "value": 4100.7,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "asOf": "2026-12-02"
+          },
+          {
+            "value": 1950,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "asOf": "2026-12-02"
+          },
+          {
+            "value": 55.71,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "asOf": "2026-12-02"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-03-poly-medicure",
+        "rank": 4,
+        "label": "3 Dec · close 2 Dec · histories collected 28 Nov",
+        "headline": "Poly Medicure’s medical supplies grow, but recent profit growth slows",
+        "crux": "The medical-device manufacturer has steady historical growth and modest borrowing, while its valuation needs continued execution.",
+        "summary": "Poly Medicure makes medical devices and consumables used in patient care, including infusion and vascular-access products. Over five years, sales grew about 19% annually and profit about 16%. Average return on capital was 17.8%, with debt-to-equity of 0.13. Operating cash stayed positive in every year. The latest year-on-year profit comparison grew about 3%, much slower than the longer-period average.",
+        "why": "A hospital supplier needs dependable product quality, regulatory approvals and reliable delivery. Expanding demand does not remove pricing pressure or the cost of new factories and products. Growing revenue becomes more valuable when customer payments and production efficiency translate it into cash.",
+        "soWhat": "The earnings multiple is about 50.3 against a five-year median of 59.7; below its own normal still requires confidence in future earnings.",
+        "take": "I would look for better cash and profit conversion as sales expand.",
+        "watch": "Read the next results for margins, approvals and operating cash.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings relative to capital committed to the business."
+          },
+          {
+            "term": "operating cash",
+            "meaning": "Cash generated by normal business operations before investment."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by yearly profit per share."
+          },
+          {
+            "term": "debt-to-equity",
+            "meaning": "Borrowing compared with shareholders’ capital."
+          }
+        ],
+        "image": null,
+        "photo": "Medical device",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Screener.in: Poly Medicure Ltd.",
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "slot": "pick",
+        "symbol": "POLYMED",
+        "thesis": [
+          "Sales and profit expanded over the longer period.",
+          "Borrowing remained modest relative to shareholders’ capital.",
+          "Operating cash generation stayed positive throughout the period."
+        ],
+        "breakers": [
+          "A serious quality or regulatory failure would threaten customer access.",
+          "Persistently weak profit growth and rising cash tied up in operations would weaken the expansion case."
+        ],
+        "moat": "None",
+        "moatWhy": "Manufacturing quality, product approvals and customer relationships are useful capabilities, but the cited records do not establish exclusive access or a durable cost advantage across the business.",
+        "evidence": [
+          {
+            "value": 16408,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.22,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 17.8,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.13,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 19,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 16,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 3.26,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 62.41,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": -0.01,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 31.18,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 59.7,
+            "url": "https://www.screener.in/company/POLYMED/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 8.06,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "asOf": "2026-11-27"
+          },
+          {
+            "value": 1952.3,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "asOf": "2026-12-02"
+          },
+          {
+            "value": 1182,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "asOf": "2026-12-02"
+          },
+          {
+            "value": 50.31,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "asOf": "2026-12-02"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-03-great-eastern-shipping",
+        "rank": 5,
+        "label": "3 Dec · close 2 Dec · histories collected 28 Nov",
+        "headline": "Great Eastern Shipping looks inexpensive, but shipping profits are cyclical",
+        "crux": "The company’s low earnings multiple sits below its historical median, but peak shipping earnings can make that comparison misleading.",
+        "summary": "Great Eastern Shipping owns and operates ships carrying commodities, alongside offshore-services interests. Over five years, sales grew about 10% annually and profit about 24%. Average return on capital was 15.4%; debt-to-equity was 0.04. Operating cash was positive in every year. Its latest year-on-year profit comparison rose about 118%, an unusually large move that should not be extended indefinitely.",
+        "why": "Shipping earnings respond to freight rates, vessel supply, route length and operating costs. Disruption can raise some transport rates while also increasing danger, insurance and delays. Buying vessels when prices are high can absorb gains, so the cycle and capital decisions matter alongside reported profit.",
+        "soWhat": "The earnings multiple is about 5.35 against a five-year median of 6.6; a low multiple on high earnings can flatter cheapness.",
+        "take": "I would test the valuation against less favourable freight conditions.",
+        "watch": "Track fleet commitments, charter rates and cash generation in the next filing.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings relative to capital committed to the business."
+          },
+          {
+            "term": "operating cash",
+            "meaning": "Cash generated by normal business operations before investment."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by yearly profit per share."
+          },
+          {
+            "term": "debt-to-equity",
+            "meaning": "Borrowing compared with shareholders’ capital."
+          }
+        ],
+        "image": null,
+        "photo": "Great Eastern Shipping",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-11-28",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Screener.in: Great Eastern Shipping Co. Ltd.",
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-02",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "slot": "pick",
+        "symbol": "GESHIP",
+        "thesis": [
+          "The longer profit record expanded faster than sales.",
+          "Borrowing was low relative to the equity base.",
+          "Operating cash remained positive throughout the period reviewed."
+        ],
+        "breakers": [
+          "A prolonged freight-rate fall could sharply reduce earnings.",
+          "Expensive fleet purchases or rising debt without dependable cash returns would weaken the case."
+        ],
+        "moat": "None",
+        "moatWhy": "A fleet and operating expertise support the business, but shipping rates are set in competitive global markets and the cited records do not establish lasting pricing control.",
+        "evidence": [
+          {
+            "value": 22137,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 2.26,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 15.4,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.04,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 10,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 24,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 118.42,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 30.91,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 0.83,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 310.62,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 6.6,
+            "url": "https://www.screener.in/company/GESHIP/consolidated/",
+            "asOf": "2026-11-28"
+          },
+          {
+            "value": 84.11,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+            "asOf": "2026-11-27"
+          },
+          {
+            "value": 1798,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "asOf": "2026-12-02"
+          },
+          {
+            "value": 1057.1,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_02122026.csv",
+            "asOf": "2026-12-02"
+          },
+          {
+            "value": 5.35,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+            "asOf": "2026-12-02"
+          }
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "2026-12-03-chrome-security",
+        "rank": 1,
+        "label": "3 Dec 2026",
+        "headline": "Chrome’s security update fixes critical flaws; relaunch after updating",
+        "crux": "The desktop update addresses critical browser flaws; research credit should not be mistaken for proof that an AI found them without human work.",
+        "summary": "Google’s latest desktop Chrome release addresses 229 security issues, with 21 rated critical. Wednesday’s reporting highlighted ten critical reports credited to Anthropic researcher Xinyang Ge. Google’s release notes list the researchers and individual findings. That does not by itself establish that Claude independently discovered every credited flaw. The practical action is to install the stable update and relaunch the browser.",
+        "why": "A browser processes untrusted web content, so a memory error can have consequences beyond a broken page. Security updates reduce the available attack paths. The headline count also reflects detection and disclosure work; more discovered bugs do not alone show that users faced more successful attacks.",
+        "soWhat": "People using browser-based email, banking or work tools should check that updates have actually completed on every device they use.",
+        "take": "I would prioritise the installed fix over the AI-credit debate.",
+        "watch": "Check the stable release number and any subsequent exploitation warnings.",
+        "terms": [],
+        "image": null,
+        "photo": "Google Chrome",
+        "sources": [
+          {
+            "label": "Google · original stable-channel release and credits",
+            "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Techzine · security reporting",
+            "url": "https://www.techzine.eu/news/security/146229/chrome-patches-21-critical-vulnerabilities-claude-found-10/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "policy",
+        "tryThis": "Open Help, About Google Chrome, finish the offered update and relaunch the browser."
+      },
+      {
+        "id": "2026-12-03-claude-on-premises",
+        "rank": 2,
+        "label": "3 Dec 2026",
+        "headline": "Claude reaches customer data centres through AWS-operated infrastructure",
+        "crux": "Enterprises can run Claude inside an AWS AI Factory on their premises; this is a managed deployment, not downloadable model weights.",
+        "summary": "Anthropic announced Wednesday that enterprises can run Claude through Amazon Bedrock inside AWS AI Factories in their own data centres. Customers provide space, power and cooling; AWS builds and operates the deployment. Anthropic says inference inputs and outputs stay on premises. Availability is subject to approved locations and the service’s terms, rather than a download anyone can install on a laptop.",
+        "why": "Keeping computation inside a facility addresses one part of a regulated organisation’s requirements. Access controls, support arrangements, logging and operational responsibilities still need examination. A private installation can change the deployment choice without making the model open or removing all dependency on external suppliers.",
+        "soWhat": "Indian enterprises with sensitive workloads can examine approved availability and full data flows before assuming an ordinary cloud restriction is solved.",
+        "take": "I would ask what leaves the facility and who controls access.",
+        "watch": "Check geography approvals, contractual responsibilities and independent deployment evidence.",
+        "terms": [
+          {
+            "term": "inference",
+            "meaning": "Running a trained model to produce an answer."
+          }
+        ],
+        "image": null,
+        "photo": "Data center",
+        "sources": [
+          {
+            "label": "Anthropic · original availability and deployment terms",
+            "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "TechCrunch · on-premises announcement",
+            "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Map prompts, outputs, logs, management access and support data before comparing this with a hosted-cloud deployment."
+      },
+      {
+        "id": "2026-12-03-jio-accenture",
+        "rank": 3,
+        "label": "3 Dec 2026",
+        "headline": "Jio and Accenture plan a jointly owned enterprise-AI company",
+        "crux": "Each partner committed initial capital for a business targeting US and European enterprises; operations are planned for next year, not already proven.",
+        "summary": "Jio Platforms and Accenture agreed Wednesday to form a jointly owned company for autonomous business operations. Each committed $240 million initially. The partners expect operations by mid-to-late next year, initially serving the US and Europe. They plan to develop products with Reliance businesses and adapt them for other customers, starting with telecom, retail and energy. The agreement is not evidence of completed customer savings.",
+        "why": "A system that works inside one large company still needs integration, controls and accountability when moved elsewhere. Accenture supplies customer relationships and deployment experience; Reliance supplies operating environments. The difficult test is whether those capabilities produce repeatable outcomes beyond a demonstration.",
+        "soWhat": "Indian technology workers and enterprise buyers should track the actual product scope and skills required rather than infer immediate job losses.",
+        "take": "I would judge the venture by repeatable deployments, not the funding headline.",
+        "watch": "Look for the company’s operational launch and named customer outcomes.",
+        "terms": [],
+        "image": null,
+        "photo": "Jio",
+        "sources": [
+          {
+            "label": "Accenture · original agreement, funding and timetable",
+            "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "TechCrunch · enterprise-market coverage",
+            "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "deal",
+        "tryThis": "Choose one workflow and record its current cost, error rate and human approvals before evaluating an autonomous alternative."
+      },
+      {
+        "id": "2026-12-03-cancer-ai-challenge",
+        "rank": 4,
+        "label": "3 Dec 2026",
+        "headline": "India’s cancer-AI challenge focuses on validation before wider deployment",
+        "crux": "The new challenge offers staged support for clinically tested tools; selection and a grant do not establish a treatment benefit.",
+        "summary": "IndiaAI and the National Cancer Grid published details Wednesday of CATCH 2.0, launched in Mumbai the previous day. Up to ten teams can receive pilot support of up to ₹50 lakh each. Successful projects may be considered for larger scale-up grants. The challenge covers cancer-care problems such as screening, clinical workflows and matching patients to trials. It does not announce approved AI treatments.",
+        "why": "A promising model can fail when records, clinical practice or the patient population differ from its development setting. Hospital integration and evaluation design therefore matter as much as a demonstration score. A staged programme can test those conditions before supporting a broader rollout, provided the evidence is reported clearly.",
+        "soWhat": "For patients, an AI label is not a reason to change care; for builders, a clinical partner and evaluation plan are essential.",
+        "take": "I would look for patient-relevant results before celebrating selection or funding.",
+        "watch": "Read the published selection, evaluation milestones and subsequent pilot outcomes.",
+        "terms": [],
+        "image": null,
+        "photo": "Tata Memorial Centre",
+        "sources": [
+          {
+            "label": "PIB · original programme terms",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344747&lang=2&reg=48",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "DD News · programme launch report",
+            "url": "https://ddnews.gov.in/en/government-launches-catch-2-0-offers-grants-up-to-%e2%82%b950-lakh-for-ai-cancer-solutions/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "india",
+        "tryThis": "For a healthcare proposal, define the intended user, clinical comparison, safety outcome and hospital-integration requirement before building."
+      },
+      {
+        "id": "2026-12-03-gta-boxed-sales",
+        "rank": 5,
+        "label": "3 Dec 2026",
+        "headline": "GTA’s boxed success shows why physical need not mean a disc",
+        "crux": "New retail-sales reporting describes a major boxed launch, while the disc-less format raises separate questions about access, reuse and environmental claims.",
+        "summary": "Wednesday’s reporting of Circana analyst Mat Piscatella’s figures describes GTA VI as the biggest US physical-game launch since 2023 by units and revenue. Yet the retail box supplies a download code rather than a game disc. A separate E+T report examines environmental claims around that format. A retail-sales category therefore tells you where a purchase happened, not what reusable media it contains.",
+        "why": "Removing a disc changes manufacturing and shipping, but downloads, servers and playing still consume energy. A credible environmental comparison needs those boundaries, rather than assuming digital always wins. Access rights also depend on a code’s terms; a box alone does not recreate lending or resale of a traditional disc.",
+        "soWhat": "Indian buyers should inspect the edition, download requirements and account restrictions before paying extra for a physical-looking package.",
+        "take": "I would compare access rights and full energy use, not packaging labels.",
+        "watch": "Check official edition terms and any complete lifecycle comparison.",
+        "terms": [],
+        "image": null,
+        "photo": "Grand Theft Auto VI",
+        "sources": [
+          {
+            "label": "Yahoo / Wccftech · Circana analyst’s December report",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/gta-6-marks-biggest-us-180516965.html",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "E+T · publisher’s own account of the environmental report",
+            "url": "https://uk.linkedin.com/showcase/e%26t-magazine/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Before buying a boxed game, check whether it contains a disc, a download code, or a required additional download."
+      }
+    ],
+    "psychology": [
+      {
+        "id": "2026-12-03-endowed-progress",
+        "rank": 1,
+        "label": "3 Dec · 2006",
+        "headline": "Feeling already started can make the same goal easier to finish",
+        "concept": "Endowed progress towards a goal",
+        "study": {
+          "authors": "Joseph C. Nunes and Xavier Drèze",
+          "year": 2006,
+          "published": "2006-03-01",
+          "sample": 300,
+          "era": "classic"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Loyalty program",
+        "sources": [
+          {
+            "label": "Nunes and Drèze · author manuscript, field study",
+            "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/PSC.pdf",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Journal of Consumer Research · published paper",
+            "url": "https://academic.oup.com/jcr/article-abstract/32/4/504/1787425",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "summary": "A loyalty card with empty boxes looks like work you have not begun. Add a small starting credit and the same remaining work can look like a journey already under way. Does that feeling change behaviour even when the reward is equally far away?",
+        "belief": "We usually expect people to judge a goal by the work still required, rather than by how the progress is displayed.",
+        "experiment": "Nunes and Drèze randomly distributed 300 loyalty cards at a car wash. Half required eight paid visits for a free wash. The others displayed ten visits but arrived with two stamps already filled. Both groups still needed eight purchases. The researchers then tracked completed cards and visit dates.",
+        "finding": "The pre-stamped group redeemed 34% of its cards, compared with 19% for the empty-card group. The remaining work was identical, yet more customers completed it when the goal appeared already started.",
+        "why": "A visible starting point changes the mental question from whether to begin to whether to continue. Progress can make the finish feel more reachable. That explains why honest acknowledgement of completed steps may help; it does not justify hiding extra costs behind a rewards scheme.",
+        "examples": [
+          "A course can show the introductory module you already completed before presenting the remaining lessons.",
+          "A savings checklist can begin with the deposit actually made, while keeping the remaining amount clear."
+        ],
+        "soWhat": "When a worthwhile task feels unstarted, make real completed progress visible without changing or concealing the work still needed.",
+        "useThisWeek": "Write the steps you have already finished above one stalled project, then name the next action.",
+        "limits": "This was one commercial loyalty setting, not a guarantee for studying or saving. A starting credit must not obscure the real cost.",
+        "take": "Show the honest start, and keep the remaining effort clear."
+      },
+      {
+        "id": "2026-12-03-social-loafing",
+        "rank": 2,
+        "label": "3 Dec · 1979",
+        "headline": "An invisible individual contribution can reduce effort inside a group",
+        "concept": "Social loafing when contributions blend together",
+        "study": {
+          "authors": "Bibb Latané, Kipling Williams and Stephen Harkins",
+          "year": 1979,
+          "published": "1979-06-01",
+          "sample": 36,
+          "era": "classic"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Social loafing",
+        "sources": [
+          {
+            "label": "Latané and colleagues · original paper, experiment two",
+            "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/required_reading/4Latane_et_al_1979_Many_hands_make_light_the_work.pdf",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "summary": "A project has plenty of people and still produces less than expected. Coordination may be difficult, but another possibility is that each contribution becomes harder to notice. A classic experiment separated the difficulty of working together from the change in effort that comes with believing others are helping.",
+        "belief": "We often assume that if everyone is trying, adding people should add roughly the same amount of effort to the group.",
+        "experiment": "Latané, Williams and Harkins tested 36 male undergraduates in their second experiment. Blindfolds and headphones stopped them from hearing or seeing one another. On some trials they believed others were shouting with them even when they actually shouted alone. That removed real coordination problems from those trials.",
+        "finding": "When they believed one other person was shouting, they produced 82% of their solo intensity. Believing five others were involved reduced it to 74%. Effort fell even when other voices could not physically interfere with their output.",
+        "why": "When an output is pooled, a person may feel less pressure to make an identifiable contribution, or may expect others to carry part of it. Several explanations remain possible. Making responsibilities clear can address that ambiguity without assuming that a quieter colleague is lazy.",
+        "examples": [
+          "For an office presentation, assign an owner to each deliverable instead of making everyone jointly responsible for everything.",
+          "In a college group project, record contributions and blockers before the final deadline arrives."
+        ],
+        "soWhat": "Before blaming a team’s motivation, distinguish unclear ownership, coordination difficulty and genuinely reduced individual effort.",
+        "useThisWeek": "Give one shared deliverable a named owner, a concrete output and a short check-in date.",
+        "limits": "The experiment was small, male-only and used laboratory shouting. Team creativity and complex collaboration need more than a simple effort model.",
+        "take": "Make contributions clear before concluding that the team needs more people."
+      },
+      {
+        "id": "2026-12-03-feed-emotion",
+        "rank": 3,
+        "label": "3 Dec · 2014",
+        "headline": "Changing a feed slightly changed the emotional words people posted",
+        "concept": "Emotional expression through an online feed",
+        "study": {
+          "authors": "Adam D. I. Kramer, Jamie E. Guillory and Jeffrey T. Hancock",
+          "year": 2014,
+          "published": "2014-06-02",
+          "sample": 689003,
+          "era": "classic"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Emotional contagion",
+        "sources": [
+          {
+            "label": "Kramer and colleagues · original PNAS paper",
+            "url": "https://liutiantian233.github.io/research/experimental_evidence_of_massive_scale_emotional_contagion_through_social_networks.pdf",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "summary": "After scrolling through a gloomy feed, you may notice a harsher tone in your own message. That feels like a change in mood, but tone and mood are different things. A famous Facebook experiment tested what happened to the emotional language people posted after their feeds were altered.",
+        "belief": "We often think emotions spread mainly through conversation or facial expression, rather than through the posts we silently read.",
+        "experiment": "Kramer, Guillory and Hancock studied 689,003 Facebook users. The experiment reduced the amount of positive or negative emotional content shown in News Feed, then compared the emotional words in users’ own posts with control conditions. Software classified words; researchers did not directly ask people how they felt.",
+        "finding": "Reducing positive content lowered positive words in subsequent posts by about 0.1 percentage point and raised negative words by about 0.04 percentage point. These were small changes in language, not a measured diagnosis or a large change in each person’s happiness.",
+        "why": "Reading supplies examples of what people express and what feels appropriate to say next. That can influence language without proving the exact internal feeling behind it. The practical lesson is to notice the social information you repeatedly encounter, rather than assume your feed is a neutral window.",
+        "examples": [
+          "Before carrying an angry online debate into a family chat, pause and notice the tone you are about to use.",
+          "Compare how you write after a constructive professional discussion and after a hostile comment thread."
+        ],
+        "soWhat": "Your information environment may shape expression, but emotional-word counts should not be treated as a complete measure of wellbeing.",
+        "useThisWeek": "After one scrolling session, note your intended message’s tone before deciding whether to send it.",
+        "limits": "The effects were small and text-based. Covert feed experiments also raise important consent concerns; this is not a model for experimenting on others.",
+        "take": "A feed can shape expression without measuring the whole person."
+      },
+      {
+        "id": "2026-12-03-donation-choice",
+        "rank": 4,
+        "label": "3 Dec · 2025",
+        "headline": "Choosing a donation’s purpose did not bring more survey completions",
+        "concept": "Donation earmarking and participation are different decisions",
+        "study": {
+          "authors": "Andreas Raff, Robert Böhm and Christoph Fuchs",
+          "year": 2025,
+          "published": "2025-09-08",
+          "sample": 6711,
+          "era": "recent"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Survey methodology",
+        "sources": [
+          {
+            "label": "Raff and colleagues · original open field experiment",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0331498",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "summary": "You want people to complete a survey, so you promise a charity donation for each response. Letting them choose the cause sounds like an obvious improvement. But choosing where a donation goes and giving up time to answer questions are separate decisions.",
+        "belief": "We often assume that adding a meaningful choice to an incentive will make people more willing to perform the requested task.",
+        "experiment": "Raff, Böhm and Fuchs invited 6,711 psychology faculty to a survey with a five-dollar charitable incentive. Some could earmark the donation for a purpose; others received random allocation. The researchers planned their analysis in advance and measured starting and completing the survey, rather than just clicking the invitation.",
+        "finding": "Completion was 6.1% with earmarking and 6.0% with random allocation. Starting rates were 7.5% and 7.2%. The study found no meaningful participation gain from letting invitees direct the donation, despite the appealing rationale.",
+        "why": "A choice can matter once someone wants to act, yet do little to overcome limited time or competing priorities. A plausible mechanism in one setting need not transfer to another. The result separates an attractive explanation from the behaviour a campaign actually needs to change.",
+        "examples": [
+          "An employee survey should track completed responses, not assume a charity-choice menu made it more motivating.",
+          "A nonprofit can test whether a donation option changes finished registrations rather than only page visits."
+        ],
+        "soWhat": "Choose the outcome first, then test whether an added feature changes that outcome enough to justify its cost.",
+        "useThisWeek": "For one campaign idea, write the behaviour you need and the measurement that would show it changed.",
+        "limits": "The sample consisted of academic psychologists receiving survey invitations. The finding does not establish that earmarking never helps ordinary charitable fundraising.",
+        "take": "A persuasive reason for a feature is not evidence that it works."
+      },
+      {
+        "id": "2026-12-03-scarcity-cues",
+        "rank": 5,
+        "label": "3 Dec · 2025",
+        "headline": "Poverty-related words did not widen attention gaps in this study",
+        "concept": "Scarcity reminders are not the same as financial hardship",
+        "study": {
+          "authors": "Péter Szécsi, Miklós Bognár and Barnabás Szászi",
+          "year": 2025,
+          "published": "2025-11-26",
+          "sample": 4280,
+          "era": "recent"
+        },
+        "terms": [],
+        "image": null,
+        "photo": "Attention",
+        "sources": [
+          {
+            "label": "Szécsi and colleagues · original registered report",
+            "url": "https://unipub.lib.uni-corvinus.hu/12269/1/rsos.251758.pdf",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Europe PMC · publication record and original abstract",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41307061&resultType=core&format=json",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "summary": "A bill reminder may make money worries more noticeable. It is tempting to jump from that experience to a claim that any poverty-related word will reduce poorer people’s ability to concentrate. A large experiment tested that narrower claim instead of assuming every reminder recreates financial hardship.",
+        "belief": "One common assumption is that bringing scarcity to mind should drain attention more strongly for poorer than for richer people.",
+        "experiment": "Szécsi, Bognár and Szászi recruited 4,280 people online in Hungary, seeking varied financial and educational backgrounds. Participants completed word-association tasks using scarcity-related or neutral cues, then an attention task requiring them to respond repeatedly while withholding responses to particular targets. The analysis plan was agreed before the main results.",
+        "finding": "Across 4,280 participants, the researchers found strong evidence against the predicted difference in the effect between poorer and richer groups. The words increased scarcity-related thoughts, but not financial worries. A reminder had therefore not reproduced every ingredient of actual financial strain.",
+        "why": "An experimental cue is a model of a situation, not the whole situation itself. A word may activate an idea without creating uncertainty about rent, food or a payment deadline. A null result can reveal the limits of a proposed mechanism without denying the burden of poverty.",
+        "examples": [
+          "A household’s real payment problems should not be dismissed because a brief word task found no extra attention cost.",
+          "A workplace presentation should separate results about reminders from claims about employees living with chronic financial stress."
+        ],
+        "soWhat": "When you encounter a broad psychological claim, check what the study actually changed and what participants experienced.",
+        "useThisWeek": "For one study headline, write the tested situation and one real-life condition it did not reproduce.",
+        "limits": "This was an online Hungarian sample and a brief manipulation. It does not estimate the long-term cognitive effects of poverty or unresolved debt.",
+        "take": "A reminder is not the same thing as living the problem."
+      }
+    ],
+    "marketing": [
+      {
+        "id": "2026-12-03-vaseline-ick",
+        "rank": 1,
+        "label": "India · 2 Dec 2026",
+        "headline": "Vaseline makes lotion’s sticky feeling the problem to talk about",
+        "crux": "A film and consumer challenge connect an everyday irritation to a product claim, then put the offer beside a shopping destination.",
+        "summary": "Vaseline India and Flipkart Beauty introduced Flip the Ick on Wednesday. An office-set film turns sticky lotion, hair on the neck and residue on belongings into comic situations. Creators and a consumer challenge invite people to share similar frustrations. Vaseline presents its Gluta-Hya lotion as a lighter, non-sticky alternative; that is the brand’s product claim, not an independent test reported here.",
+        "why": "The idea starts with the unpleasant experience rather than a list of ingredients. A recognisable nuisance gives people a reason to contribute their own stories, while Flipkart connects that conversation with a place to shop.",
+        "soWhat": "For marketers, find a specific usage irritation and demonstrate the proposed relief. Participation and purchase still need separate measurement.",
+        "take": "I like the concrete problem; I would test product recall alongside the joke.",
+        "watch": "Look for published challenge participation, product recall and sales comparisons. None were reported at launch.",
+        "terms": [],
+        "image": null,
+        "photo": "Vaseline",
+        "sources": [
+          {
+            "label": "afaqs! · campaign report and brand statement",
+            "url": "https://www.afaqs.com/news/advertising/vaseline-india-and-flipkart-beauty-launch-flip-the-ick-campaign-12860265",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "region": "India",
+        "brand": "Vaseline India × Flipkart Beauty",
+        "agency": "Co-created with Flipkart; no separate external creative agency is credited in the report.",
+        "objective": "Make the lotion’s claimed non-sticky feel relevant and connect discovery with commerce.",
+        "insight": "People can value moisturised skin while disliking the sticky after-feel.",
+        "channels": "Office-themed film, creator participation, consumer challenge and Flipkart Beauty commerce.",
+        "results": "No campaign participation, sales lift or brand-study results were published in the launch report."
+      },
+      {
+        "id": "2026-12-03-tourister-attention",
+        "rank": 2,
+        "label": "India · 2 Dec 2026",
+        "headline": "A spy loses the mission because the luggage steals his attention",
+        "crux": "American Tourister uses the plot itself to demonstrate a bag, with Ranveer Singh supplying the entertainment rather than replacing the product.",
+        "summary": "American Tourister introduced Ranveer Singh as its global ambassador with Bags All the Attention, reported in India Wednesday. Moonshot’s spy film has Singh miss evidence because he is absorbed by the Bitbloc luggage. The story works in the wheels, zippers, design and rough handling rather than stopping for a separate features presentation. Frangipani Communications handles PR.",
+        "why": "Celebrity advertising can leave viewers remembering the actor and forgetting the item. Here, the bag causes the comic mistake, so the product has a job in the story. Whether audiences actually retain its features needs testing, not assumption.",
+        "soWhat": "An Indian brand can borrow the structure: make the useful feature change what happens in the scene, rather than adding an endorsement at the end.",
+        "take": "The product earns its screen time when the plot depends on it.",
+        "watch": "Compare unaided product recall and feature recall with a conventional endorsement. Launch reporting gives no results yet.",
+        "terms": [],
+        "image": null,
+        "photo": "American Tourister",
+        "sources": [
+          {
+            "label": "afaqs! · campaign film, brand and agency statements",
+            "url": "https://www.afaqs.com/news/advertising/ranveer-singh-joins-american-tourister-for-bags-all-the-attention-12858847",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "region": "India",
+        "brand": "American Tourister · Bitbloc",
+        "agency": "Moonshot, creative; Frangipani Communications, PR.",
+        "objective": "Build relevance for the luggage collection using Singh’s new ambassador role.",
+        "insight": "An object can express personal style as well as perform a practical travel job.",
+        "channels": "TVC, brand video and PR around the Indian campaign launch.",
+        "results": "No measured recall, consideration or sales results were published in the launch report."
+      },
+      {
+        "id": "2026-12-03-fixmyscore-repayment",
+        "rank": 3,
+        "label": "India · 2 Dec 2026",
+        "headline": "FixMyScore uses familiar humour to open an awkward money conversation",
+        "crux": "Sanjay Mishra’s films turn repayment pressure into a recognisable situation, but an accessible message is not proof of better borrowing outcomes.",
+        "summary": "FixMyScore, Credgenics’ credit-health platform, introduced Hindi films with Sanjay Mishra Wednesday. They show the burden of several monthly loan repayments and the recovery calls that follow missed payments. Humour makes the situations familiar. The films also introduce loan tracking, credit-score checks and a way to flag unrecognised loans. No campaign results were published.",
+        "why": "The brand’s stated insight is that people discuss a desired phone or holiday more comfortably than the salary already committed to repayments. My reading is that a non-judgmental character can lower the barrier to that conversation; the campaign has not demonstrated a change in financial behaviour.",
+        "soWhat": "Marketers can explain a sensitive service through a specific everyday decision. Keep the promised help distinct from a guaranteed score increase.",
+        "take": "Making a difficult question easier to ask is a useful starting point.",
+        "watch": "Seek evidence of completed repayment reviews and customer outcomes, alongside video reach.",
+        "terms": [],
+        "image": null,
+        "photo": "Credit score",
+        "sources": [
+          {
+            "label": "afaqs! · films and Credgenics statement",
+            "url": "https://www.afaqs.com/news/advertising/sanjay-mishra-brings-emi-troubles-into-focus-in-fixmyscore-campaign-12859379",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "region": "India",
+        "brand": "FixMyScore by Credgenics",
+        "agency": "No external creative agency is credited in the launch report.",
+        "objective": "Prompt attention to repayment commitments and introduce the platform’s credit-management features.",
+        "insight": "The purchase is easier to discuss than the repayments that follow.",
+        "channels": "Hindi campaign films and the brand’s online video distribution.",
+        "results": "No measured campaign or borrower-outcome results were published."
+      },
+      {
+        "id": "2026-12-03-spotify-wrapped",
+        "rank": 4,
+        "label": "Global · 2 Dec 2026",
+        "headline": "Spotify makes a year of listening into something people can share",
+        "crux": "Wrapped gives the customer a personalised object to explore and share, rather than asking them to distribute a conventional brand message.",
+        "summary": "Spotify released this year’s Wrapped Wednesday, turning listening history into interactive stories. Features include digital artist cards and Audio Twin, which matches a listener with another person with a similar profile. Spotify’s own creative and marketing teams describe a more hands-on experience. The campaign lives inside the app and travels through shareable recaps. Current-year campaign lift has not been published.",
+        "why": "People get a story about themselves, not simply a claim about the service. Sharing can express identity and invite comparison with friends. That is a plausible reason for the format’s appeal, rather than evidence that every personalised dashboard will spread.",
+        "soWhat": "A marketer can turn useful customer history into an optional, understandable keepsake. Explain the data and make sharing a choice.",
+        "take": "The customer should want the object even before the brand earns exposure.",
+        "watch": "Track completed recaps, voluntary shares and returning users separately; do not relabel earlier years’ figures as this year’s results.",
+        "terms": [],
+        "image": null,
+        "photo": "Spotify Wrapped",
+        "sources": [
+          {
+            "label": "Spotify · original Wrapped experience announcement",
+            "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "Fast Company · interviews with Spotify’s marketing and creative team",
+            "url": "https://www.fastcompany.com/91650768/spotify-wrapped-2026-inside-the-design",
+            "accessedOn": "2026-12-03"
+          },
+          {
+            "label": "MacRumors · launch reporting",
+            "url": "https://www.macrumors.com/2026/12/02/spotify-wrapped-2026-now-available/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "region": "Global",
+        "brand": "Spotify · Wrapped",
+        "agency": "Spotify’s own marketing and creative teams; the cited design account does not name an external lead agency.",
+        "objective": "Deepen listener engagement and encourage sharing of the year’s listening story.",
+        "insight": "Listening habits can be a way to express identity and connect with other people.",
+        "channels": "In-app interactive recap, shareable cards, social distribution and listener-to-listener games.",
+        "results": "No current-year campaign lift or final engagement total was published in the cited launch accounts."
+      },
+      {
+        "id": "2026-12-03-aib-giftable-time",
+        "rank": 5,
+        "label": "Global · 2 Dec 2026",
+        "headline": "AIB gives an abstract Christmas message a voucher people can use",
+        "crux": "The Irish bank turns time together into a physical or downloadable gift, connecting the emotional film with a small practical action.",
+        "summary": "AIB’s Irish Christmas campaign, reported Wednesday, follows a son searching for a gift for his father. An old handwritten voucher reminds him to give time together. TBWA\\Ireland created the campaign, with media by Starcom and Giftable Time Vouchers designed with Annie Atkins. Free physical and downloadable vouchers are available to customers and non-customers. No campaign results were published.",
+        "why": "An emotional promise is easy to agree with and easy to postpone. A voucher makes the intended shared activity tangible. That is a useful design interpretation, not proof that recipients will spend more time together or become more loyal bank customers.",
+        "soWhat": "For marketers, pair the feeling in the film with a simple action people can complete. The action should have value beyond the brand.",
+        "take": "The useful object makes this stronger than another sentimental Christmas slogan.",
+        "watch": "Measure voucher use and completed shared activities before claiming changes in relationships or brand preference.",
+        "terms": [],
+        "image": null,
+        "photo": "Allied Irish Banks",
+        "sources": [
+          {
+            "label": "AdWorld · launch report, film and full agency credits",
+            "url": "https://www.adworld.ie/2026/12/02/tbwa-unwraps-new-christmas-brand-campaign-for-aib/",
+            "accessedOn": "2026-12-03"
+          }
+        ],
+        "region": "Global",
+        "brand": "AIB · Time Together is Time Well Spent",
+        "agency": "TBWA\\Ireland, creative; Starcom, media; Annie Atkins, voucher design.",
+        "objective": "Build the bank’s Christmas brand message around meaningful time with family and friends.",
+        "insight": "People can struggle to choose a present when shared time would be meaningful.",
+        "channels": "TV, cinema, outdoor, digital, social, PR and branches across Ireland, with downloadable vouchers.",
+        "results": "No campaign reach, voucher-use or brand-lift results were published in the launch report."
+      }
+    ]
+  }
+}
