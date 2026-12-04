@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-04",
+  "timestamp": "2026-12-04T09:50:47.740974+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?interval=1m&range=1d"
+    },
+    {
+      "label": "NSE official index close · 2025-12-31",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+    },
+    {
+      "label": "NSE official index close · 2026-11-04",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_04112026.csv"
+    },
+    {
+      "label": "NSE official index close · 2026-11-27",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+    },
+    {
+      "label": "NSE · official Nifty close and trailing P/E, 3 December",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?interval=1m&range=1d"
+    },
+    {
+      "label": "Yahoo Finance · India VIX intraday quote",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EINDIAVIX?interval=1m&range=1d"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d"
+    },
+    {
+      "label": "Yahoo Finance · dated Sensex daily closes",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+    },
+    {
+      "label": "NSE indices · access attempt",
+      "url": "https://www.nseindia.com/api/allIndices"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://ibjarates.com/"
+    },
+    {
+      "label": "RBI · rates page checked",
+      "url": "https://rbi.org.in/Home.aspx"
+    },
+    {
+      "label": "Moneycontrol · dated provisional FII/DII cash-market table",
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/"
+    },
+    {
+      "label": "Financial Express · daily flow cross-check",
+      "url": "https://www.financialexpress.com/market/fiis-net-sellers-for-first-time-in-december-pull-out-1096-crore-ahead-of-rbi-decision-4400868/"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://www.axiscapital.co.in/contents/Encube%20Ethicals%20Limited%20%20-%20Price%20Band%20Advertisement-1796027955.pdf"
+    },
+    {
+      "label": "Additional dated financial evidence",
+      "url": "https://www.autocarindia.com/car-news-amp/jsw-combat-launched-at-rs-4099-lakh-441491"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25630.8,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2025-12-31",
+          "level": 26129.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        },
+        {
+          "date": "2026-11-04",
+          "level": 23960.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_04112026.csv"
+        },
+        {
+          "date": "2026-11-27",
+          "level": 25607.2,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-12-03",
+          "level": 25648.5,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv"
+        }
+      ],
+      "observedAt": "2026-12-04T09:50:32+05:30",
+      "retrievedAt": "2026-12-04T09:50:33.525808+05:30",
+      "note": "Quote observed 2026-12-04T09:50:32+05:30; retrieved 2026-12-04T09:50:33.525808+05:30. Previous close and dated index comparisons are NSE official closing files. Quotes across rows are not simultaneous."
+    },
+    "Bank Nifty": {
+      "level": 63062.4,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2025-12-31",
+          "level": 59581.85,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        },
+        {
+          "date": "2026-11-04",
+          "level": 55913.6,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_04112026.csv"
+        },
+        {
+          "date": "2026-11-27",
+          "level": 63040.9,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-12-03",
+          "level": 63275.7,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv"
+        }
+      ],
+      "observedAt": "2026-12-04T09:50:39+05:30",
+      "retrievedAt": "2026-12-04T09:50:40.583077+05:30",
+      "note": "Quote observed 2026-12-04T09:50:39+05:30; retrieved 2026-12-04T09:50:40.583077+05:30. Previous close and dated index comparisons are NSE official closing files. Quotes across rows are not simultaneous."
+    },
+    "India VIX": {
+      "level": 15.6025,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EINDIAVIX?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2025-12-31",
+          "level": 9.48,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv"
+        },
+        {
+          "date": "2026-11-04",
+          "level": 15.19,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_04112026.csv"
+        },
+        {
+          "date": "2026-11-27",
+          "level": 16.55,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv"
+        },
+        {
+          "date": "2026-12-03",
+          "level": 15.31,
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv"
+        }
+      ],
+      "observedAt": "2026-12-04T09:50:46+05:30",
+      "retrievedAt": "2026-12-04T09:50:47.740307+05:30",
+      "note": "Quote observed 2026-12-04T09:50:46+05:30; retrieved 2026-12-04T09:50:47.740307+05:30. Previous close and dated index comparisons are NSE official closing files. Quotes across rows are not simultaneous."
+    },
+    "Sensex": {
+      "level": 83467.68,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-10-05",
+          "level": 72382.46875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-06",
+          "level": 73067.8125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-07",
+          "level": 72638.703125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-08",
+          "level": 71593.2421875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-09",
+          "level": 72472.328125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-12",
+          "level": 71924.6796875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-13",
+          "level": 73033.78125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-14",
+          "level": 72781.890625,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-15",
+          "level": 74315.609375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-16",
+          "level": 74729.2734375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-19",
+          "level": 73852.8984375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-21",
+          "level": 73709.6875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-22",
+          "level": 73249.390625,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-23",
+          "level": 73123.828125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-26",
+          "level": 73606.75,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-27",
+          "level": 73598.671875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-28",
+          "level": 73246.03125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-29",
+          "level": 74151.0390625,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-10-30",
+          "level": 74459.53125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-02",
+          "level": 75692.78125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-03",
+          "level": 76917.8515625,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-04",
+          "level": 77301.3984375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-05",
+          "level": 79310.0078125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-06",
+          "level": 81028.0234375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-09",
+          "level": 81106.6484375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-11",
+          "level": 81879.3984375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-12",
+          "level": 81911.0078125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-13",
+          "level": 81592.453125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-16",
+          "level": 82104.7890625,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-17",
+          "level": 82532.1875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-18",
+          "level": 82031.8125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-19",
+          "level": 83021.75,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-20",
+          "level": 83919.7109375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-23",
+          "level": 82435.9921875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-25",
+          "level": 83938.28125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-26",
+          "level": 84328.59375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-27",
+          "level": 83339.2578125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-11-30",
+          "level": 85021.0234375,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-12-01",
+          "level": 84483.078125,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-12-02",
+          "level": 83630.6875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        },
+        {
+          "date": "2026-12-03",
+          "level": 83367.3671875,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo"
+        }
+      ],
+      "observedAt": "2026-12-04T09:34:49+05:30",
+      "retrievedAt": "2026-12-04T09:49:51.327033+05:30",
+      "note": "Delayed quote observed at 09:34:49 IST; retrieved at 09:49:51 IST. It is earlier than the Nifty observation. No verified 2025 year-end Sensex baseline was obtained."
+    },
+    "Nifty Midcap 150": {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "unavailableReason": "The NSE current-index endpoint returned HTTP 403 during collection. A comparable current quote for this index was not obtained; historical closes alone are not presented as today’s level."
+    },
+    "Nifty Smallcap 250": {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "unavailableReason": "The NSE current-index endpoint returned HTTP 403 during collection. A comparable current quote for this index was not obtained; historical closes alone are not presented as today’s level."
+    },
+    "₹/US$": {
+      "level": 93.0275,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "level": 92.874,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d"
+        }
+      ],
+      "observedAt": "2026-12-04T09:49:39+05:30",
+      "retrievedAt": "2026-12-04T09:49:51.355328+05:30",
+      "note": "Indicative Yahoo USD/INR currency quote, not an RBI or FBIL reference fixing. Units: rupees per US dollar. Observed 2026-12-04T09:49:39+05:30; retrieved 2026-12-04T09:49:51.355328+05:30."
+    },
+    "Brent": {
+      "level": 89.45,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "level": 90.27,
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d"
+        }
+      ],
+      "observedAt": "2026-12-04T09:31:03+05:30",
+      "retrievedAt": "2026-12-04T09:49:51.355444+05:30",
+      "note": "Yahoo NYMEX Brent financial futures quote in US dollars per barrel, not an ICE spot assessment. Observed 2026-12-04T09:31:03+05:30; retrieved 2026-12-04T09:49:51.355444+05:30."
+    },
+    "Gold (₹/10 g)": {
+      "level": 127695,
+      "url": "https://ibjarates.com/",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "level": 124933,
+          "url": "https://ibjarates.com/"
+        }
+      ],
+      "observedAt": "2026-12-03 PM fixing",
+      "retrievedAt": "2026-12-04T09:49:52.868460+05:30",
+      "note": "Gold 999, ₹ per 10 grams, IBJA PM fixing for 3 December compared with 2 December PM. This is yesterday’s fixing, not a live 4 December quote. GST and making charges excluded."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://rbi.org.in/Home.aspx",
+      "unavailableReason": "A timestamped benchmark ten-year government-bond yield comparable with this morning’s observation was not obtained. No older yield is relabelled as current."
+    }
+  },
+  "flows": {
+    "fii": -1096.08,
+    "dii": 18.03,
+    "fiiMtd": 796.38,
+    "diiMtd": 2166.7,
+    "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+    "asOf": "2026-12-03",
+    "note": "₹ crore, provisional cash-market figures for 3 December. Month-to-date totals cover 1–3 December only, not 4 December intraday. The NSE direct endpoint was blocked; Moneycontrol’s dated table was cross-checked with Financial Express for the daily figures."
+  },
+  "niftyPE": {
+    "now": 20.89,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv",
+    "asOf": "2026-12-03",
+    "unavailableReason": "The official file supplies trailing Nifty P/E for 3 December, but no comparable five-year median was obtained. A current P/E is not substituted for that median."
+  },
+  "facts": [
+    {
+      "value": 896.9,
+      "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 9.6,
+      "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 17.4,
+      "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 15.1,
+      "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 15.6,
+      "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 10.4,
+      "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 625,
+      "url": "https://www.axiscapital.co.in/contents/Encube%20Ethicals%20Limited%20%20-%20Price%20Band%20Advertisement-1796027955.pdf",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 657,
+      "url": "https://www.axiscapital.co.in/contents/Encube%20Ethicals%20Limited%20%20-%20Price%20Band%20Advertisement-1796027955.pdf",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 40.99,
+      "url": "https://www.autocarindia.com/car-news-amp/jsw-combat-launched-at-rs-4099-lakh-441491",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 42.99,
+      "url": "https://www.autocarindia.com/car-news-amp/jsw-combat-launched-at-rs-4099-lakh-441491",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 127695,
+      "url": "https://ibjarates.com/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "value": 25630.8,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?interval=1m&range=1d",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 83467.68,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 63062.4,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?interval=1m&range=1d",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 93.0275,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 89.45,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "collection": {
+    "results": {
+      "nse": {
+        "url": "https://www.nseindia.com/api/allIndices",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "sensex": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+        "retrievedAt": "2026-12-04T09:49:51.327033+05:30",
+        "status": 200,
+        "length": 2606
+      },
+      "sensexhist": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1d&range=2mo",
+        "retrievedAt": "2026-12-04T09:49:51.343223+05:30",
+        "status": 200,
+        "length": 4573
+      },
+      "fx": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?interval=1m&range=1d",
+        "retrievedAt": "2026-12-04T09:49:51.355328+05:30",
+        "status": 200,
+        "length": 8666
+      },
+      "brent": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1m&range=1d",
+        "retrievedAt": "2026-12-04T09:49:51.355444+05:30",
+        "status": 200,
+        "length": 90908
+      },
+      "gold": {
+        "url": "https://ibjarates.com/",
+        "retrievedAt": "2026-12-04T09:49:52.868460+05:30",
+        "status": 200,
+        "length": 156365
+      },
+      "flows": {
+        "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "prev": {
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv",
+        "retrievedAt": "2026-12-04T09:49:50.939767+05:30",
+        "status": 200,
+        "length": 17740
+      },
+      "week": {
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv",
+        "retrievedAt": "2026-12-04T09:49:50.871647+05:30",
+        "status": 200,
+        "length": 17906
+      },
+      "month": {
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_04112026.csv",
+        "retrievedAt": "2026-12-04T09:49:50.391466+05:30",
+        "status": 200,
+        "length": 17603
+      },
+      "ytd": {
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_31122025.csv",
+        "retrievedAt": "2026-12-04T09:49:50.368005+05:30",
+        "status": 200,
+        "length": 15318
+      },
+      "rbi": {
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
+        "retrievedAt": "2026-12-04T09:49:52.392784+05:30",
+        "status": 200,
+        "length": 167295
+      },
+      "nifty": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?interval=1m&range=1d",
+        "retrievedAt": "2026-12-04T09:50:33.525808+05:30",
+        "status": 200,
+        "length": 3809
+      },
+      "bank": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?interval=1m&range=1d",
+        "retrievedAt": "2026-12-04T09:50:40.583077+05:30",
+        "status": 200,
+        "length": 3717
+      },
+      "vix": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EINDIAVIX?interval=1m&range=1d",
+        "retrievedAt": "2026-12-04T09:50:47.740307+05:30",
+        "status": 200,
+        "length": 4406
+      }
+    },
+    "capturedAt": "2026-12-04T09:50:47.740974+05:30"
+  }
+}
