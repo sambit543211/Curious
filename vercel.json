@@ -46,23 +46,7 @@
     "remotePatterns": [
       {
         "protocol": "https",
-        "hostname": "about.fb.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "affle.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "app-aardman-ui-prod.azurewebsites.net"
-      },
-      {
-        "protocol": "https",
         "hostname": "asset.autocarindia.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "assets.claude.com"
       },
       {
         "protocol": "https",
@@ -79,10 +63,6 @@
       {
         "protocol": "https",
         "hostname": "cdn-thumbnails.huggingface.co"
-      },
-      {
-        "protocol": "https",
-        "hostname": "cdn.abcotvs.com"
       },
       {
         "protocol": "https",
@@ -118,11 +98,27 @@
       },
       {
         "protocol": "https",
+        "hostname": "i0.wp.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "image.ajunews.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "images.jpost.com"
       },
       {
         "protocol": "https",
         "hostname": "images.moneycontrol.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "images.psuconnect.in"
+      },
+      {
+        "protocol": "https",
+        "hostname": "imagesvs.oneindia.com"
       },
       {
         "protocol": "https",
@@ -150,6 +146,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "media.fortuneindia.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "media.springernature.com"
       },
       {
@@ -158,19 +158,15 @@
       },
       {
         "protocol": "https",
-        "hostname": "pbs.twimg.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "platform.theverge.com"
       },
       {
         "protocol": "https",
-        "hostname": "res.cloudinary.com"
+        "hostname": "retailtimes.co.uk"
       },
       {
         "protocol": "https",
-        "hostname": "retailtimes.co.uk"
+        "hostname": "static.hdfcsky.com"
       },
       {
         "protocol": "https",
@@ -198,7 +194,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.adsoftheworld.com"
+        "hostname": "vergemagazine.co.uk"
       },
       {
         "protocol": "https",
@@ -210,10 +206,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.cpplusworld.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "www.globalgiving.org"
       },
       {
@@ -222,7 +214,15 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.livelaw.in"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.media4growth.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.minecraft.net"
       },
       {
         "protocol": "https",
