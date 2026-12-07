@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-07",
+  "timestamp": "2026-12-07T09:48:38+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE live indices · observed 09:46 IST",
+      "url": "https://www.nseindia.com/api/allIndices"
+    },
+    {
+      "label": "NSE · 4 December closing report",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_04122026.csv"
+    },
+    {
+      "label": "Dhan · Sensex quote retrieved 09:48 IST; exchange tick time not displayed",
+      "url": "https://blog.dhan.co/stock-market-live/"
+    },
+    {
+      "label": "Moneycontrol · institutional cash flows through 4 December",
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/"
+    },
+    {
+      "label": "HDFC SKY · oil report published 09:39 IST",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-7-2026-brent-rises-1-4percent-to-92-9-wti-at-84-3-supply-concerns-us-economic-outlook-in-focus"
+    },
+    {
+      "label": "Moneycontrol · Monday opening currency and company coverage",
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-07-12-2026-liveblog-alpha-liveblog-14097294.html"
+    },
+    {
+      "label": "IBJA · morning table pending",
+      "url": "https://www.ibjarates.com/"
+    },
+    {
+      "label": "RBI · current rate portal",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "label": "Moneycontrol · Sensex previous close",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html"
+    },
+    {
+      "label": "NSE · new closing-auction rules",
+      "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-11/FAQs_for_CM_and_FO_FOR_CAS_2.0_20261109152618.pdf",
+      "accessedOn": "2026-12-07"
+    },
+    {
+      "label": "Financial Express · early-session movers",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-rupee-dollar-stock-market-updates-3-4403043/lite/",
+      "accessedOn": "2026-12-07"
+    },
+    {
+      "label": "Economic Times · proposed HCLTech fund",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/exclusive-hcltech-plans-to-set-up-500-million-fund-for-ai-deeptech-startups-sources/articleshow/136504075.cms",
+      "accessedOn": "2026-12-07"
+    },
+    {
+      "label": "Free Press Journal · board disclosure",
+      "url": "https://www.freepressjournal.in/business/indian-oil-approves-16649-crore-investment-in-four-projects-green-ammonia-petrochemical-expansion-take-centre-stage",
+      "accessedOn": "2026-12-07"
+    },
+    {
+      "label": "Social Worth · red herring prospectus",
+      "url": "https://www.jmfl.com/Common/getFile/6234",
+      "accessedOn": "2026-12-07"
+    },
+    {
+      "label": "Moneycontrol · announced price band and timetable",
+      "url": "https://www.moneycontrol.com/news/business/ipo/digital-lender-fibe-parent-social-worth-technologies-to-open-ipo-on-december-10-sets-price-band-at-rs-170-179-14097292.html",
+      "accessedOn": "2026-12-07"
+    },
+    {
+      "label": "Upstox · Swara allotment timetable",
+      "url": "https://upstox.com/news/market-news/ipo/swara-baby-products-ipo-allotment-how-to-check-status-online-on-mufg-intime-india-nse-bse-listing-date-time-revealed/article-204552/",
+      "accessedOn": "2026-12-07"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25790.55,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "level": 25698.9
+        }
+      ],
+      "note": "NSE observation 7 December 09:46 IST. Earlier weekly, monthly and year-end baselines are unavailable in this snapshot."
+    },
+    "Bank Nifty": {
+      "level": 64078.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "level": 64118.75
+        }
+      ],
+      "note": "NSE observation 7 December 09:46 IST. Earlier weekly, monthly and year-end baselines are unavailable in this snapshot."
+    },
+    "Nifty Midcap 150": {
+      "level": 22774.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "level": 22706.25
+        }
+      ],
+      "note": "NSE observation 7 December 09:46 IST. Earlier weekly, monthly and year-end baselines are unavailable in this snapshot."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18081.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "level": 18005.75
+        }
+      ],
+      "note": "NSE observation 7 December 09:46 IST. Earlier weekly, monthly and year-end baselines are unavailable in this snapshot."
+    },
+    "India VIX": {
+      "level": 15.13,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "level": 15.06
+        }
+      ],
+      "note": "NSE observation 7 December 09:46 IST. Earlier weekly, monthly and year-end baselines are unavailable in this snapshot."
+    },
+    "Sensex": {
+      "level": 84002.66,
+      "url": "https://blog.dhan.co/stock-market-live/",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "level": 83796.94
+        }
+      ],
+      "note": "Broker page quote retrieved 7 December 09:48 IST; it did not display an exchange tick timestamp. Previous close cross-checked with Moneycontrol and Financial Express. Not a 09:45 quote."
+    },
+    "₹/US$": {
+      "level": 92.94,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-07-12-2026-liveblog-alpha-liveblog-14097294.html",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "level": 92.98
+        }
+      ],
+      "note": "Monday currency opening quote, not simultaneous with the index observations."
+    },
+    "Brent": {
+      "level": 92.9,
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-7-2026-brent-rises-1-4percent-to-92-9-wti-at-84-3-supply-concerns-us-economic-outlook-in-focus",
+      "history": [],
+      "note": "US dollars per barrel, futures report published 7 December 09:39 IST. A matching previous settlement was not supplied; day comparison omitted."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.ibjarates.com/",
+      "unavailableReason": "The morning AM/PM benchmark table says rates will be uploaded soon. The undated one-gram header is not used as today’s rate."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A timestamped same-day benchmark yield and matching previous close were not obtained for this observation."
+    }
+  },
+  "flows": {
+    "fii": -456.31,
+    "dii": 743.19,
+    "fiiMtd": 340.07,
+    "diiMtd": 2909.89,
+    "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+    "asOf": "2026-12-04"
+  },
+  "niftyPE": {
+    "now": 20.93,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_04122026.csv",
+    "asOf": "2026-12-04",
+    "unavailableReason": "Friday closing P/E is available; a comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25790.55,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 64078.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 22774.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 18081.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 15.13,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 34002.35,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 3.28,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 84002.66,
+      "url": "https://blog.dhan.co/stock-market-live/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": -456.31,
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 743.19,
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 340.07,
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 2909.89,
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 92.9,
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-7-2026-brent-rises-1-4percent-to-92-9-wti-at-84-3-supply-concerns-us-economic-outlook-in-focus",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 16649,
+      "url": "https://www.freepressjournal.in/business/indian-oil-approves-16649-crore-investment-in-four-projects-green-ammonia-petrochemical-expansion-take-centre-stage",
+      "asOf": "2026-12-05"
+    },
+    {
+      "value": 170,
+      "url": "https://www.moneycontrol.com/news/business/ipo/digital-lender-fibe-parent-social-worth-technologies-to-open-ipo-on-december-10-sets-price-band-at-rs-170-179-14097292.html",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 179,
+      "url": "https://www.moneycontrol.com/news/business/ipo/digital-lender-fibe-parent-social-worth-technologies-to-open-ipo-on-december-10-sets-price-band-at-rs-170-179-14097292.html",
+      "asOf": "2026-12-07"
+    },
+    {
+      "value": 750,
+      "url": "https://www.moneycontrol.com/news/business/ipo/digital-lender-fibe-parent-social-worth-technologies-to-open-ipo-on-december-10-sets-price-band-at-rs-170-179-14097292.html",
+      "asOf": "2026-12-07"
+    }
+  ]
+}
