@@ -1565,8 +1565,9 @@
           "authors": "Dennis T. Regan",
           "year": 1971,
           "published": "1971-11-01",
-          "sample": "81 male Stanford freshmen recruited; 77 included in analysis.",
-          "era": "classic"
+          "sample": 81,
+          "era": "classic",
+          "sampleDetails": "81 male Stanford freshmen recruited; 77 included in analysis."
         },
         "terms": [
           {
@@ -1612,8 +1613,9 @@
           "authors": "Katherine L. Milkman, Julia A. Minson and Kevin G. M. Volpp",
           "year": 2014,
           "published": "2014-02-01",
-          "sample": "226 university-affiliated gym members, randomly assigned to three groups.",
-          "era": "classic"
+          "sample": 226,
+          "era": "classic",
+          "sampleDetails": "226 university-affiliated gym members, randomly assigned to three groups."
         },
         "terms": [
           {
@@ -1654,8 +1656,9 @@
           "authors": "Matthew D. Lieberman, Naomi I. Eisenberger, Molly J. Crockett, Sabrina M. Tom, Jennifer H. Pfeifer and Baldwin M. Way",
           "year": 2007,
           "published": "2007-05-01",
-          "sample": "30 right-handed native English speakers aged 18–36, including 18 women.",
-          "era": "classic"
+          "sample": 30,
+          "era": "classic",
+          "sampleDetails": "30 right-handed native English speakers aged 18–36, including 18 women."
         },
         "terms": [
           {
@@ -1705,8 +1708,9 @@
           "authors": "Francisco Cruz and Tania Lombrozo",
           "year": 2025,
           "published": "2025-06-12",
-          "sample": "6,698 people across nine experiments.",
-          "era": "recent"
+          "sample": 6698,
+          "era": "recent",
+          "sampleDetails": "6,698 people across nine experiments."
         },
         "terms": [
           {
@@ -1752,8 +1756,9 @@
           "authors": "Jonathan Nicholas and Marcelo G. Mattar",
           "year": 2026,
           "published": "2026-01-23",
-          "sample": "535 people across five experiments using multi-feature events and later rewarded choices.",
-          "era": "recent"
+          "sample": 535,
+          "era": "recent",
+          "sampleDetails": "535 people across five experiments using multi-feature events and later rewarded choices."
         },
         "terms": [
           {
@@ -1817,12 +1822,7 @@
         "agency": "Not disclosed in the cited campaign report.",
         "objective": "Introduce the new protein-soup range and create attention beyond ordinary grocery advertising.",
         "insight": "Audiences recognise the suspense and upgrade language of premium technology launches.",
-        "channels": [
-          "Creator invitations",
-          "Launch event",
-          "Instagram",
-          "Unboxing and first-impression content"
-        ],
+        "channels": "Creator invitations, Launch event, Instagram, Unboxing and first-impression content.",
         "results": "No campaign reach, sales lift or repeat-purchase results were published in the cited account."
       },
       {
@@ -1851,13 +1851,7 @@
         "agency": "Plus One Design; production by Karma Production.",
         "objective": "Position the women’s collection around individual style and self-expression.",
         "insight": "A familiar accessory can express different sides of the same person.",
-        "channels": [
-          "Campaign film",
-          "YouTube",
-          "Brand communication",
-          "Titan and Helios retail",
-          "Titan online store"
-        ],
+        "channels": "Campaign film, YouTube, Brand communication, Titan and Helios retail, Titan online store.",
         "results": "No measured reach, brand lift or sales result was published in the cited release."
       },
       {
@@ -1896,11 +1890,7 @@
         "agency": "Artlist platform; Tulsea curated the launch event. A separate campaign creative agency was not disclosed.",
         "objective": "Demonstrate campaign creation from existing jewellery assets during Artlist’s India launch.",
         "insight": "Luxury brands need both a wider range of creative scenes and accurate product detail.",
-        "channels": [
-          "Mumbai launch showcase",
-          "AI-generated campaign assets",
-          "Industry event coverage"
-        ],
+        "channels": "Mumbai launch showcase, AI-generated campaign assets, Industry event coverage.",
         "results": "The cited account gives executive praise but no measured campaign performance; the launch audience is not presented as a sales result."
       },
       {
@@ -1939,13 +1929,7 @@
         "agency": "Accenture Song, Droga5 ANZ, SOCIETY Marcom, Livewire, Fabulate and media partners.",
         "objective": "Help Australian families build confidence and practise online safety together.",
         "insight": "Parents and children share the same digital risks but need different ways into the conversation.",
-        "channels": [
-          "Fortnite Duo Dome",
-          "News Corp editorial resources",
-          "Radio",
-          "Social media",
-          "Creators"
-        ],
+        "channels": "Fortnite Duo Dome, News Corp editorial resources, Radio, Social media, Creators.",
         "results": "No post-launch behaviour-change result was published. Survey findings describe the audience problem, not campaign effectiveness."
       },
       {
@@ -1984,12 +1968,7 @@
         "agency": "Not disclosed; company-led campaign with Kickstarter and owned-site distribution.",
         "objective": "Launch the projector range, validate demand and move backers into later purchase stages.",
         "insight": "A visible community of early backers can reduce hesitation for later buyers.",
-        "channels": [
-          "Kickstarter",
-          "Company press release",
-          "Late-pledge window",
-          "Owned website pre-orders"
-        ],
+        "channels": "Kickstarter, Company press release, Late-pledge window, Owned website pre-orders.",
         "results": "XGIMI reports more than US$30 million raised. The release does not provide audited net revenue, incremental profit or delivered-unit totals."
       }
     ]
