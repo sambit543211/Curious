@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T09:55:50+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE · exchange observation 09:48 IST, retrieved 09:49:54 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "NSE · Tuesday closing report, retrieved 09:50 IST",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_08122026.csv",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "Moneycontrol · Sensex observation 09:47 IST, read during morning collection",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "NSE · Tuesday institutional cash flows, retrieved 09:55 IST",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "Moneycontrol · Wednesday live company, currency and commodity reports",
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "IBJA · morning benchmark pending",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "RBI · rates portal",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "Veritas · issuer price-band announcement",
+      "url": "https://www.veritasfin.in/VERITAS%20Price%20Band%20ad.pdf",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "BSE · Monomark listing circular",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-21/20261208-21.pdf",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "Sky Gold · Tuesday allotment filing on NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/SKYGOLD_08122026221251_OCA.pdf",
+      "accessedOn": "2026-12-09"
+    },
+    {
+      "label": "Moneycontrol · cross-check of flows and month totals",
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "accessedOn": "2026-12-09"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 26039.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "level": 25935.35
+        }
+      ],
+      "note": "NSE observation Wednesday 09:48 IST; retrieved 09:49:54 IST. Tuesday close cross-checked with NSE index report. Earlier year-end, monthly and weekly baselines unavailable."
+    },
+    "Bank Nifty": {
+      "level": 64502.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "level": 64155.65
+        }
+      ],
+      "note": "NSE observation Wednesday 09:48 IST; retrieved 09:49:54 IST. Tuesday close cross-checked with NSE index report. Earlier year-end, monthly and weekly baselines unavailable."
+    },
+    "Nifty Midcap 150": {
+      "level": 22996.45,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "level": 22980.35
+        }
+      ],
+      "note": "NSE observation Wednesday 09:48 IST; retrieved 09:49:54 IST. Tuesday close cross-checked with NSE index report. Earlier year-end, monthly and weekly baselines unavailable."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18253.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "level": 18167.9
+        }
+      ],
+      "note": "NSE observation Wednesday 09:48 IST; retrieved 09:49:54 IST. Tuesday close cross-checked with NSE index report. Earlier year-end, monthly and weekly baselines unavailable."
+    },
+    "India VIX": {
+      "level": 14.42,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "level": 14.43
+        }
+      ],
+      "note": "NSE observation Wednesday 09:48 IST; retrieved 09:49:54 IST. Tuesday close cross-checked with NSE index report. Earlier year-end, monthly and weekly baselines unavailable."
+    },
+    "Sensex": {
+      "level": 84892.79,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "level": 84406.94
+        }
+      ],
+      "note": "Moneycontrol explicitly labels this quote Wednesday 09:47 IST. Previous close is shown on the same page. Not simultaneous with the NSE observation; earlier historical baselines unavailable."
+    },
+    "₹/US$": {
+      "level": 92.67,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "level": 92.53
+        }
+      ],
+      "note": "Wednesday opening rupee quote reported at 09:04 IST, not the index snapshot time. Rupees per US dollar; earlier historical baselines unavailable."
+    },
+    "Gold (₹/10 g)": {
+      "level": 129585,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html",
+      "history": [],
+      "note": "MCX February gold FUTURES, rupees per ten grams, in PL Capital commentary posted Wednesday 09:41 IST. Not an IBJA cash benchmark or a jewellery retail price. Wednesday IBJA AM/PM rates had not posted. A matching futures settlement baseline was not obtained."
+    },
+    "Brent": {
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html",
+      "unavailableReason": "The checked morning report described Brent near US$90, without an exact timestamped price and matching settlement. An approximate commentary figure is not used as a dashboard level."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A same-day timestamped benchmark yield and matching previous-session close were not obtained from the checked rates portal."
+    }
+  },
+  "flows": {
+    "fii": -10230.39,
+    "dii": 14879.4,
+    "fiiMtd": -9206.68,
+    "diiMtd": 21133.89,
+    "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+    "asOf": "2026-12-08"
+  },
+  "niftyPE": {
+    "now": 21.13,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_08122026.csv",
+    "asOf": "2026-12-08",
+    "unavailableReason": "Tuesday closing P/E is available. A comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 26039.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 0.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 64502.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 0.54,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 34979.2,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 0.93,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 22996.45,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 0.07,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 18253.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 0.47,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 14.42,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": -0.06,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 84892.79,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 0.58,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": -10230.39,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": 14879.4,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": -9206.68,
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": 21133.89,
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": 92.67,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 92.53,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 129585,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 1701,
+      "url": "https://nsearchives.nseindia.in/corporate/SKYGOLD_08122026221251_OCA.pdf",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": 846,
+      "url": "https://nsearchives.nseindia.in/corporate/SKYGOLD_08122026221251_OCA.pdf",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": 2.98,
+      "url": "https://nsearchives.nseindia.in/corporate/SKYGOLD_08122026221251_OCA.pdf",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": 333,
+      "url": "https://www.veritasfin.in/VERITAS%20Price%20Band%20ad.pdf",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 351,
+      "url": "https://www.veritasfin.in/VERITAS%20Price%20Band%20ad.pdf",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 42,
+      "url": "https://www.veritasfin.in/VERITAS%20Price%20Band%20ad.pdf",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 900,
+      "url": "https://www.veritasfin.in/VERITAS%20Price%20Band%20ad.pdf",
+      "asOf": "2026-12-04"
+    },
+    {
+      "value": 65,
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-21/20261208-21.pdf",
+      "asOf": "2026-12-08"
+    },
+    {
+      "value": 10,
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-21/20261208-21.pdf",
+      "asOf": "2026-12-08"
+    }
+  ]
+}
