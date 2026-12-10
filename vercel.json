@@ -46,6 +46,10 @@
     "remotePatterns": [
       {
         "protocol": "https",
+        "hostname": "13wham.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "adtechtoday.com"
       },
       {
@@ -66,23 +70,15 @@
       },
       {
         "protocol": "https",
+        "hostname": "cache.careers360.mobi"
+      },
+      {
+        "protocol": "https",
         "hostname": "campaignbrief.com"
       },
       {
         "protocol": "https",
-        "hostname": "cdn-thumbnails.huggingface.co"
-      },
-      {
-        "protocol": "https",
-        "hostname": "cdn.decrypt.co"
-      },
-      {
-        "protocol": "https",
         "hostname": "cdn.mos.cms.futurecdn.net"
-      },
-      {
-        "protocol": "https",
-        "hostname": "cf-images.assettype.com"
       },
       {
         "protocol": "https",
@@ -106,11 +102,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "i0.wp.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "image.ajunews.com"
+        "hostname": "i.brecorder.com"
       },
       {
         "protocol": "https",
@@ -122,15 +114,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "images.psuconnect.in"
-      },
-      {
-        "protocol": "https",
-        "hostname": "imagesvs.oneindia.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "img-cdn.publive.online"
+      },
+      {
+        "protocol": "https",
+        "hostname": "img.etimg.com"
       },
       {
         "protocol": "https",
@@ -139,10 +127,6 @@
       {
         "protocol": "https",
         "hostname": "img.theweek.in"
-      },
-      {
-        "protocol": "https",
-        "hostname": "img2.storyblok.com"
       },
       {
         "protocol": "https",
@@ -171,6 +155,14 @@
       {
         "protocol": "https",
         "hostname": "pimwp.s3-accelerate.amazonaws.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "rules.house.gov"
+      },
+      {
+        "protocol": "https",
+        "hostname": "s.abcnews.com"
       },
       {
         "protocol": "https",
@@ -210,11 +202,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "vergemagazine.co.uk"
+        "hostname": "web-cdnprod.aa.com.tr"
       },
       {
         "protocol": "https",
-        "hostname": "web-cdnprod.aa.com.tr"
+        "hostname": "wp.clutchpoints.com"
       },
       {
         "protocol": "https",
@@ -234,11 +226,19 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.mediainfoline.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.minecraft.net"
       },
       {
         "protocol": "https",
         "hostname": "www.nasa.gov"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.securityweek.com"
       },
       {
         "protocol": "https",
