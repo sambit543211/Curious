@@ -58,10 +58,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "author-p100302-e979962.adobeaemcloud.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "blogs.microsoft.com"
       },
       {
@@ -82,7 +78,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "content.rollcall.com"
+        "hostname": "cf-images.assettype.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "claude.com"
       },
       {
         "protocol": "https",
@@ -106,15 +106,19 @@
       },
       {
         "protocol": "https",
+        "hostname": "ichef.bbci.co.uk"
+      },
+      {
+        "protocol": "https",
+        "hostname": "images.gmanews.tv"
+      },
+      {
+        "protocol": "https",
         "hostname": "images.indianexpress.com"
       },
       {
         "protocol": "https",
         "hostname": "images.moneycontrol.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "img-cdn.publive.online"
       },
       {
         "protocol": "https",
@@ -134,10 +138,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "media.assettype.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "media.fortuneindia.com"
       },
       {
@@ -154,19 +154,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "pimwp.s3-accelerate.amazonaws.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "rules.house.gov"
       },
       {
         "protocol": "https",
         "hostname": "s.abcnews.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "static.hdfcsky.com"
       },
       {
         "protocol": "https",
@@ -214,7 +206,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.apple.com"
+        "hostname": "www.dol.gov"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.gov.uk"
       },
       {
         "protocol": "https",
@@ -234,15 +230,19 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.msci.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.nasa.gov"
       },
       {
         "protocol": "https",
-        "hostname": "www.securityweek.com"
+        "hostname": "www.nvidia.com"
       },
       {
         "protocol": "https",
-        "hostname": "www.tribuneindia.com"
+        "hostname": "www.securityweek.com"
       }
     ]
   }
