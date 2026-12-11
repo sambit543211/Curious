@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-11",
+  "timestamp": "2026-12-11T10:28:51+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE · 10:21 IST exchange quote, retrieved 10:22:03 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "NSE · Thursday official closing report, retrieved 10:21:54 IST",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "Moneycontrol · Sensex 10:17 IST quote, retrieved 10:21:57 IST",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "NSE · Thursday institutional cash-market totals, retrieved 10:22:03 IST",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "Moneycontrol · Friday reports, retrieved 10:28:51 IST; posts have separate times",
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "Broadcom · results released Wednesday US / Thursday IST",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "Reuters · Thursday US close and AI financing concerns",
+      "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "Reuters · Friday market reporting and sector explanations",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-open-lower-us-rate-worries-weigh-ai-unwind-drags-asia-2026-12-11/",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "Reuters · Thursday classified hearing and public statements",
+      "url": "https://new.streetinsider.com/Reuters/Huang%2Btells%2Blawmakers%2BNvidia%2Bto%2Btighten%2Bcontrols%2Bon%2BChinas%2Baccess%2Bto%2BAI%2Bchips/27459089.html",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "IBJA · Friday bullion benchmark pending",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-11"
+    },
+    {
+      "label": "RBI · checked rates portal",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-11"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25697.35,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 25719.45
+        }
+      ],
+      "note": "Friday exchange observation 10:21 IST, actually retrieved 10:22:03 IST. History is Thursday closing level. Not a 09:45 capture. Earlier year-end, monthly and weekly closing baselines unavailable."
+    },
+    "Bank Nifty": {
+      "level": 63623.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 63869.55
+        }
+      ],
+      "note": "Friday exchange observation 10:21 IST, actually retrieved 10:22:03 IST. History is Thursday closing level. Not a 09:45 capture. Earlier year-end, monthly and weekly closing baselines unavailable."
+    },
+    "Nifty Midcap 150": {
+      "level": 22683.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 22787.6
+        }
+      ],
+      "note": "Friday exchange observation 10:21 IST, actually retrieved 10:22:03 IST. History is Thursday closing level. Not a 09:45 capture. Earlier year-end, monthly and weekly closing baselines unavailable."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18011.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 18130.7
+        }
+      ],
+      "note": "Friday exchange observation 10:21 IST, actually retrieved 10:22:03 IST. History is Thursday closing level. Not a 09:45 capture. Earlier year-end, monthly and weekly closing baselines unavailable."
+    },
+    "India VIX": {
+      "level": 15.09,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 14.52
+        }
+      ],
+      "note": "Friday exchange observation 10:21 IST, actually retrieved 10:22:03 IST. History is Thursday closing level. Not a 09:45 capture. Earlier year-end, monthly and weekly closing baselines unavailable."
+    },
+    "Sensex": {
+      "level": 83761.2,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 83839.77
+        }
+      ],
+      "note": "Moneycontrol explicitly labels the quote Friday 10:17 IST, retrieved 10:21:57 IST. Previous close shown on the same page. Not simultaneous with the NSE observation; older baselines unavailable."
+    },
+    "₹/US$": {
+      "level": 92.75,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 92.76
+        }
+      ],
+      "note": "Friday opening rupee quote in the 09:01 IST live report, retrieved 10:28:51 IST. Rupees per US dollar. This is an opening observation, not a 10:21 currency tick. Earlier historical baselines unavailable."
+    },
+    "Brent": {
+      "level": 89.02,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "history": [],
+      "note": "Brent crude futures in Friday’s 07:55 IST early-trade report, US dollars per barrel, retrieved 10:28:51 IST. Report time is not an exchange tick timestamp. No matching settlement history was collected; this is not the simultaneous index observation."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.ibjarates.com/",
+      "unavailableReason": "Friday AM and PM IBJA cash benchmarks had not posted during collection. The separately reported international spot-gold price is in US dollars per ounce and is not substituted for a rupee-per-ten-gram cash benchmark."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A same-day timestamped ten-year benchmark yield and matching previous-session close were not obtained from the checked RBI portal."
+    }
+  },
+  "flows": {
+    "fii": 4985.56,
+    "dii": 3944.39,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-10",
+    "unavailableReason": "Thursday daily totals are available. Comparable December month-to-date totals were not established from this daily NSE response."
+  },
+  "niftyPE": {
+    "now": 20.95,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+    "asOf": "2026-12-10",
+    "unavailableReason": "Thursday closing trailing P/E is available; a comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25697.35,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.09,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 63623.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.39,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 34344.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.44,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 28375.85,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 0.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 11605.05,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -1.19,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 22683.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.46,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 18011.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.66,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 15.09,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 3.9,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 83761.2,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.09,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 83839.77,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 4985.56,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-10"
+    },
+    {
+      "value": 3944.39,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-10"
+    },
+    {
+      "value": 92.75,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 92.76,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 89.02,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 3648,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.9,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 173.9,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 175.05,
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-11-12-2026-alpha-liveblog-14101278.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 35.4,
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 97,
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 38.7,
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "asOf": "2026-12-09"
+    },
+    {
+      "value": 13.3,
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "asOf": "2026-12-09"
+    }
+  ]
+}
