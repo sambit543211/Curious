@@ -54,7 +54,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "assets.upstox.com"
+        "hostname": "assets.exodusgame.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "assets.maestronewsroom.com"
       },
       {
         "protocol": "https",
@@ -66,15 +70,15 @@
       },
       {
         "protocol": "https",
+        "hostname": "c.ndtvimg.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "cache.careers360.mobi"
       },
       {
         "protocol": "https",
         "hostname": "campaignbrief.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "cdn.mos.cms.futurecdn.net"
       },
       {
         "protocol": "https",
@@ -90,15 +94,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "dottimes.in"
-      },
-      {
-        "protocol": "https",
-        "hostname": "erp.adgully.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "hermes.media.transform.aol.com"
+        "hostname": "etimg.etb2bimg.com"
       },
       {
         "protocol": "https",
@@ -126,6 +122,14 @@
       },
       {
         "protocol": "https",
+        "hostname": "img.global.news.samsung.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "img.helpnetsecurity.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "img.onmanorama.com"
       },
       {
@@ -134,7 +138,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "interoperable-context.org"
+        "hostname": "marketech-apac.com"
       },
       {
         "protocol": "https",
@@ -147,6 +151,10 @@
       {
         "protocol": "https",
         "hostname": "mmx.prnewswire.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "objectstorage.us-ashburn-1.oraclecloud.com"
       },
       {
         "protocol": "https",
@@ -163,10 +171,6 @@
       {
         "protocol": "https",
         "hostname": "static.pib.gov.in"
-      },
-      {
-        "protocol": "https",
-        "hostname": "static.stocktitan.net"
       },
       {
         "protocol": "https",
@@ -194,10 +198,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "web-cdnprod.aa.com.tr"
-      },
-      {
-        "protocol": "https",
         "hostname": "wp.clutchpoints.com"
       },
       {
@@ -206,19 +206,19 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.cityairnews.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.dol.gov"
       },
       {
         "protocol": "https",
+        "hostname": "www.fmprc.gov.cn"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.gov.uk"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.insurancejournal.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.livelaw.in"
       },
       {
         "protocol": "https",
@@ -234,15 +234,15 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.nasa.gov"
-      },
-      {
-        "protocol": "https",
         "hostname": "www.nvidia.com"
       },
       {
         "protocol": "https",
         "hostname": "www.securityweek.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.tribuneindia.com"
       }
     ]
   }
