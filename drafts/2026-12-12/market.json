@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-12",
+  "timestamp": "2026-12-12T09:48:45+05:30",
+  "mode": "latest",
+  "session": "closed",
+  "lastSession": "2026-12-11",
+  "calendarUrl": "https://www.nseindia.com/resources/exchange-communication-holidays",
+  "sources": [
+    {
+      "label": "NSE · Friday official close, retrieved Saturday 09:48:37 IST",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "NSE · Thursday official close, retrieved Saturday 09:48:37 IST",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "Moneycontrol · Friday Sensex close shown 16:10 IST, retrieved Saturday 09:48:37 IST",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "NSE · Friday institutional cash flows, retrieved Saturday 09:48:44 IST",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "NSE · exchange holiday calendar and weekend context",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "IBJA · Friday AM/PM cash benchmarks, retrieved Saturday 09:48:38 IST",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "Moneycontrol · Friday closing recap",
+      "url": "https://www.moneycontrol.com/news/business/markets/taking-stock-sensex-rallies-766-pts-nifty-above-25-900-as-auto-banking-stocks-lead-recovery-14101825.html",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "Moneycontrol · Friday intraday oil report, not settlement",
+      "url": "https://www.moneycontrol.com/news/business/markets/brent-slips-below-88-per-barrel-bpcl-apollo-tyres-other-crude-sensitive-shares-rise-up-to-4-14101523.html",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "Reliance · Friday gas-dispute settlement release",
+      "url": "https://www.ril.com/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "Reuters / Arab News · Friday coalition statement",
+      "url": "https://www.arabnews.pk/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3009670",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "Moneycontrol · Friday tribunal hearing outcome",
+      "url": "https://www.moneycontrol.com/news/business/sat-reserves-order-in-spicejet-appeal-against-bse-suspending-trading-in-company-s-shares-14102059.html",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "Veritas · issuer bidding timetable",
+      "url": "https://www.veritasfin.in/VERITAS%20Price%20Band%20ad.pdf",
+      "accessedOn": "2026-12-12"
+    },
+    {
+      "label": "RBI · checked yield and currency portal",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-12"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25921.8,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 25719.45
+        }
+      ],
+      "note": "Saturday session closed. Friday official closing level compared with Thursday official close. Retrieved Saturday 09:48 IST. Weekly, monthly and year-end closing baselines unavailable."
+    },
+    "Bank Nifty": {
+      "level": 64552.9,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 63869.55
+        }
+      ],
+      "note": "Saturday session closed. Friday official closing level compared with Thursday official close. Retrieved Saturday 09:48 IST. Weekly, monthly and year-end closing baselines unavailable."
+    },
+    "Nifty Midcap 150": {
+      "level": 22816.8,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 22787.6
+        }
+      ],
+      "note": "Saturday session closed. Friday official closing level compared with Thursday official close. Retrieved Saturday 09:48 IST. Weekly, monthly and year-end closing baselines unavailable."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18086.95,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 18130.7
+        }
+      ],
+      "note": "Saturday session closed. Friday official closing level compared with Thursday official close. Retrieved Saturday 09:48 IST. Weekly, monthly and year-end closing baselines unavailable."
+    },
+    "India VIX": {
+      "level": 14.85,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 14.52
+        }
+      ],
+      "note": "Saturday session closed. Friday official closing level compared with Thursday official close. Retrieved Saturday 09:48 IST. Weekly, monthly and year-end closing baselines unavailable."
+    },
+    "Sensex": {
+      "level": 84605.19,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 83839.77
+        }
+      ],
+      "note": "Saturday session closed. Friday closing level, also confirmed in the Friday Moneycontrol closing recap. The quote page says Friday 16:10 IST. Retrieved Saturday 09:48:37 IST. Older baselines unavailable."
+    },
+    "Gold (₹/10 g)": {
+      "level": 127241,
+      "url": "https://www.ibjarates.com/",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "level": 129157
+        }
+      ],
+      "note": "Friday IBJA PM benchmark for 999-purity gold per ten grams, compared with Thursday PM. Excludes GST and making charges. Saturday has no new IBJA benchmark. Retrieved Saturday 09:48:38 IST."
+    },
+    "Brent": {
+      "url": "https://www.moneycontrol.com/news/business/markets/brent-slips-below-88-per-barrel-bpcl-apollo-tyres-other-crude-sensitive-shares-rise-up-to-4-14101523.html",
+      "unavailableReason": "Friday intraday reporting documents lower oil prices, but a Friday contract settlement was not established. An intraday article is not relabelled as the session close."
+    },
+    "₹/US$": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A dated Friday closing rupee observation and matching previous close were not established from the checked sources."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A timestamped Friday ten-year benchmark closing yield and matching previous close were not obtained from the checked RBI portal."
+    }
+  },
+  "flows": {
+    "fii": -444.45,
+    "dii": 1272.32,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-11",
+    "unavailableReason": "Friday daily cash-market totals are available; comparable month-to-date totals were not established from this daily response."
+  },
+  "niftyPE": {
+    "now": 21.11,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+    "asOf": "2026-12-11",
+    "unavailableReason": "Friday closing trailing P/E is available; a comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25921.8,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 0.79,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 64552.9,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 1.07,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 28700.35,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 1.64,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 34191.6,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.88,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 11642.25,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.87,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 18086.95,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -0.24,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 22816.8,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 0.13,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 14.85,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 2.24,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 84605.19,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 0.91,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 765.42,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 83839.77,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": -444.45,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 1272.32,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 127241,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 129157,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-10"
+    },
+    {
+      "value": 16371,
+      "url": "https://www.ril.com/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 2,
+      "url": "https://www.arabnews.pk/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3009670",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 6,
+      "url": "https://www.ril.com/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+      "asOf": "2026-12-11"
+    }
+  ]
+}
