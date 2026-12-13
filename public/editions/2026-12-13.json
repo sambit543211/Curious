@@ -1,0 +1,2063 @@
+{
+  "version": 2,
+  "stockLayout": "dip-quality",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-13T04:30:25.774Z",
+  "publicationMode": "late",
+  "top3": [
+    {
+      "cardId": "2026-12-13-delimitation-laws",
+      "line": "India’s new laws begin the process of expanding legislatures and reserving seats for women."
+    },
+    {
+      "cardId": "2026-12-13-trade-talks-stages",
+      "line": "India and Canada conclude trade negotiations, with signing targeted for 2027."
+    },
+    {
+      "cardId": "2026-12-13-serbia-factory-disaster",
+      "line": "Serbian factory explosions kill eleven and force neighbourhood evacuations."
+    }
+  ],
+  "stockSelection": {
+    "session": "2026-12-11",
+    "fundamentalsDate": "2026-12-13",
+    "counts": {
+      "universe": 489,
+      "verified": 489,
+      "passed": 64,
+      "buyOrWait": 58,
+      "heldBack": 42,
+      "dipEligible": 0
+    }
+  },
+  "sections": {
+    "india": [
+      {
+        "id": "2026-12-13-delimitation-laws",
+        "rank": 1,
+        "label": "13 Dec 2026",
+        "headline": "New laws begin the process of expanding elected legislatures",
+        "crux": "The new delimitation package takes effect, providing for more seats and women’s reservation; new constituency maps still need to be drawn.",
+        "summary": "India has brought its new delimitation laws into force after President Murmu’s assent yesterday. Delimitation means redrawing election boundaries. The package provides for a uniform 50% expansion of seats and one-third reservation for women in the Lok Sabha and state assemblies. A commission must still work out constituencies. The legal framework has changed; your constituency boundary has not already changed overnight.",
+        "why": "Representation involves both how many seats a state receives and how voters are grouped within it. The government says uniform expansion aims to preserve states’ relative shares. Public hearings and the final maps will show how that principle works locally.",
+        "soWhat": "This affects who can contest, which communities share a representative and how political parties plan candidates for future elections.",
+        "take": "The maps and implementation timetable deserve as much scrutiny as the law.",
+        "watch": "Check the commission’s appointment, draft boundaries and public-objection deadlines.",
+        "terms": [
+          {
+            "term": "delimitation",
+            "meaning": "Redrawing the boundaries of electoral constituencies."
+          }
+        ],
+        "image": {
+          "url": "https://www.livelaw.in/h-upload/2026/12/03/715570-delimitation-bill-rajya-sabha.jpg",
+          "credit": "Photo: Live Law",
+          "alt": "Delimitation Law & Constitution 107th Amendment Take Effect From Today",
+          "sourceUrl": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316",
+          "auto": true
+        },
+        "photo": "Delimitation Commission of India",
+        "sources": [
+          {
+            "label": "Government · explanatory note, 12 December",
+            "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10736_20261212_18275401.pdf",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "LiveLaw · assent and commencement notifications",
+            "url": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "policy",
+        "keyNumber": {
+          "value": "50%",
+          "label": "planned uniform seat expansion"
+        }
+      },
+      {
+        "id": "2026-12-13-trade-talks-stages",
+        "rank": 2,
+        "label": "13 Dec 2026",
+        "headline": "Canada trade talks conclude; signing is targeted for next year",
+        "crux": "India and Canada have finished negotiations, not brought a treaty into force; US trade talks are at an earlier stage.",
+        "summary": "India and Canada have concluded negotiations for their broad trade agreement, their joint statement announced early today. It covers goods, services and investment, with signing targeted for 2027. Existing tariffs have not disappeared today. Separately, Trump says trade talks with India are progressing and confirms a meeting with Modi. That is an encouraging statement, not a published US agreement.",
+        "why": "Commercial relationships need predictable border rules as well as diplomatic goodwill. Canada’s package protects sensitive areas, including Indian dairy and agriculture. Legal review, signing and implementation determine when businesses can actually use concessions; political optimism alone cannot settle those details.",
+        "soWhat": "Exporters should prepare product-specific questions, while households should wait for effective tariff schedules before expecting cheaper goods.",
+        "take": "Concluding talks matters; the date businesses can use the deal matters next.",
+        "watch": "Check the signed text, tariff schedules and the Modi–Trump meeting readout.",
+        "terms": [
+          {
+            "term": "tariff",
+            "meaning": "A tax charged on goods crossing a border."
+          }
+        ],
+        "image": {
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png",
+          "credit": "Photo: pib.gov.in",
+          "alt": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+          "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
+          "auto": true
+        },
+        "photo": "Canada–India relations",
+        "sources": [
+          {
+            "label": "India–Canada · joint statement and 2027 signing goal",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "New Indian Express · Sunday trade announcement",
+            "url": "https://www.newindianexpress.com/world/2026/Dec/13/india-canada-seal-mega-trade-pact-following-modi-carney-talks",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Indian Express / ANI · Trump’s remarks and planned meeting",
+            "url": "https://indianexpress.com/article/world/trump-to-meet-modi-g20-summit-in-miami-us-india-trade-deal-11003421/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-13-bank-funding-gap",
+        "rank": 3,
+        "label": "13 Dec 2026",
+        "headline": "Bank lending grows faster than deposits, tightening the funding race",
+        "crux": "Reported lending growth outpaces deposit growth; banks must compete for funds rather than assume every extra loan is easily financed.",
+        "summary": "Banks are lending faster than they are collecting deposits. Moneycontrol’s Saturday report, citing RBI data, puts annual credit growth at 20.3% on November 30, against deposit growth of 16.8%. The credit-to-deposit ratio reached 82.9%, up from 82.4% on November 15 and 80.5% a year earlier. Those are dated banking observations, not Sunday market prices.",
+        "why": "Loans need dependable funding. When demand for borrowing runs ahead of deposit collection, lenders compete harder for household savings or find other funding. Faster loan growth can support businesses, but its value depends on funding costs, repayment quality and the terms borrowers receive.",
+        "soWhat": "Compare deposit offers carefully, and check how your loan resets; faster lending does not guarantee easier or cheaper credit.",
+        "take": "A growing loan book is useful only when funding and repayments hold up.",
+        "watch": "Check the next banking release, deposit-rate revisions and lenders’ funding costs.",
+        "terms": [
+          {
+            "term": "credit-to-deposit ratio",
+            "meaning": "Loans outstanding compared with deposits collected."
+          }
+        ],
+        "image": {
+          "url": "https://images.moneycontrol.com/static-mcnews/2026/12/20261204061739_RBI.jpg",
+          "credit": "Photo: Moneycontrol",
+          "alt": "Bank credit growth crosses 20% for first time in over 2 years as deposit mobilisation lags- Moneycontrol.com",
+          "sourceUrl": "https://www.moneycontrol.com/news/business/banks/bank-credit-growth-crosses-20-for-first-time-in-over-2-years-as-deposit-mobilisation-lags-14102153.html",
+          "auto": true
+        },
+        "photo": "Banking in India",
+        "sources": [
+          {
+            "label": "Moneycontrol · RBI data, dated comparisons and funding context",
+            "url": "https://www.moneycontrol.com/news/business/banks/bank-credit-growth-crosses-20-for-first-time-in-over-2-years-as-deposit-mobilisation-lags-14102153.html",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "business",
+        "keyNumber": {
+          "value": "20.3%",
+          "label": "reported annual credit growth"
+        },
+        "economicData": true,
+        "previousValue": "Credit-to-deposit ratio: 82.4% on 15 November; 80.5% a year earlier.",
+        "trend": "The ratio rose to 82.9% on 30 November as loan growth outpaced deposit growth, according to the cited report."
+      },
+      {
+        "id": "2026-12-13-nipah-new-case",
+        "rank": 4,
+        "label": "13 Dec 2026",
+        "headline": "Telangana reports another Nipah case in a quarantined contact",
+        "crux": "Confirmed infections rise to seven; the new patient was already in quarantine, so testing and contact outcomes are the next signals.",
+        "summary": "Telangana reported one new Nipah infection yesterday, raising confirmed cases from six to seven. The state bulletin, reported by IANS, says 98 people were tested that day. The newly positive person had been in institutional quarantine in Karimnagar since December 8, with contacts traced from that date. No new death was reported on Saturday. That is different from saying the outbreak is over.",
+        "why": "A person already under observation can test positive after earlier exposure. That alone does not prove a new, untracked chain of spread. The important distinction is between infections found inside the contact network and illness appearing outside it. Suspected cases elsewhere remain separate from confirmed diagnoses.",
+        "soWhat": "People with relevant exposure and symptoms should seek medical care early, share their travel history and follow local health instructions.",
+        "take": "Quarantine finding a case is useful information, not proof of containment.",
+        "watch": "Check the next state bulletin and cases outside the known contact group.",
+        "terms": [
+          {
+            "term": "quarantine",
+            "meaning": "Separating exposed people while checking for illness."
+          }
+        ],
+        "image": {
+          "url": "https://www.cityairnews.com/uploads/images/image-750x-2026-12-12-11:00:04pm-6b1d849c33745.jpg",
+          "credit": "Photo: Cityairnews",
+          "alt": "Telangana records seventh Nipah case; no death reported today",
+          "sourceUrl": "https://www.cityairnews.com/content/telangana-records-seventh-nipah-case-no-death-reported-today",
+          "auto": true
+        },
+        "photo": "Nipah virus infection",
+        "sources": [
+          {
+            "label": "State health bulletin via IANS · Saturday tests and quarantine history",
+            "url": "https://www.cityairnews.com/content/telangana-records-seventh-nipah-case-no-death-reported-today",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "society"
+      },
+      {
+        "id": "2026-12-13-tiger-recaptured",
+        "rank": 5,
+        "label": "13 Dec 2026",
+        "headline": "Vandalur’s escaped tiger is recaptured alive",
+        "crux": "The forest minister confirms the capture; residents now need official reopening instructions and a review of how the escape happened.",
+        "summary": "The tiger that escaped from the rescue centre at Vandalur, near Chennai in Tamil Nadu, was recaptured alive early today. Forest minister R. V. Ranjithkumar confirmed the outcome after the prolonged search. This changes yesterday’s position, when locating and securing the animal remained unfinished. It does not by itself announce that every local restriction or the zoo’s closure has ended.",
+        "why": "Wildlife teams were working around homes, vegetation and difficult visibility. The immediate capture task and preventing another escape require different work. Reviewing the enclosure, response arrangements and communication with residents matters after the relief of the successful operation.",
+        "soWhat": "Residents and visitors should use official reopening notices, rather than assume that a capture headline settles all local arrangements.",
+        "take": "A successful rescue should be followed by a clear safety review.",
+        "watch": "Check the forest department’s enclosure review and confirmed reopening instructions.",
+        "terms": [],
+        "image": {
+          "url": "https://img.theweek.in/content/dam/week/en/archive/news/india/images/2026/12/11/Tiger-video.jpg",
+          "credit": "Photo: @theweek",
+          "alt": "Eight-day chase ends: Man-eating tiger that escaped from Vandalur Zoo  captured alive",
+          "sourceUrl": "https://www.theweek.in/news/india/2026/12/13/escaped-vandalur-tiger-recaptured-alive.html",
+          "auto": true
+        },
+        "photo": "Arignar Anna Zoological Park",
+        "sources": [
+          {
+            "label": "The Week · Sunday capture and minister’s confirmation",
+            "url": "https://www.theweek.in/news/india/2026/12/13/escaped-vandalur-tiger-recaptured-alive.html",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "ANI · minister’s statement and operation outcome",
+            "url": "https://www.indiannewsnetwork.net/news/chennais-escaped-vandalur-tiger-captured-alive-after-nine-day-search-without-firing-a-shot20261213083600/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "wildcard"
+      }
+    ],
+    "world": [
+      {
+        "id": "2026-12-13-ukraine-diplomatic-pressure",
+        "rank": 1,
+        "label": "13 Dec 2026",
+        "headline": "Ukraine backs holiday pauses as pressure for wider talks grows",
+        "crux": "Zelensky accepts the proposed holiday pauses, while accounts of his call with Trump differ; no lasting peace deal has been signed.",
+        "summary": "Ukraine has now accepted the holiday ceasefires proposed by Trump, Zelensky said after their call. He also said a major prisoner exchange was being prepared. On Saturday, Trump pressed for a wider peace agreement. The Financial Times, citing a Ukrainian official, described a tense call and pressure for talks in Moscow. Trump publicly described the tone positively. These are differing accounts, not a completed settlement.",
+        "why": "A short pause, a prisoner exchange and a lasting peace agreement solve different problems. Negotiations also depend on who has a seat at the table, security guarantees and terms both sides will follow. A proposal needs observable restraint when its dates arrive.",
+        "soWhat": "For India, a sustained reduction in fighting would matter for energy and trade risks; an announcement alone cannot settle those risks.",
+        "take": "Practical restraint will tell us more than either account of the call.",
+        "watch": "Check published pause terms, the prisoner exchange and incidents during the agreed dates.",
+        "terms": [
+          {
+            "term": "ceasefire",
+            "meaning": "An agreed pause in fighting."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Volodymyr Zelenskyy",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+          "auto": true
+        },
+        "photo": "Volodymyr Zelenskyy",
+        "sources": [
+          {
+            "label": "Reuters · leaders’ statements and separately attributed FT account",
+            "url": "https://www.streetinsider.com/Reuters/Trump%2Burges%2BZelenskiy%2Bto%2Bgo%2Bto%2BMoscow%2Bfor%2Bpeace%2Btalks,%2BFT%2Breports/27468675.html",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Volodymyr Zelenskyy",
+            "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "India’s energy purchases, shipping exposure and diplomatic relationships are affected by the war."
+      },
+      {
+        "id": "2026-12-13-israel-protest-outcome",
+        "rank": 2,
+        "label": "13 Dec 2026",
+        "headline": "Israel’s new government faces a violent opposition protest",
+        "crux": "Police reported arrests after a pro-Netanyahu rally blocked a major highway; the new coalition’s stability remains a separate question.",
+        "summary": "Israel’s change of government is now being tested on the streets. Police arrested 30 people after a pro-Netanyahu demonstration blocked Tel Aviv’s Ayalon Highway for five hours on Saturday, the Times of Israel reports. Earlier police reports carried smaller arrest counts. Netanyahu backed the protest. Gadi Eisenkot’s coalition has taken office, but a confrontation at a rally does not establish that it has lost its governing majority.",
+        "why": "The dispute includes the new coalition’s reliance on Arab parties’ support or abstention. That makes equal political participation and peaceful transfers of power central issues, beyond one road closure. Police conduct, protest rights and coalition votes need to be assessed separately.",
+        "soWhat": "Indian travellers and businesses should follow local security advice and actual policy decisions, rather than treat street unrest as a confirmed government collapse.",
+        "take": "Political opposition is legitimate; violence and threats need a different standard.",
+        "watch": "Check police updates, court proceedings and the coalition’s next parliamentary votes.",
+        "terms": [],
+        "image": {
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750430",
+          "credit": "Photo: The Jerusalem Post | JPost.com",
+          "alt": "Police arrest 30 protesters in Tel Aviv during pro-Netanyahu rally | The Jerusalem Post",
+          "sourceUrl": "https://fr.jpost.com/israel-news/article-917956",
+          "auto": true
+        },
+        "photo": "Gadi Eisenkot",
+        "sources": [
+          {
+            "label": "Times of Israel · updated arrest count and rally outcome",
+            "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Jerusalem Post · earlier police statement, not the final count",
+            "url": "https://fr.jpost.com/israel-news/article-917956",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "Government stability and regional security affect Indian travel, trade and energy exposure in the Middle East."
+      },
+      {
+        "id": "2026-12-13-vance-economic-message",
+        "rank": 3,
+        "label": "13 Dec 2026",
+        "headline": "Vance presses global companies to share gains with American workers",
+        "crux": "The US vice-president calls for domestic jobs and employee ownership before the G20; the speech is a policy signal, not a new law.",
+        "summary": "JD Vance used a Saturday business gathering before the Miami G20 to urge companies to reward American workers. He called for better jobs, benefits and employee share ownership, while rejecting the old model of globalisation. The speech signals the administration’s priorities to large employers. It did not itself publish a new tariff, visa rule or compulsory ownership scheme.",
+        "why": "The political pressure comes from frustration over who benefits from corporate growth and automation. A business can face pressure to locate work domestically even without an immediate legal change. The important follow-through is whether speeches become procurement conditions, immigration rules or measures affecting overseas service contracts.",
+        "soWhat": "Indian exporters, technology workers and service firms should track customers’ location plans and enacted rules, rather than infer changes from slogans alone.",
+        "take": "Separate the direction of political pressure from the rules already in force.",
+        "watch": "Check G20 statements, US implementing measures and named companies’ hiring commitments.",
+        "terms": [
+          {
+            "term": "employee share ownership",
+            "meaning": "Workers hold a stake in their employer."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg/960px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "JD Vance",
+          "sourceUrl": "https://en.wikipedia.org/wiki/JD_Vance",
+          "auto": true
+        },
+        "photo": "JD Vance",
+        "sources": [
+          {
+            "label": "White House · recording of the 12 December address",
+            "url": "https://www.whitehouse.gov/videos/vice-president-jd-vance-delivers-remarks-at-the-g20-business-roundtable-dec-12-2026/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Reuters · speech, worker ownership and business context",
+            "url": "https://www.streetinsider.com/Reuters/Era%2Bof%2Bglobalism%2Bis%2Bover,%2BVance%2Bto%2Btell%2BCEOs%2Bahead%2Bof%2BG20/27468705.html",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · JD Vance",
+            "url": "https://en.wikipedia.org/wiki/JD_Vance"
+          }
+        ],
+        "beat": "economy",
+        "indiaLink": "US demand for domestic employment can affect Indian exports, outsourcing contracts and international career plans."
+      },
+      {
+        "id": "2026-12-13-us-funding-signed",
+        "rank": 4,
+        "label": "13 Dec 2026",
+        "headline": "Trump signs temporary funding, averting a US government shutdown",
+        "crux": "Funding now runs through March 19; the immediate shutdown risk recedes, while a longer budget agreement is still needed.",
+        "summary": "The US government will stay open after Trump signed a temporary funding bill, he told reporters on Saturday. The Senate passed it by 82 votes to 14 the night before. Funding runs through March 19. This is a completed change from a bill awaiting signature, but it buys time rather than settles a full-year budget.",
+        "why": "American agencies need Congress to authorise spending. When temporary funding expires without a replacement, parts of government can shut down. Short extensions keep services running while moving the next negotiation to a new deadline; they do not remove the disagreement over future spending.",
+        "soWhat": "Indian businesses with US government-linked customers face less immediate interruption risk, but should still track contract and agency-specific notices.",
+        "take": "A temporary budget solves the immediate interruption, not the longer negotiation.",
+        "watch": "Check agency guidance and the next funding negotiations before March 19.",
+        "terms": [
+          {
+            "term": "temporary funding",
+            "meaning": "Short-term permission for government agencies to keep spending."
+          }
+        ],
+        "image": {
+          "url": "https://i.abcnewsfe.com/a/1d932575-1671-49cd-ae94-8c603fe487f3/trump-01-gty-jt-261212_1797100785205_hpMain_16x9.jpg?w=1600",
+          "credit": "Photo: ABC News",
+          "alt": "&#x27;No shutdown&#x27;: Trump signs funding bill to keep government open",
+          "sourceUrl": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "auto": true
+        },
+        "photo": "United States Capitol",
+        "sources": [
+          {
+            "label": "ABC News · president’s confirmation, Senate vote and new deadline",
+            "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "us-china",
+        "indiaLink": "US agency operations and public spending affect exporters, service providers and businesses with American public-sector customers."
+      },
+      {
+        "id": "2026-12-13-serbia-factory-disaster",
+        "rank": 5,
+        "label": "13 Dec 2026",
+        "headline": "Serbian factory blasts kill eleven and devastate nearby homes",
+        "crux": "Eleven people are dead and more than 1,700 sought medical help after explosions; investigators have not established the cause.",
+        "summary": "Explosions at the Prva Iskra explosives factory in Baric, Serbia, killed 11 people and damaged nearby homes on Saturday. Officials said more than 1,700 people sought medical help; that is not a count of people in critical condition. Evacuations and a search for survivors followed. Authorities are investigating the cause. Officials raising sabotage as a possibility have not established it as the explanation.",
+        "why": "Factories handling dangerous materials can expose surrounding neighbourhoods as well as workers. The immediate questions are safe access, shelter and medical care. The later investigation must establish what initiated the blasts and whether storage, separation distances or emergency arrangements failed.",
+        "soWhat": "For an Indian reader, the practical lesson concerns industrial safety and the risks shared by plants, contractors and neighbouring communities.",
+        "take": "The human toll deserves attention before speculation about a culprit.",
+        "watch": "Check official casualty updates, evacuation guidance and the prosecutor’s findings.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg/960px-Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Barič",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bari%C4%8D",
+          "auto": true
+        },
+        "photo": "Barič",
+        "sources": [
+          {
+            "label": "AFP · latest official toll, medical-assistance count and investigation status",
+            "url": "https://www.afp.com/en/serbia-mourns-after-factory-blasts-kill-11-injure-1700",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Barič",
+            "url": "https://en.wikipedia.org/wiki/Bari%C4%8D"
+          }
+        ],
+        "beat": "wildcard",
+        "indiaLink": "The disaster illustrates industrial and neighbourhood risks relevant to India’s manufacturing and safety planning.",
+        "keyNumber": {
+          "value": "11",
+          "label": "confirmed deaths reported"
+        }
+      }
+    ],
+    "investing": [
+      {
+        "id": "2026-12-13-dip-unavailable-1",
+        "rank": 1,
+        "label": "13 Dec 2026",
+        "headline": "No dip company qualifies today",
+        "crux": "No company passed both the quality and low-price rules, so this slot has no substitute stock or valuation.",
+        "summary": "No company qualified for the dip group after the latest completed trading session. This slot stays unavailable, with no substitute share, valuation or verdict. The screen asks for sound business measures as well as a price close to a recent low. Finding a company whose chart has fallen would satisfy only part of that test.",
+        "why": "A falling share can reflect weaker orders, costly expansion or a business losing customers. It can also remain expensive compared with sustainable earnings. Keeping the combined rules intact is more useful than filling every position with a different kind of idea.",
+        "soWhat": "Treat the shortfall as a limit on today’s research, rather than a prompt to lower standards or make an urgent investment.",
+        "take": "An empty result is more honest than a forced investment idea.",
+        "watch": "Check the next selection after another completed trading session.",
+        "terms": [],
+        "image": null,
+        "photo": "Stock market",
+        "sources": [
+          {
+            "label": "Screener · company-history source",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE · last completed trading session",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Stock market",
+            "url": "https://en.wikipedia.org/wiki/Stock_market"
+          }
+        ],
+        "slot": "unavailable",
+        "unavailableReason": "Only 0 of 489 verified stocks met the quality screen and the 52-week-low rules on the latest session.",
+        "thesis": [
+          "No company met both sets of rules.",
+          "The quality requirement is retained.",
+          "The price requirement is retained."
+        ],
+        "breakers": [
+          "This unavailable slot supports no company-specific conclusion.",
+          "Any future candidate needs fresh dated evidence."
+        ],
+        "moat": "None",
+        "moatWhy": "No business is analysed in this unavailable slot."
+      },
+      {
+        "id": "2026-12-13-dip-unavailable-2",
+        "rank": 2,
+        "label": "13 Dec 2026",
+        "headline": "The second dip slot also stays empty today",
+        "crux": "No company passed both the quality and low-price rules, so this slot has no substitute stock or valuation.",
+        "summary": "No company qualified for the dip group after the latest completed trading session. This slot stays unavailable, with no substitute share, valuation or verdict. The screen asks for sound business measures as well as a price close to a recent low. Finding a company whose chart has fallen would satisfy only part of that test.",
+        "why": "A falling share can reflect weaker orders, costly expansion or a business losing customers. It can also remain expensive compared with sustainable earnings. Keeping the combined rules intact is more useful than filling every position with a different kind of idea.",
+        "soWhat": "Treat the shortfall as a limit on today’s research, rather than a prompt to lower standards or make an urgent investment.",
+        "take": "An empty result is more honest than a forced investment idea.",
+        "watch": "Check the next selection after another completed trading session.",
+        "terms": [],
+        "image": null,
+        "photo": "Stock market",
+        "sources": [
+          {
+            "label": "Screener · company-history source",
+            "url": "https://www.screener.in/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE · last completed trading session",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Stock market",
+            "url": "https://en.wikipedia.org/wiki/Stock_market"
+          }
+        ],
+        "slot": "unavailable",
+        "unavailableReason": "Only 0 of 489 verified stocks met the quality screen and the 52-week-low rules on the latest session.",
+        "thesis": [
+          "No company met both sets of rules.",
+          "The quality requirement is retained.",
+          "The price requirement is retained."
+        ],
+        "breakers": [
+          "This unavailable slot supports no company-specific conclusion.",
+          "Any future candidate needs fresh dated evidence."
+        ],
+        "moat": "None",
+        "moatWhy": "No business is analysed in this unavailable slot."
+      },
+      {
+        "id": "2026-12-13-national-aluminium",
+        "rank": 3,
+        "label": "13 Dec · quote 11 Dec · accounts 30 Sep 2026",
+        "headline": "National Aluminium’s low multiple still depends on the metal cycle",
+        "crux": "Low debt and strong cash history help, but a low earnings multiple can also reflect a cyclical profit peak.",
+        "summary": "National Aluminium makes alumina and aluminium, from raw material through metal production. Over five years, sales grew about 15% a year and profit about 35% a year. Its five-year average return on capital was 29.8%, roughly thirty rupees earned on every hundred invested. Debt was zero in the screened ratio, and operating cash flow was positive in each of those five years.",
+        "why": "Its integrated operations and access to raw materials support a cost advantage. But commodity selling prices move with global supply and demand. High earnings during a favourable cycle can make a metal producer look unusually cheap just before profits soften.",
+        "soWhat": "Friday’s earnings multiple was 7.61, against a five-year median of 9.5; compare sustainable profits as well as that discount.",
+        "take": "The cost position interests me more than a low multiple on its own.",
+        "watch": "Check the next results for realised metal prices, energy costs and cash generation.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings compared with money invested in the business."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by profit per share."
+          }
+        ],
+        "image": null,
+        "photo": "National Aluminium Company",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-13",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · company histories collected 13 December",
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE · Friday close and price-based multiple",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-11",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv"
+          }
+        ],
+        "symbol": "NATIONALUM",
+        "slot": "pick",
+        "thesis": [
+          "Integrated raw materials and production support a cost advantage.",
+          "Operating cash flow was positive in each of the last five years.",
+          "The screened balance sheet carries no debt."
+        ],
+        "breakers": [
+          "Lower aluminium or alumina prices can compress earnings.",
+          "Higher energy costs or production interruptions can weaken the cost advantage."
+        ],
+        "moat": "Cost leadership",
+        "moatWhy": "Screener describes a low-cost, integrated bauxite-to-alumina production base; global commodity prices still set a limit on pricing power.",
+        "evidence": [
+          {
+            "value": 54419,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 3.88,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 29.8,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 15,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 35,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 28.32,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 51.28,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 38.96,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 9.5,
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 158.93,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 445.15,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 261.4,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 7.61,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          }
+        ],
+        "sector": "Metals & Mining",
+        "kind": "non-financial",
+        "price": 296.3,
+        "quoteDate": "2026-12-11",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 54419,
+          "divYield": 3.88,
+          "roce5y": 29.8,
+          "de": 0,
+          "salesCagr5y": 15,
+          "profitCagr5y": 35,
+          "ocfPositiveYears": 5,
+          "profitYoY": 28.32,
+          "promoterHolding": 51.28,
+          "promoterChange": 0,
+          "eps": 38.96,
+          "peMedian5y": 9.5,
+          "avgDailyValue": 158.93,
+          "high52": 445.15,
+          "low52": 261.4,
+          "pe": 7.61
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 370.12,
+        "buyBelow": 296.1,
+        "verdict": "Wait",
+        "score": 0.8
+      },
+      {
+        "id": "2026-12-13-triveni-turbine",
+        "rank": 4,
+        "label": "13 Dec · quote 11 Dec · accounts 30 Sep 2026",
+        "headline": "Triveni Turbine has a service base, but recent profit weakened",
+        "crux": "Longer growth and low debt look sound; the recent profit decline needs explaining before treating a valuation discount as enough.",
+        "summary": "Triveni Turbine builds steam turbines that factories use to generate power, and services the equipment afterwards. Over five years, sales and profit each grew about 25% a year. Its five-year average return on capital was 32.6%, with little debt. Operating cash flow was positive in all five years. Yet the latest year-on-year profit comparison fell 41.76%, an important warning beside the longer growth record.",
+        "why": "Equipment installed inside a working factory needs dependable maintenance and spare parts. Product knowledge and service relationships can make replacing a supplier inconvenient. That supports repeat work, but factory investment is uneven and customers can postpone new equipment orders.",
+        "soWhat": "Friday’s earnings multiple was 47.28, below the five-year median of 55.1; the recent earnings decline makes that comparison incomplete.",
+        "take": "The installed base is attractive; I would question the profit setback first.",
+        "watch": "Check the next filing’s profit bridge, order intake and service contribution.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings compared with money invested in the business."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by profit per share."
+          }
+        ],
+        "image": {
+          "url": "https://www.triveniturbines.com/wp-content/uploads/2023/12/triveni_0-1.png",
+          "credit": "Photo: Triveni Turbine Ltd",
+          "alt": "Top Turbine Manufacturer in India for Sustainable Power | Triveni Turbines",
+          "sourceUrl": "https://www.triveniturbines.com/",
+          "auto": true
+        },
+        "photo": "Triveni Turbine",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-13",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · company histories collected 13 December",
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE · Friday close and price-based multiple",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-11",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv"
+          },
+          {
+            "label": "Triveni · equipment and lifecycle-service description",
+            "url": "https://www.triveniturbines.com/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "symbol": "TRITURBINE",
+        "slot": "pick",
+        "thesis": [
+          "An installed equipment base creates demand for maintenance.",
+          "The longer sales and profit histories show sustained expansion.",
+          "Low debt reduces pressure when customer projects slow."
+        ],
+        "breakers": [
+          "Weak profit must not become a lasting deterioration in operating performance.",
+          "Delayed orders or weaker service demand can reduce cash conversion."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "Company materials describe equipment support across its working life. Site knowledge and reliable servicing make changing providers inconvenient, though competitors remain available.",
+        "evidence": [
+          {
+            "value": 14625,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0.92,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 32.6,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0.02,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 25,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 25,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": -41.76,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 55.84,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 9.73,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 55.1,
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 75.39,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 787.6,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 428.35,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 47.28,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          }
+        ],
+        "sector": "Capital Goods",
+        "kind": "non-financial",
+        "price": 460.05,
+        "quoteDate": "2026-12-11",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 14625,
+          "divYield": 0.92,
+          "roce5y": 32.6,
+          "de": 0.02,
+          "salesCagr5y": 25,
+          "profitCagr5y": 25,
+          "ocfPositiveYears": 5,
+          "profitYoY": -41.76,
+          "promoterHolding": 55.84,
+          "promoterChange": 0,
+          "eps": 9.73,
+          "peMedian5y": 55.1,
+          "avgDailyValue": 75.39,
+          "high52": 787.6,
+          "low52": 428.35,
+          "pe": 47.28
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/TRITURBINE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 536.12,
+        "buyBelow": 428.9,
+        "verdict": "Wait",
+        "score": 0.733
+      },
+      {
+        "id": "2026-12-13-coforge-services",
+        "rank": 5,
+        "label": "13 Dec · quote 11 Dec · accounts 30 Sep 2026",
+        "headline": "Coforge’s growth rests on retaining complex customer work",
+        "crux": "Strong growth and cash history support the case, while contract execution, acquisitions and AI-related pricing remain important risks.",
+        "summary": "Coforge builds and maintains business software for customers including banks, insurers and travel companies. Over five years, sales and profit each grew about 29% a year. Its average return on capital over that period was 27.2%. Operating cash flow was positive in each of those five years. The screened debt-to-equity ratio was 0.27, so this is a modest-debt business rather than a debt-free one.",
+        "why": "Software tied into booking, payments or insurance operations is difficult to replace without disruption. That creates customer stickiness, but contracts must still be won and renewed. Automation can also change how customers buy services, shifting value from staff hours towards measurable outcomes.",
+        "soWhat": "Friday’s earnings multiple was 40.43 against a five-year median of 44.4; a modest discount still requires dependable future delivery.",
+        "take": "Customer complexity can protect relationships, but it does not guarantee pricing power.",
+        "watch": "Check the next results for contract conversion, margins and cash collection.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Operating earnings compared with money invested in the business."
+          },
+          {
+            "term": "earnings multiple",
+            "meaning": "Share price divided by profit per share."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/NIIT_Technologies_Campus.JPG/960px-NIIT_Technologies_Campus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Coforge",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coforge",
+          "auto": true
+        },
+        "photo": "Coforge",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-13",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · company histories collected 13 December",
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE · Friday close and price-based multiple",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-11",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv"
+          },
+          {
+            "label": "Coforge · business capabilities and customer industries",
+            "url": "https://www.coforge.com/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Coforge",
+            "url": "https://en.wikipedia.org/wiki/Coforge"
+          }
+        ],
+        "symbol": "COFORGE",
+        "slot": "pick",
+        "thesis": [
+          "Complex industry systems can support long customer relationships.",
+          "The longer growth record is backed by positive operating cash flow.",
+          "Banking, insurance and travel expertise provide distinct customer entry points."
+        ],
+        "breakers": [
+          "Contract delays or pricing pressure can weaken growth and margins.",
+          "Acquisition integration or slower collections can absorb cash."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "Changing suppliers for live industry systems entails migration and operational risk. That supports retention, while customers can still renegotiate or use competing providers.",
+        "evidence": [
+          {
+            "value": 100542,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0.53,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 27.2,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0.27,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 29,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 29,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 42.35,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 56.12,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 44.4,
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          {
+            "value": 1216.62,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 2282,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 1008.1,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          {
+            "value": 40.43,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          }
+        ],
+        "sector": "Information Technology",
+        "kind": "non-financial",
+        "price": 2269,
+        "quoteDate": "2026-12-11",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 100542,
+          "divYield": 0.53,
+          "roce5y": 27.2,
+          "de": 0.27,
+          "salesCagr5y": 29,
+          "profitCagr5y": 29,
+          "ocfPositiveYears": 5,
+          "profitYoY": 42.35,
+          "promoterHolding": 0,
+          "promoterChange": 0,
+          "pledge": 0,
+          "eps": 56.12,
+          "peMedian5y": 44.4,
+          "avgDailyValue": 1216.62,
+          "high52": 2282,
+          "low52": 1008.1,
+          "pe": 40.43
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "pledge": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/COFORGE/consolidated/",
+            "asOf": "2026-12-13"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+            "asOf": "2026-12-11"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_11122026.csv",
+            "asOf": "2026-12-11"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": true,
+          "liquidity": true
+        },
+        "fairValue": 2491.73,
+        "buyBelow": 1993.38,
+        "verdict": "Wait",
+        "score": 0.622
+      }
+    ],
+    "tech": [
+      {
+        "id": "2026-12-13-sim-binding-clarification",
+        "rank": 1,
+        "label": "13 Dec 2026",
+        "headline": "India clarifies SIM checks and eventual logout for messaging apps",
+        "crux": "New accounts need SIM binding from January; existing accounts receive support and phased restrictions before any eventual logout.",
+        "summary": "Messaging accounts in India will face SIM checks under the government’s Saturday clarification. From January 1, new accounts must be linked to the registered number’s SIM. Existing accounts are to be checked automatically where possible, with guidance and support before phased restrictions and eventual logout for non-compliance. Desktop access can continue through a linked phone; a laptop does not need its own SIM.",
+        "why": "The government wants to make accounts harder to use for fraud after their registration SIM disappears. But legitimate users also switch phones, travel and use multiple SIMs. The practical burden depends on how providers handle these cases and communicate the steps required.",
+        "soWhat": "Check which mobile number your messaging account uses, especially before changing devices or travelling with a different SIM.",
+        "take": "Fraud prevention will work better if ordinary users can follow the transition.",
+        "watch": "Check provider instructions and account notices before the January start date.",
+        "terms": [
+          {
+            "term": "SIM binding",
+            "meaning": "Linking an app account to its registered phone SIM."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/SIM-Karte_von_Telef%C3%B3nica_O2_Europe_-_Standard_und_Micro.jpg/960px-SIM-Karte_von_Telef%C3%B3nica_O2_Europe_-_Standard_und_Micro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "SIM card",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SIM_card",
+          "auto": true
+        },
+        "photo": "SIM card",
+        "sources": [
+          {
+            "label": "Telecom ministry · Saturday clarification and desktop exception",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348812&lang=2&reg=48",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Reuters · clarification and industry concerns",
+            "url": "https://au.marketscreener.com/news/india-tightens-sim-binding-rules-for-messaging-apps-like-whatsapp-in-new-setback-ce7850d9db81f226",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · SIM card",
+            "url": "https://en.wikipedia.org/wiki/SIM_card"
+          }
+        ],
+        "beat": "india",
+        "tryThis": "Open your account settings and confirm the registered number; follow official app notices rather than forwarded warnings."
+      },
+      {
+        "id": "2026-12-13-chatbot-data-sale",
+        "rank": 2,
+        "label": "13 Dec 2026",
+        "headline": "Character AI’s proposed sale exposes gaps in children’s data protection",
+        "crux": "A court watchdog wants stronger age checks before a chatbot-data sale; the number of underage accounts remains uncertain.",
+        "summary": "A chatbot conversation can outlast the company you gave it to. A court-appointed privacy watchdog says Character.AI may hold records from over 100 million underage users, Reuters reported overnight into Saturday IST. Ages remain uncertain. The proposed sale excludes children’s data, and the watchdog wants additional age checks before completion. A court still has to decide; this is not confirmation that those records have been sold.",
+        "why": "A typed birth date is a weak way to establish age. When a service changes owners, deletion, consent and access controls become practical tests of privacy promises. Anthropic’s separate large user-interview project also puts safety among users’ leading requests, though it is not a representative population survey.",
+        "soWhat": "Review what personal information you leave in companion chats, and check export, deletion and ownership-change notices for services you use.",
+        "take": "Private-feeling conversations deserve protection that survives a change of owner.",
+        "watch": "Check the bankruptcy hearing and the court’s age-check and deletion conditions.",
+        "terms": [
+          {
+            "term": "asset sale",
+            "meaning": "Selling a company’s business or other valuable property."
+          }
+        ],
+        "image": {
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
+          "credit": "Photo: institute.anthropic.com",
+          "alt": "Your thoughts on AI, 2026",
+          "sourceUrl": "https://institute.anthropic.com/your-thoughts-on-ai/",
+          "auto": true
+        },
+        "photo": "Character.ai",
+        "sources": [
+          {
+            "label": "Reuters · court watchdog’s report and pending sale",
+            "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Anthropic · separate user-interview findings and scope",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "policy",
+        "tryThis": "Review one chatbot’s deletion and data-transfer settings, and remove personal details you no longer want stored."
+      },
+      {
+        "id": "2026-12-13-affle-competing-offer",
+        "rank": 3,
+        "label": "13 Dec 2026",
+        "headline": "A competing offer puts Affle’s Perion acquisition under fresh scrutiny",
+        "crux": "Perion has received a rival proposal, but its board has not changed its recommendation; Affle is reviewing its options.",
+        "summary": "Affle’s proposed purchase of advertising-technology company Perion faces a new complication. In a Saturday exchange filing, Affle said Perion received a competing proposal before its permitted search for other offers ended. The rival may develop into a superior proposal. Perion’s board has not changed its shareholder recommendation, and Affle is reviewing the terms. The acquisition has not been declared cancelled.",
+        "why": "Merger agreements can allow a seller to consider better offers while giving the original buyer certain protections. A potential rival offer is therefore neither a completed takeover nor an automatic failure of the first deal. The next formal board decision matters more than speculation about the unnamed bidder.",
+        "soWhat": "For people tracking Indian advertising technology, the outcome affects the intended business combination and the management work needed to complete it.",
+        "take": "Read the contract stage before treating a takeover headline as a finished outcome.",
+        "watch": "Check Perion’s board recommendation and Affle’s next exchange disclosure.",
+        "terms": [
+          {
+            "term": "superior proposal",
+            "meaning": "An offer judged better under the agreed takeover rules."
+          }
+        ],
+        "image": null,
+        "photo": "Affle",
+        "sources": [
+          {
+            "label": "Affle · dated exchange filing and unchanged recommendation",
+            "url": "https://nsearchives.nseindia.in/corporate/AFFLE_12122026181740_Intimation_Update_on_Perion_acquisition.pdf",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "BazaarWatch · public filing report and full announcement",
+            "url": "https://bazaarwatch.com/announcement/380924/affle-3i-limited-general-updates",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "deal",
+        "tryThis": "Open the filing and separate three states: an offer received, a board recommendation changed, and a deal completed."
+      },
+      {
+        "id": "2026-12-13-phone-evidence-stages",
+        "rank": 4,
+        "label": "13 Dec 2026",
+        "headline": "Weekend phone reports mix real releases with unconfirmed upgrades",
+        "crux": "A defence phone and Android beta are real, while next-generation Samsung display claims remain reports; none establishes a consumer upgrade date.",
+        "summary": "This weekend’s Android roundup mixes very different kinds of news. Samsung’s Defence Edition was announced on December 8 for European military use and is in pilot tests. Android 18’s first beta dates to December 3. Reports about changes to the next Galaxy Ultra display still rely on a tipster. Those are not three consumer products newly launched this weekend.",
+        "why": "An announcement, a test version and a leak answer different questions. Special-purpose equipment may never reach ordinary shops, and early software can break apps. Buying decisions need supported features, local availability and reliable tests rather than the impression created by a weekly headline.",
+        "soWhat": "Before replacing a phone, check the exact model and official support; keep experimental operating-system builds away from your main work device.",
+        "take": "The most useful phone specification is often its actual release status.",
+        "watch": "Check official retail availability, stable software releases and independent device tests.",
+        "terms": [
+          {
+            "term": "beta",
+            "meaning": "An unfinished software version released for testing."
+          }
+        ],
+        "image": {
+          "url": "https://img.global.news.samsung.com/se/wp-content/uploads/2026/12/08131424/1C084198-2EAF-4E13-85E5-578AC2059FB0-1000x548.png",
+          "credit": "Photo: Samsung Newsroom Sverige",
+          "alt": "Samsung Europa lanserar Galaxy S26 Defence Edition för väpnade styrkor - Samsung Newsroom Sverige",
+          "sourceUrl": "https://news.samsung.com/se/samsung-europa-lanserar-galaxy-s26-defence-edition-for-vapnade-styrkor",
+          "auto": true
+        },
+        "photo": "Samsung Galaxy S26",
+        "sources": [
+          {
+            "label": "Samsung · 8 December announcement and pilot status",
+            "url": "https://news.samsung.com/se/samsung-europa-lanserar-galaxy-s26-defence-edition-for-vapnade-styrkor",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Forbes · weekend roundup published 12 December IST",
+            "url": "https://tollbit.forbes.com/sites/ewanspence/2026/12/11/android-news-headlines-galaxy-s27-ultra-pixel-11-pro-android-18-redmagic-12-pro/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Google · Android beta release notes and 3 December date",
+            "url": "https://developer.android.com/about/versions/18/release-notes",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "For one upgrade rumour, label the evidence as official, independently tested or unconfirmed before making a purchase decision."
+      },
+      {
+        "id": "2026-12-13-game-awards-counts",
+        "rank": 5,
+        "label": "13 Dec 2026",
+        "headline": "GTA’s lifetime award tally includes wins from earlier years",
+        "crux": "GTA won eight awards at this year’s ceremony; ten includes earlier wins, while a free Exodus demo offers a separate hands-on test.",
+        "summary": "Some weekend headlines say Grand Theft Auto VI won ten Game Awards. The distinction matters: it won eight at this year’s ceremony, with two earlier Most Anticipated Game wins bringing its lifetime total to ten. This is a clarification of the award story already covered yesterday. Separately, Exodus’s December 10 announcement offers a free demo rather than requiring a preorder to see its gameplay.",
+        "why": "Awards reward selected achievements and can drive attention, but they do not test how a game runs on your particular hardware. A playable sample and independent performance reviews answer a different, more personal question: whether you will enjoy the experience you are paying for.",
+        "soWhat": "For Indian players weighing a large game purchase, test performance and check platform requirements before letting a trophy headline decide.",
+        "take": "Recognition is useful context; your own playable experience is better purchase evidence.",
+        "watch": "Check platform-specific performance reports and the full game’s final release requirements.",
+        "terms": [],
+        "image": {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-26-Winners_12-10-26.jpg",
+          "credit": "Photo: Gematsu",
+          "alt": "The Game Awards 2026 winners announced",
+          "sourceUrl": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced",
+          "auto": true
+        },
+        "photo": "The Game Awards 2026",
+        "sources": [
+          {
+            "label": "Gematsu · category-by-category ceremony results",
+            "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "NBC via Yahoo · eight current wins and ten lifetime",
+            "url": "https://tech.yahoo.com/gaming/articles/grand-theft-auto-vi-sweeps-052115296.html",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Exodus · dated demo announcement and planned release",
+            "url": "https://www.exodusgame.com/en-US/news/exodus-demo-out-now-new-trailer-and-pre-orders",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Use an official demo or independent platform-specific performance test before deciding on a full-price purchase."
+      }
+    ],
+    "psychology": [
+      {
+        "id": "2026-12-13-mental-accounts",
+        "rank": 1,
+        "label": "13 Dec · 1981 study",
+        "headline": "Your money feels different depending on its mental label",
+        "concept": "Mental accounting of a lost ticket",
+        "study": {
+          "authors": "Amos Tversky and Daniel Kahneman",
+          "year": 1981,
+          "published": "1981-01-30",
+          "sample": 383,
+          "era": "classic"
+        },
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Daniel Kahneman",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_Kahneman",
+          "auto": true
+        },
+        "photo": "Daniel Kahneman",
+        "sources": [
+          {
+            "label": "Original Science paper · university-hosted full text",
+            "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f25/wrap/readings/Tversky%2BKahneman-framing-1981.pdf",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Original paper · accessible transcription",
+            "url": "https://www.rangevoting.org/TverskyK81.html",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Daniel Kahneman",
+            "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+          }
+        ],
+        "terms": [],
+        "summary": "You reach a cinema and discover that something has gone missing. Losing cash feels annoying. Losing the ticket you already bought feels like paying twice if you replace it. Yet the final damage to your wallet can be identical. Why does one version feel harder to accept?",
+        "belief": "We usually think spending decisions follow our total budget. If the loss and the new purchase cost the same, our preference should stay the same.",
+        "experiment": "Tversky and Kahneman gave separate classroom questionnaires to students in 1981. One group of 183 imagined losing a ten-dollar note before buying a theatre ticket. Another group of 200 imagined losing a ticket already bought for ten dollars. Each decided whether to pay for admission.",
+        "finding": "Some 88% would buy after losing cash, but only 46% after losing the ticket. The same loss felt different when it was recorded inside the entertainment purchase rather than elsewhere in the budget.",
+        "why": "We divide money into informal accounts because tracking every rupee against all future needs is difficult. The theatre account now seems to contain two purchases, although the wallet has lost the same amount. Labels help organise choices, but they can hide the total cost we actually face.",
+        "examples": [
+          "A salary bonus feels available for a holiday while identical savings remain mentally untouchable.",
+          "You reject a replacement concert ticket as paying twice, but would still attend after an unrelated cash loss."
+        ],
+        "soWhat": "Check the combined budget before letting the label attached to money make the decision for you.",
+        "useThisWeek": "For one purchase, write the total financial position beside the category you are mentally charging.",
+        "limits": "These were hypothetical student decisions, not tracked household spending. Budgets can also serve useful purposes, so removing every spending category is not the lesson.",
+        "take": "The account in your head is not the whole wallet."
+      },
+      {
+        "id": "2026-12-13-disjunction-effect",
+        "rank": 2,
+        "label": "13 Dec · 1992 study",
+        "headline": "An unknown result can delay a choice it cannot change",
+        "concept": "The disjunction effect",
+        "study": {
+          "authors": "Amos Tversky and Eldar Shafir",
+          "year": 1992,
+          "published": "1992-09-01",
+          "sample": 200,
+          "era": "classic"
+        },
+        "image": null,
+        "photo": "Amos Tversky",
+        "sources": [
+          {
+            "label": "Original Psychological Science paper · full-text reproduction",
+            "url": "https://ro.scribd.com/document/586862286/The-disjunction-effect-in-choice-under-uncertainty",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Replication and extension · original design and limits",
+            "url": "https://mgto.org/wp-content/uploads/2021/04/Ziano-et-al-2021-JOEP-Disjunction-effect-replication-extension-preprint-final.pdf",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "terms": [],
+        "summary": "You are waiting for an exam result before booking a break. If you pass, you want to celebrate. If you fail, you want to recover before preparing again. Either result seems to favour the trip, yet not knowing still makes you postpone the booking.",
+        "belief": "Waiting for information usually sounds sensible. We assume the missing fact will help us make a better decision, even before asking how either answer would change our choice.",
+        "experiment": "Tversky and Shafir described a discounted Hawaii holiday to Stanford students in 1992. Sixty-six students imagined their exam result was unknown. Separate groups of 67 imagined passing or failing. The offer expired before results arrived, but students could pay a fee to delay their decision.",
+        "finding": "The trip attracted 54% when passing was known and 57% when failing was known. Only 32% chose it with the result unknown; 61% in that group preferred paying to wait. Uncertainty blocked a decision that both named outcomes could support.",
+        "why": "A known outcome supplies a clear reason: celebrate or recover. Without it, neither reason feels fully available, even when the practical choice is unchanged. Mentally testing both branches can reveal this gap. It does not mean missing information is always useless or that patience is irrational.",
+        "examples": [
+          "A team delays a useful customer survey until a manager’s decision arrives, although either decision needs the same customer evidence.",
+          "You postpone arranging transport until a relative confirms attendance, even though either answer requires the same car."
+        ],
+        "soWhat": "Ask what you would do under each possible answer before paying with money or time to wait.",
+        "useThisWeek": "Write two possible outcomes and your action under each. If they match, identify what waiting adds.",
+        "limits": "The classic choices were hypothetical and wording matters. Later replication work has found weaker or inconsistent results, so use the question as a decision check, not a universal law.",
+        "take": "Useful information changes an action, not just your feeling of certainty."
+      },
+      {
+        "id": "2026-12-13-values-affirmation",
+        "rank": 3,
+        "label": "13 Dec · 2006 study",
+        "headline": "Remembering a valued part of yourself can soften evaluative stress",
+        "concept": "Values affirmation under identity threat",
+        "study": {
+          "authors": "Geoffrey L. Cohen, Julio Garcia, Nancy Apfel and Allison Master",
+          "year": 2006,
+          "published": "2006-09-01",
+          "sample": 243,
+          "era": "classic"
+        },
+        "image": null,
+        "photo": "Geoffrey Cohen",
+        "sources": [
+          {
+            "label": "Original Science study · full text and two experiments",
+            "url": "https://gfd.whoi.edu/wp-content/uploads/sites/33/2021/01/Cohen_RacialGapIntervention.pdf",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "University of Colorado · participant total and intervention description",
+            "url": "https://www.colorado.edu/today/2006/08/30/cu-prof-finds-racial-achievement-gap-narrowed-reducing-stress-negative-stereotypes",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "terms": [],
+        "summary": "A difficult review starts feeling like a judgment on your whole identity. You stop thinking only about the work and start defending who you are. Remembering something meaningful outside the evaluation may create room to respond without pretending the criticism does not matter.",
+        "belief": "We often assume performance improves only through more practice or a stronger pep talk. A short reflection on family or creativity seems unrelated to schoolwork.",
+        "experiment": "Cohen and colleagues studied 243 American seventh-grade students across two classroom experiments. Students were assigned a short writing exercise about values important to them, such as family or art. Comparison students wrote about values less important to themselves and why those might matter to someone else.",
+        "finding": "The intervention improved African American students’ grades in the targeted course by about 0.30 grade points. That was roughly a 40% reduction of the measured gap in those classrooms, not a 40% increase in everyone’s marks or evidence that educational inequality had been solved.",
+        "why": "When one evaluation feels like a verdict on the whole person, defensive stress can consume attention. A reminder of another meaningful role can make the current threat feel narrower. The idea is to restore perspective, rather than repeat an unsupported claim that you are brilliant or dismiss real disadvantages.",
+        "examples": [
+          "Before a performance review, write why being a dependable friend matters to you. Then address the feedback on its merits.",
+          "A student reflects on music or family before an intimidating assessment, while still preparing the subject properly."
+        ],
+        "soWhat": "A broader sense of self may make hard feedback easier to face without turning it into a personal collapse.",
+        "useThisWeek": "Spend a few minutes writing about one important value before a stressful evaluation, then return to the task.",
+        "limits": "The evidence comes from particular school settings under identity threat. Effects vary across contexts; the exercise cannot replace teaching, fair treatment or practical preparation.",
+        "take": "You can take the task seriously without making it your entire identity."
+      },
+      {
+        "id": "2026-12-13-curiosity-reinforcement",
+        "rank": 4,
+        "label": "13 Dec · 2026 study",
+        "headline": "A satisfying answer can make you want the next related question",
+        "concept": "Learning reinforces related curiosity",
+        "study": {
+          "authors": "Yaniv Abir, Jane Mok, Christopher A. Baldassano, Caroline B. Marvin and Daphna Shohamy",
+          "year": 2026,
+          "published": "2026-04-24",
+          "sample": 5831,
+          "era": "recent"
+        },
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kom%C3%A9ta_C-2020_F3_%28NEOWISE%29.jpg/960px-Kom%C3%A9ta_C-2020_F3_%28NEOWISE%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Curiosity",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Curiosity",
+          "auto": true
+        },
+        "photo": "Curiosity",
+        "sources": [
+          {
+            "label": "PNAS · published research, methods and results",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13126263/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Curiosity",
+            "url": "https://en.wikipedia.org/wiki/Curiosity"
+          }
+        ],
+        "terms": [],
+        "summary": "You open one useful explanation about coffee extraction, then suddenly want to understand grind size and water temperature. Another article leaves you cold and ends the search. Learning can satisfy a question while making the next related question more attractive.",
+        "belief": "One common view treats curiosity like hunger: get the answer and the urge should fall. A competing idea says rewarding learning teaches us what is worth exploring next.",
+        "experiment": "Abir and colleagues analysed answer-seeking decisions from 5,831 participants. People saw questions and could choose to wait for answers, then rate how satisfying those answers were. The researchers tracked whether later questions attracted interest, comparing related subjects with unrelated ones across several experiments and datasets.",
+        "finding": "Across the analysed decisions, satisfying answers increased subsequent curiosity mainly for related information. The result was not a general appetite for every new fact. In a controlled task, waiting for an answer cost between three and nine seconds, giving curiosity a behavioural measure beyond saying something sounded interesting.",
+        "why": "An answer teaches us two things: its content and whether spending attention on this kind of question pays off. A rewarding experience can increase the expected value of the next related search. This is a proposed learning mechanism supported by the pattern, not a claim that every click expresses deep curiosity.",
+        "examples": [
+          "After understanding one household electricity bill, you become interested in the appliances driving it.",
+          "A useful market explanation leads you to compare one company’s input costs, rather than scroll through unrelated price tips."
+        ],
+        "soWhat": "Build learning around connected questions. A satisfying first explanation may help sustain attention better than a pile of unrelated facts.",
+        "useThisWeek": "After one useful story, write one related question and read a reliable answer before changing topics.",
+        "limits": "Question-and-answer tasks simplify real browsing. Results support topic-specific learning effects, not a guaranteed method for improving school marks or stopping compulsive scrolling.",
+        "take": "A good answer can open a useful door rather than close it."
+      },
+      {
+        "id": "2026-12-13-gossip-preferences",
+        "rank": 5,
+        "label": "13 Dec · 2025 study",
+        "headline": "Being talked about is not always something people want to avoid",
+        "concept": "Preferences about being the target of gossip",
+        "study": {
+          "authors": "Andrew H. Hales, Meltem Yucel and Selma C. Rudert",
+          "year": 2025,
+          "published": "2025-02-28",
+          "sample": 1187,
+          "era": "recent"
+        },
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pieter_Brueghel_the_Younger_-_Proverbs_%28detail%29_-_WGA03627.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Gossip",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gossip",
+          "auto": true
+        },
+        "photo": "Gossip",
+        "sources": [
+          {
+            "label": "Authors’ published Self and Identity paper · full text",
+            "url": "https://www.andyhales.com/_files/ugd/c5bdfa_1bbaf6c355584749901329d30495872e.pdf",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Gossip",
+            "url": "https://en.wikipedia.org/wiki/Gossip"
+          }
+        ],
+        "terms": [],
+        "summary": "You leave an office lunch and suspect people are talking about you. That feels different if they are admiring your help, criticising your work or saying something you cannot hear. The simple rule that nobody wants to be discussed misses those differences.",
+        "belief": "We often assume any conversation behind someone’s back is unwanted. That mixes the desire for privacy with the desire to be recognised, appreciated or included.",
+        "experiment": "Hales, Yucel and Rudert’s first study recruited 1,187 US adults through an online survey. Participants imagined a group discussing people after they left. Different versions described positive, negative or unclear comments, or a group that mentioned nobody. Participants rated whether they wanted to be discussed too.",
+        "finding": "In that first study, 70% expressed some preference to be discussed positively, compared with 13% for negative comments and 22% when the tone was unclear. The result concerns stated preferences in imagined situations. It does not show that people welcomed disclosure of secrets or consented to actual workplace gossip.",
+        "why": "Being mentioned can signal social presence: people noticed you and hold you in mind. Positive recognition and damaging exposure are different experiences, so the content matters. A person can want appreciation while also wanting control over personal information. Treating all discussion as identical hides that distinction.",
+        "examples": [
+          "You may welcome colleagues mentioning a helpful contribution while keeping a family problem private.",
+          "A friend might enjoy a sincere compliment being passed along but dislike someone narrating a sensitive relationship issue."
+        ],
+        "soWhat": "Ask what information is being shared and whether the person would welcome that kind of attention, rather than assuming all mention is harmless.",
+        "useThisWeek": "Pass on one specific, non-private compliment. Keep confidential details out, even when your overall intention is positive.",
+        "limits": "The main task used imagined scenarios and US adults. Preferences are not permission, and a group-level tendency cannot tell you what one colleague wants.",
+        "take": "Recognition and privacy can matter to the same person at once."
+      }
+    ],
+    "marketing": [
+      {
+        "id": "2026-12-13-policybazaar-khali",
+        "rank": 1,
+        "label": "India · 13 Dec 2026",
+        "headline": "Policybazaar turns insurance overpayment into a memorable physical metaphor",
+        "crux": "A Khali-led campaign makes the pain of overpaying visible, then directs Indian car owners to compare policies.",
+        "summary": "Policybazaar’s new Indian motor-insurance campaign uses The Great Khali to dramatise the pain of accepting the first quote. MagicCircle turns regret into an exaggerated slap metaphor, with films running on television, digital and social channels. The December 12 report names the creative agency and objective. It publishes no measured lift in comparisons, policy sales or savings achieved by viewers.",
+        "why": "Renewals are easy to treat as paperwork. The creative interrupts that habit through a familiar figure whose physical scale makes the consequence hard to miss. That is a creative reading of the example, not evidence that the film changed behaviour.",
+        "soWhat": "Marketers can borrow the link between one recognisable visual and one action; comparison still needs equivalent cover, exclusions and service terms.",
+        "take": "A sharp metaphor works best when the next action is simple.",
+        "watch": "Check completed comparisons and equivalent-cover conversion, not just film views.",
+        "terms": [],
+        "image": null,
+        "photo": "Policybazaar",
+        "sources": [
+          {
+            "label": "Campaign report · scope, credits and reported outcomes",
+            "url": "https://www.medianews4u.com/policybazaar-partners-with-the-great-khali-for-new-motor-insurance-campaign/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "region": "India",
+        "brand": "Policybazaar",
+        "agency": "MagicCircle Communications",
+        "objective": "Encourage car owners to compare motor-insurance options before purchase or renewal.",
+        "insight": "Many customers accept the first quote as a routine renewal step.",
+        "channels": "Television films, digital video and social media.",
+        "results": "No measured campaign results were published; advertised possible savings are not achieved audience outcomes."
+      },
+      {
+        "id": "2026-12-13-asian-paints-home",
+        "rank": 2,
+        "label": "India · 13 Dec 2026",
+        "headline": "Asian Paints shows couples building a shared home and identity",
+        "crux": "A six-part makeover series turns differences between partners into a story for the brand’s wider home-design services.",
+        "summary": "Asian Paints has launched The Home We Make, following young couples creating their first homes together. Shenaz Treasurywala hosts the six-part series, developed with Next Narrative and SOL Productions. Episodes combine conversations, design work and reveal scenes, using the brand’s Beautiful Homes services. The December 12 report says it is on YouTube and Meta channels, with no published campaign-effect measures.",
+        "why": "A couple choosing a home is negotiating routines and identity as well as colours. That gives the brand a role in the story beyond displaying paint cans. The makeover demonstrates several services together, while viewers follow a recognisable life transition.",
+        "soWhat": "A service brand can make its work easier to understand by showing a customer problem unfold, rather than listing every feature.",
+        "take": "The relationship supplies the plot; the service needs to earn its place.",
+        "watch": "Check episode completion, qualified enquiries and appointments linked to the series.",
+        "terms": [],
+        "image": null,
+        "photo": "Asian Paints",
+        "sources": [
+          {
+            "label": "Campaign report · scope, credits and reported outcomes",
+            "url": "https://www.medianews4u.com/asian-paints-launches-six-part-series-exploring-the-journey-of-building-a-home-together/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "region": "India",
+        "brand": "Asian Paints",
+        "agency": "Next Narrative and SOL Productions",
+        "objective": "Build consideration for Beautiful Homes through couples’ home transformations.",
+        "insight": "A shared home must reconcile two people’s tastes and everyday needs.",
+        "channels": "Six-part branded video series on YouTube and Meta.",
+        "results": "No measured viewing, enquiry or sales results were published."
+      },
+      {
+        "id": "2026-12-13-generali-cube",
+        "rank": 3,
+        "label": "India · 13 Dec 2026",
+        "headline": "Generali makes future planning tangible through a mystery gift",
+        "crux": "A Mumbai installation used curiosity to open an insurance conversation; it ran in November and was reported this weekend.",
+        "summary": "Generali Central Life and Posterscope India placed a mystery gift-box installation at Carter Road in Mumbai from November 11 to 13. The reveal introduced the Bada Socho Cube, connecting a gift for tomorrow with child and retirement planning. This is a dated November case reported on December 12, not an activation running today. The report gives no measured engagement or policy-sales result.",
+        "why": "Future planning competes with immediate demands. A physical object and a delayed reveal offer a concrete reason to pause, making an abstract financial conversation easier to begin. Curiosity explains the creative tactic; it does not demonstrate improved understanding or suitable product choice.",
+        "soWhat": "For marketers, let participation lead to a useful explanation or next step, with product terms as clear as the visual attraction.",
+        "take": "The reveal earns attention; the explanation must earn the financial conversation.",
+        "watch": "Check qualified follow-ups, comprehension and consent rather than the crowd size alone.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bandra_Worli_Sea_Link_at_night.jpg/960px-Bandra_Worli_Sea_Link_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Bandra",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bandra",
+          "auto": true
+        },
+        "photo": "Bandra",
+        "sources": [
+          {
+            "label": "Campaign report · scope, credits and reported outcomes",
+            "url": "https://www.medianews4u.com/generali-central-life-insurance-partners-with-posterscope-india-for-interactive-the-bada-socho-cube-ooh-campaign-in-mumbai/",
+            "accessedOn": "2026-12-13"
+          },
+          {
+            "label": "Wikipedia · Bandra",
+            "url": "https://en.wikipedia.org/wiki/Bandra"
+          }
+        ],
+        "region": "India",
+        "brand": "Generali Central Life Insurance",
+        "agency": "Posterscope India, dentsu India",
+        "objective": "Encourage consideration of long-term child and retirement planning.",
+        "insight": "An abstract future benefit can be easier to discuss through a tangible present-day experience.",
+        "channels": "Interactive outdoor installation and reveal at Carter Road, Mumbai, 11–13 November.",
+        "results": "No measured activation reach, qualified leads or sales outcomes were published."
+      },
+      {
+        "id": "2026-12-13-central-coupon-takeover",
+        "rank": 4,
+        "label": "Global · 13 Dec 2026",
+        "headline": "Central turns competitors’ forgotten coupons into a reason to visit",
+        "crux": "A Thai retail campaign invites rival coupons, using a comic rescue story to make an unusual promotional rule easy to remember.",
+        "summary": "Thailand’s Central Department Store invited shoppers to bring coupons from other businesses, including rival retailers, through The Coupon Takeover. MERAKI, dentsu Thailand’s creative agency, made a film with director Nawapol Thamrongrattanarit: forgotten coupons become characters trapped inside a sofa. This Black Friday case was reported on December 8. The report names nationwide branches but gives no redemption or incremental-sales results.",
+        "why": "A coupon already in someone’s wallet can feel like unused value. Accepting it at a different retailer redirects an existing intention instead of asking people to care about a completely new offer. The comic film makes the unusual rule easier to understand.",
+        "soWhat": "Indian retailers can borrow the focus on a real redemption barrier, while testing eligibility, cost and whether the visit brings additional profitable spending.",
+        "take": "Make the promotional rule useful before making the advertisement clever.",
+        "watch": "Check redemptions, new-customer share and margin after the discount cost.",
+        "terms": [],
+        "image": {
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Central-Department-Store-x-The-Coupon-Takeover1-1024x565.jpg",
+          "credit": "Photo: Campaign Brief Asia",
+          "alt": "Central Department Store gives rivals’ coupons a new home this Black Friday via MERAKI Thailand",
+          "sourceUrl": "https://campaignbriefasia.com/2026/12/08/central-department-store-gives-rivals-coupons-a-new-home-this-black-friday-via-meraki-thailand/",
+          "auto": true
+        },
+        "photo": "Central Department Store",
+        "sources": [
+          {
+            "label": "Campaign report · scope, credits and reported outcomes",
+            "url": "https://campaignbriefasia.com/2026/12/08/central-department-store-gives-rivals-coupons-a-new-home-this-black-friday-via-meraki-thailand/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "region": "Global",
+        "brand": "Central Department Store, Thailand",
+        "agency": "MERAKI, dentsu Thailand; director Nawapol Thamrongrattanarit",
+        "objective": "Attract store visits by giving forgotten external coupons a new use.",
+        "insight": "People collect discounts but often fail to redeem them.",
+        "channels": "Campaign film and nationwide in-store coupon promotion.",
+        "results": "No measured redemption, revenue or customer-acquisition results were published."
+      },
+      {
+        "id": "2026-12-13-international-all-in",
+        "rank": 5,
+        "label": "Global · 13 Dec 2026",
+        "headline": "International sells the relationship that starts after the truck sale",
+        "crux": "A US truck campaign uses humour and customer-service scenes to target fleet buyers, rather than relying only on power claims.",
+        "summary": "International Motors and BBDO Chicago built All In around the support fleet owners need after buying a truck. A humorous spokesperson moves through drivers, workshops and fleet offices. The December 9 report says paid social initially targets fleet owners and procurement decision makers, with YouTube and connected television extending reach. Customer research informed the work, but no campaign sales or brand-lift result is published.",
+        "why": "A fleet buyer is purchasing uptime and dependable support as well as a machine. Showing the ownership experience makes that promise concrete. Humour can help a technical category stand out without removing the operational problem the buyer actually needs solved.",
+        "soWhat": "For Indian industrial marketing, demonstrate the service experience and proof behind it; a lighter tone still needs credible operational support.",
+        "take": "Sell the customer’s working day, not only the product specification.",
+        "watch": "Check qualified fleet enquiries, service-perception change and conversion after exposure.",
+        "terms": [],
+        "image": {
+          "url": "https://reelchicago.com/wp-content/uploads/2026/12/Reel-Chicago-News-5.jpg",
+          "credit": "Photo: Reel Chicago News",
+          "alt": "BBDO Chicago goes ‘All In’ for International Motors",
+          "sourceUrl": "https://reelchicago.com/article/bbdo-chicago-goes-all-in-for-international-motors/",
+          "auto": true
+        },
+        "photo": "International Motors",
+        "sources": [
+          {
+            "label": "Campaign report · scope, credits and reported outcomes",
+            "url": "https://reelchicago.com/article/bbdo-chicago-goes-all-in-for-international-motors/",
+            "accessedOn": "2026-12-13"
+          }
+        ],
+        "region": "Global",
+        "brand": "International Motors, United States",
+        "agency": "BBDO Chicago",
+        "objective": "Differentiate through partnership and support throughout truck ownership.",
+        "insight": "Fleet owners need reliable help after delivery, not just product specifications.",
+        "channels": "Paid social, YouTube, connected television and an anthem commercial.",
+        "results": "Customer research informed development; no measured campaign-response or sales results were published."
+      }
+    ]
+  },
+  "coverage": {
+    "checkedAt": "2026-12-13T04:17:27.975Z",
+    "items": [
+      {
+        "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+        "feed": "Top stories",
+        "rank": 1,
+        "answer": "2026-12-13-trade-talks-stages"
+      },
+      {
+        "title": "Escaped tiger captured alive after days-long search in Tamil Nadu’s Vandalur | India News",
+        "feed": "Top stories",
+        "rank": 2,
+        "answer": "2026-12-13-tiger-recaptured"
+      },
+      {
+        "title": "\"Going Fine\": Trump Optimistic About Progress In India-US Trade Talks",
+        "feed": "Top stories",
+        "rank": 3,
+        "answer": "2026-12-13-trade-talks-stages"
+      },
+      {
+        "title": "President Murmu gives assent to bills for fresh delimitation to implement women’s reservation law",
+        "feed": "Top stories",
+        "rank": 4,
+        "answer": "2026-12-13-delimitation-laws"
+      },
+      {
+        "title": "‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot",
+        "feed": "Top stories",
+        "rank": 5,
+        "answer": "2026-12-13-israel-protest-outcome"
+      },
+      {
+        "title": "US signals substantial conclusion of trade deal; Trump confirms meeting with Modi on sidelines of G20 summit",
+        "feed": "India",
+        "rank": 1,
+        "answer": "2026-12-13-trade-talks-stages"
+      },
+      {
+        "title": "Delimitation Law & Constitution 107th Amendment Take Effect From Today",
+        "feed": "India",
+        "rank": 2,
+        "answer": "2026-12-13-delimitation-laws"
+      },
+      {
+        "title": "800 people, 200 vehicles stranded on Srinagar-Leh highway amid heavy snowfall; rescue operation underway",
+        "feed": "India",
+        "rank": 3,
+        "answer": "skip: The local mountain-road rescue remains important, but this issue prioritises the national health update and the completed wildlife capture; no confirmed final evacuation outcome was established."
+      },
+      {
+        "title": "Haryana steps up surveillance after three deaths among people returning from Telangana",
+        "feed": "India",
+        "rank": 4,
+        "answer": "2026-12-13-nipah-new-case"
+      },
+      {
+        "title": "Kashi Tamil Sangamam: A bridge from Kashi to Kanniyakumari",
+        "feed": "India",
+        "rank": 5,
+        "answer": "skip: A recurring cultural-event commentary rather than a new policy or consequential institutional decision."
+      },
+      {
+        "title": "'Era of globalism is over': Vance tells CEOs at G20 business meet to bring jobs home",
+        "feed": "World",
+        "rank": 1,
+        "answer": "2026-12-13-vance-economic-message"
+      },
+      {
+        "title": "Trump Raises Voice In Tense Call With Zelenskyy, Urges Him To Travel To Moscow For Talks With Putin",
+        "feed": "World",
+        "rank": 2,
+        "answer": "2026-12-13-ukraine-diplomatic-pressure"
+      },
+      {
+        "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+        "feed": "World",
+        "rank": 3,
+        "answer": "skip: A follow-up rally around a previously reported killing; this issue prioritises new conflict diplomacy, a budget decision and the Serbian disaster."
+      },
+      {
+        "title": "U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’",
+        "feed": "World",
+        "rank": 4,
+        "answer": "skip: The shooting was reported before today’s window without a new confirmed policy development in this update; fresh mass-casualty and institutional developments take priority."
+      },
+      {
+        "title": "Trump Invites New Israeli PM Gadi Eisenkot To White House For First Meeting",
+        "feed": "World",
+        "rank": 5,
+        "answer": "skip: The White House invitation repeats the earlier report following Israel’s change of government; the new protest outcome is covered."
+      },
+      {
+        "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+        "feed": "Business",
+        "rank": 1,
+        "answer": "2026-12-13-sim-binding-clarification"
+      },
+      {
+        "title": "Bank credit growth crosses 20% for first time in over 2 years as deposit mobilisation lags",
+        "feed": "Business",
+        "rank": 2,
+        "answer": "2026-12-13-bank-funding-gap"
+      },
+      {
+        "title": "Sensex settles 750 pts higher, Nifty closes above 25,900: Key reasons behind market rally",
+        "feed": "Business",
+        "rank": 3,
+        "answer": "skip: Repeats Friday’s trading session already explained in Saturday’s edition; Indian Markets is omitted on Sunday."
+      },
+      {
+        "title": "Jensen Huang’s new chip controls turn Nvidia into world’s AI gatekeeper",
+        "feed": "Business",
+        "rank": 4,
+        "answer": "skip: A weekend explanation of the chip-sales change announced earlier this week, rather than another completed change today."
+      },
+      {
+        "title": "FOMC Summary of Economic Projections, December 2026",
+        "feed": "Business",
+        "rank": 5,
+        "answer": "skip: A calendar or projections link without a new established policy decision; the last decision has already been covered."
+      },
+      {
+        "title": "Wordle today: The answer and hints for December 12, 2026",
+        "feed": "Technology",
+        "rank": 1,
+        "answer": "skip: Daily puzzle hints rather than a consequential technology development."
+      },
+      {
+        "title": "GTA 6 wins Game of the Year, breaks record with 10 trophies at The Game Awards",
+        "feed": "Technology",
+        "rank": 2,
+        "answer": "2026-12-13-game-awards-counts"
+      },
+      {
+        "title": "Android Circuit: S27 Ultra Upgrades, New Galaxy S26, Pixel 11 Pro Issues",
+        "feed": "Technology",
+        "rank": 3,
+        "answer": "2026-12-13-phone-evidence-stages"
+      },
+      {
+        "title": "Key facts: IIS Patch; Tigress Lifts Target; Microsoft Shares Fall",
+        "feed": "Technology",
+        "rank": 4,
+        "answer": "skip: The emergency Microsoft patch was covered in Saturday’s edition; analyst target-price changes do not make it a new security event."
+      },
+      {
+        "title": "iOS 27 on Android finds its voice with iDroid v0.5, Nokiapoweruser reports",
+        "feed": "Technology",
+        "rank": 5,
+        "answer": "skip: A small unofficial cross-platform software release with no established broad consequences."
+      }
+    ]
+  }
+}
