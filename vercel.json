@@ -46,10 +46,6 @@
     "remotePatterns": [
       {
         "protocol": "https",
-        "hostname": "13wham.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "app.financewire.com"
       },
       {
@@ -82,6 +78,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "cdn.uc.assets.prezly.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "cf-images.assettype.com"
       },
       {
@@ -102,15 +102,19 @@
       },
       {
         "protocol": "https",
+        "hostname": "hermes.media.transform.aol.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "i.abcnewsfe.com"
       },
       {
         "protocol": "https",
-        "hostname": "i.brecorder.com"
+        "hostname": "ichef.bbci.co.uk"
       },
       {
         "protocol": "https",
-        "hostname": "ichef.bbci.co.uk"
+        "hostname": "images.ctfassets.net"
       },
       {
         "protocol": "https",
@@ -170,7 +174,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "s.abcnews.com"
+        "hostname": "res.infoq.com"
       },
       {
         "protocol": "https",
@@ -231,10 +235,6 @@
       {
         "protocol": "https",
         "hostname": "www.nvidia.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.securityweek.com"
       },
       {
         "protocol": "https",
