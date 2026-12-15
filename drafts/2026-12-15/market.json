@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-15",
+  "timestamp": "2026-12-15T09:46:09+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE · 09:45 observations collected 09:46:09 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "NSE · Monday official index close and trailing valuation",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_14122026.csv",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "Moneycontrol · Sensex observation 09:42, collected 09:46:01 IST",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "NSE · Monday institutional cash trades",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "Reuters · early Tuesday currency observation",
+      "url": "https://www.reuters.com/world/india/rupee-climbs-two-week-high-us-india-trade-deal-boost-2026-12-15/",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "NDTV Profit · Tuesday pre-market commodities and company notices",
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-12464116",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "IBJA · Tuesday cash benchmark pending; Monday PM history",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "RBI · yield portal checked",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "Statistics ministry · Monday inflation release",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349348&lang=2&reg=48",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "Commerce ministry · Monday November trade estimates",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349456&lang=1&reg=3",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "Business Standard · UltraTech capacity announcement",
+      "url": "https://www.business-standard.com/companies/news/ultratech-cement-to-invest-13-779-crore-to-expand-capacity-by-30-mtpa-126121401148_1.html",
+      "accessedOn": "2026-12-15"
+    },
+    {
+      "label": "Moneycontrol · Lalbaba subscription and allotment timetable",
+      "url": "https://www.moneycontrol.com/ipo/lalbaba-engineering-ltd-lel-ipodetail",
+      "accessedOn": "2026-12-15"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25910.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "level": 25931.5
+        }
+      ],
+      "observedAt": "2026-12-15T09:45:00+05:30",
+      "retrievedAt": "2026-12-15T09:46:09+05:30",
+      "note": "Tuesday open session. NSE observation 09:45 IST, actually collected 09:46:09 IST. Monday closing baseline is cross-checked with the official index file. Comparable week, month and year-end closing baselines unavailable."
+    },
+    "Bank Nifty": {
+      "level": 64599.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "level": 64391.65
+        }
+      ],
+      "observedAt": "2026-12-15T09:45:00+05:30",
+      "retrievedAt": "2026-12-15T09:46:09+05:30",
+      "note": "Tuesday open session. NSE observation 09:45 IST, actually collected 09:46:09 IST. Monday closing baseline is cross-checked with the official index file. Comparable week, month and year-end closing baselines unavailable."
+    },
+    "Nifty Midcap 150": {
+      "level": 22767.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "level": 22825.1
+        }
+      ],
+      "observedAt": "2026-12-15T09:45:00+05:30",
+      "retrievedAt": "2026-12-15T09:46:09+05:30",
+      "note": "Tuesday open session. NSE observation 09:45 IST, actually collected 09:46:09 IST. Monday closing baseline is cross-checked with the official index file. Comparable week, month and year-end closing baselines unavailable."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18029.6,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "level": 18078.8
+        }
+      ],
+      "observedAt": "2026-12-15T09:45:00+05:30",
+      "retrievedAt": "2026-12-15T09:46:09+05:30",
+      "note": "Tuesday open session. NSE observation 09:45 IST, actually collected 09:46:09 IST. Monday closing baseline is cross-checked with the official index file. Comparable week, month and year-end closing baselines unavailable."
+    },
+    "India VIX": {
+      "level": 14.71,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "level": 14.97
+        }
+      ],
+      "observedAt": "2026-12-15T09:45:00+05:30",
+      "retrievedAt": "2026-12-15T09:46:09+05:30",
+      "note": "Tuesday open session. NSE observation 09:45 IST, actually collected 09:46:09 IST. Monday closing baseline is cross-checked with the official index file. Comparable week, month and year-end closing baselines unavailable."
+    },
+    "Sensex": {
+      "level": 84531.57,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "level": 84602.55
+        }
+      ],
+      "observedAt": "2026-12-15T09:42:00+05:30",
+      "retrievedAt": "2026-12-15T09:46:01+05:30",
+      "note": "Moneycontrol displayed Tuesday 09:42 IST when collected at 09:46:01 IST. Its previous-close field and Monday closing display give 84,602.55. A conflicting secondary recap was not used. Older baselines unavailable."
+    },
+    "₹/US$": {
+      "level": 91.97,
+      "url": "https://www.reuters.com/world/india/rupee-climbs-two-week-high-us-india-trade-deal-boost-2026-12-15/",
+      "history": [],
+      "note": "Early Tuesday Reuters observation in a report published 09:09 IST. The exact quote observation minute and a matching previous closing rupee rate were not established. This is not relabelled as a 09:45 quote; day change is omitted."
+    },
+    "Brent": {
+      "level": 84.5,
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-12464116",
+      "history": [],
+      "note": "Tuesday pre-market intraday Brent in the NDTV Profit report updated 07:32 IST and read later that morning. The quote minute and comparable previous settlement were not established, so day change is omitted. This is not a settlement or a 09:45 observation."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.ibjarates.com/",
+      "unavailableReason": "Tuesday AM and PM cash benchmarks were still pending on the checked IBJA page. Monday PM gold is retained only as dated background in the editorial card, not a Tuesday quote."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A timestamped Tuesday benchmark yield and a matching previous-session close were not obtained from the checked RBI portal."
+    }
+  },
+  "flows": {
+    "fii": 1741.99,
+    "dii": 812.33,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-14",
+    "unavailableReason": "Monday daily cash trades are available; comparable month-to-date totals were not obtained from the daily report. Tuesday flows have not been released."
+  },
+  "niftyPE": {
+    "now": 21.12,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_14122026.csv",
+    "asOf": "2026-12-14",
+    "unavailableReason": "Monday closing trailing P/E is available; a matching historical five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25910.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -0.08,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 25931.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 64599.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 0.32,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 64391.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 33833.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -0.31,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 33937.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 28683.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 0.03,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 28675.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 30574.05,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -0.16,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 30623.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 22767.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -0.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 22825.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 18029.6,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -0.27,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 18078.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 14.71,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -1.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 14.97,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 84531.57,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -0.08,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 84602.55,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 1741.99,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 812.33,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 6.17,
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349348&lang=2&reg=48",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 6.09,
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349348&lang=2&reg=48",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 9.04,
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349348&lang=2&reg=48",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 13779,
+      "url": "https://www.business-standard.com/companies/news/ultratech-cement-to-invest-13-779-crore-to-expand-capacity-by-30-mtpa-126121401148_1.html",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 30,
+      "url": "https://www.business-standard.com/companies/news/ultratech-cement-to-invest-13-779-crore-to-expand-capacity-by-30-mtpa-126121401148_1.html",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 272.9,
+      "url": "https://www.business-standard.com/companies/news/ultratech-cement-to-invest-13-779-crore-to-expand-capacity-by-30-mtpa-126121401148_1.html",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 33.54,
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349456&lang=1&reg=3",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 7.74,
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349456&lang=1&reg=3",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 79.48,
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349456&lang=1&reg=3",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 113.02,
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349456&lang=1&reg=3",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 91.97,
+      "url": "https://www.reuters.com/world/india/rupee-climbs-two-week-high-us-india-trade-deal-boost-2026-12-15/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 84.5,
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-15-12464116",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 125780,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 62.71,
+      "url": "https://www.moneycontrol.com/ipo/lalbaba-engineering-ltd-lel-ipodetail",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 400,
+      "url": "https://www.moneycontrol.com/ipo/lalbaba-engineering-ltd-lel-ipodetail",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 422,
+      "url": "https://www.moneycontrol.com/ipo/lalbaba-engineering-ltd-lel-ipodetail",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 35,
+      "url": "https://www.moneycontrol.com/ipo/lalbaba-engineering-ltd-lel-ipodetail",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 967,
+      "url": "https://www.moneycontrol.com/ipo/lalbaba-engineering-ltd-lel-ipodetail",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 0.08,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 0.08,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 0.31,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 0.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 0.27,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 2029,
+      "url": "https://www.business-standard.com/companies/news/ultratech-cement-to-invest-13-779-crore-to-expand-capacity-by-30-mtpa-126121401148_1.html",
+      "asOf": "2026-12-14"
+    },
+    {
+      "value": 2031,
+      "url": "https://www.business-standard.com/companies/news/ultratech-cement-to-invest-13-779-crore-to-expand-capacity-by-30-mtpa-126121401148_1.html",
+      "asOf": "2026-12-14"
+    }
+  ]
+}
