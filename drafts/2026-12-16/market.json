@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-16",
+  "timestamp": "2026-12-16T09:50:56+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE · 09:49 IST observations, retrieved 09:50:56 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "NSE · Tuesday official closing indices and valuation",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_15122026.csv",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Moneycontrol · Sensex 09:50 IST, retrieved 09:50:51 IST",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "NSE · Tuesday institutional cash trades",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "IBJA · Wednesday cash quote pending, Tuesday PM background",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "RBI · yield page unavailable",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Financial Express · dated currency and pre-market oil readings",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-sp-stock-market-updates-4411226/lite/",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Business Standard · Wednesday market and IPO calendar",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "SBI · official rate page checked",
+      "url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Economic Times · bank rates effective Tuesday",
+      "url": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Moneycontrol · SpiceJet’s extended suspension",
+      "url": "https://www.moneycontrol.com/news/business/companies/spicejet-extends-cancellation-of-scheduled-flights-till-dec-31-report-14104452.html",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Business Standard · previously released annual accounts",
+      "url": "https://www.business-standard.com/companies/quarterly-results/spicejet-posts-705-crore-q4-loss-as-full-year-loss-widens-to-1-843-crore-126120600135_1.html",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Svatantra · official offer document",
+      "url": "https://www.svatantramicrofin.com/uploads/Red_Herring_Prospectus_RHP_15646a2967.pdf",
+      "accessedOn": "2026-12-16"
+    },
+    {
+      "label": "Axis Capital · official price-band advertisement",
+      "url": "https://www.axiscapital.co.in/contents/Svatantra%20Microfin%20Limited%20-%20Price%20Band%20Advertisement-1796966208.pdf",
+      "accessedOn": "2026-12-16"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25719,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "level": 25900.6
+        }
+      ],
+      "note": "NSE observation 16 December 09:49 IST, collected 09:50:56 IST. History contains the previous session only; longer comparison baselines were not established."
+    },
+    "Bank Nifty": {
+      "level": 63352.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "level": 64081.75
+        }
+      ],
+      "note": "NSE observation 16 December 09:49 IST, collected 09:50:56 IST. History contains the previous session only; longer comparison baselines were not established."
+    },
+    "Nifty Midcap 150": {
+      "level": 22697.2,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "level": 22826.25
+        }
+      ],
+      "note": "NSE observation 16 December 09:49 IST, collected 09:50:56 IST. History contains the previous session only; longer comparison baselines were not established."
+    },
+    "Nifty Smallcap 250": {
+      "level": 17970.35,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "level": 18037.55
+        }
+      ],
+      "note": "NSE observation 16 December 09:49 IST, collected 09:50:56 IST. History contains the previous session only; longer comparison baselines were not established."
+    },
+    "India VIX": {
+      "level": 14.69,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "level": 14.25
+        }
+      ],
+      "note": "NSE observation 16 December 09:49 IST, collected 09:50:56 IST. History contains the previous session only; longer comparison baselines were not established."
+    },
+    "Sensex": {
+      "level": 83778.45,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "level": 84459.91
+        }
+      ],
+      "note": "Moneycontrol observation 16 December 09:50 IST, collected 09:50:51 IST. This is a minute later than the NSE reading. Longer closing baselines were not established."
+    },
+    "₹/US$": {
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-sp-stock-market-updates-4411226/lite/",
+      "unavailableReason": "A timestamped same-day rupee observation and comparable baseline were not established. Tuesday’s reported 92.00 closing rate is background only."
+    },
+    "Brent": {
+      "level": 83.41,
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-sp-stock-market-updates-4411226/lite/",
+      "history": [],
+      "note": "Wednesday 07:56 IST Financial Express update reports an intraday Brent futures quote of $83.41 per barrel; collected 09:56:48 IST. The contract month and matching previous settlement were not established, so no day change is computed. This is not a 09:45 quote or a settlement."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.ibjarates.com/",
+      "unavailableReason": "Wednesday AM and PM benchmarks were still pending when checked at 09:50:52 IST. Tuesday PM 999-purity gold of 125691 rupees per ten grams is background only, before tax and making charges."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "The RBI portal returned an access error; no timestamped Wednesday benchmark yield with a comparable previous close was obtained."
+    }
+  },
+  "flows": {
+    "fii": 1068.2,
+    "dii": -2475.95,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-15",
+    "unavailableReason": "Tuesday daily cash trades are available. Comparable month-to-date totals were not established from the daily report; Wednesday flows are not yet released."
+  },
+  "niftyPE": {
+    "now": 21.1,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_15122026.csv",
+    "asOf": "2026-12-15",
+    "unavailableReason": "Tuesday closing trailing P/E is available. A comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25719,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -0.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 25900.6,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 63352.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -1.14,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 64081.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 33053.2,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -2.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 33867.05,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 28636.35,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -0.94,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 28906.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 30917.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -0.26,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 30997.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 22697.2,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -0.57,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 22826.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 17970.35,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -0.37,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 18037.55,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 14.69,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 3.14,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 14.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 83778.45,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 0.81,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 84459.91,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 1068.2,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": -2475.95,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 777,
+      "url": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 6.75,
+      "url": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 444,
+      "url": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 6.45,
+      "url": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 6.6,
+      "url": "https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 125691,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 0.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 2.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 1.14,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 0.94,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 104,
+      "url": "https://www.axiscapital.co.in/contents/Svatantra%20Microfin%20Limited%20-%20Price%20Band%20Advertisement-1796966208.pdf",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 110,
+      "url": "https://www.axiscapital.co.in/contents/Svatantra%20Microfin%20Limited%20-%20Price%20Band%20Advertisement-1796966208.pdf",
+      "asOf": "2026-12-11"
+    },
+    {
+      "value": 83.41,
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-sp-stock-market-updates-4411226/lite/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 31,
+      "url": "https://www.moneycontrol.com/news/business/companies/spicejet-extends-cancellation-of-scheduled-flights-till-dec-31-report-14104452.html",
+      "asOf": "2026-12-15"
+    },
+    {
+      "value": 18,
+      "url": "https://www.axiscapital.co.in/contents/Svatantra%20Microfin%20Limited%20-%20Price%20Band%20Advertisement-1796966208.pdf",
+      "asOf": "2026-12-11"
+    }
+  ]
+}
