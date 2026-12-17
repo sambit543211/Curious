@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-17",
+  "timestamp": "2026-12-17T09:50:55+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE · 09:50 IST, retrieved 09:50:55 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "NSE · Wednesday official closing indices and valuation",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "Moneycontrol · Sensex 09:47 IST, retrieved 09:50:53 IST",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "NSE · Wednesday institutional cash trades",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "IBJA · Thursday benchmarks pending; Wednesday PM background",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "RBI · dated FBIL and government bond references",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "Financial Express · Thursday live reporting and oil",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-asian-markets-nikkei-kospi-nasdaq-gold-silver-crude-oil-dow-rupee-4412734/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "Repsol · Venezuela agreement",
+      "url": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-ramp-up-carabobo-operations-partnership-reliance-ongc-videsh/index.cshtml",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "Moneycontrol · Cow Group proposed expression of interest",
+      "url": "https://www.moneycontrol.com/news/business/companies/cow-group-to-submit-formal-expression-of-interest-for-spicejet-by-december-18-14105381.html/amp",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "Carlsberg India · abridged prospectus",
+      "url": "https://carlsbergindia.com/media/lt2e3exm/abridged-prospectus-filing-version.pdf",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "label": "SEBI · Hotel Polo Towers offer document",
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Hotel%20Polo%20Towers%20Limited-p_p.pdf",
+      "accessedOn": "2026-12-17"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25500.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "level": 25666.7
+        }
+      ],
+      "note": "NSE observation 17 December 09:50 IST; retrieved 09:50:55 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Bank Nifty": {
+      "level": 63136.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "level": 63250.95
+        }
+      ],
+      "note": "NSE observation 17 December 09:50 IST; retrieved 09:50:55 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Nifty Midcap 150": {
+      "level": 22560.55,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "level": 22660.15
+        }
+      ],
+      "note": "NSE observation 17 December 09:50 IST; retrieved 09:50:55 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Nifty Smallcap 250": {
+      "level": 17869.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "level": 17937.05
+        }
+      ],
+      "note": "NSE observation 17 December 09:50 IST; retrieved 09:50:55 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "India VIX": {
+      "level": 14.74,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "level": 14.58
+        }
+      ],
+      "note": "NSE observation 17 December 09:50 IST; retrieved 09:50:55 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Sensex": {
+      "level": 83051.27,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "level": 83537.32
+        }
+      ],
+      "note": "Moneycontrol observation 17 December 09:47 IST; retrieved 09:50:53 IST. This is three minutes earlier than NSE. Longer closing comparisons were not established."
+    },
+    "₹/US$": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A timestamped Thursday observation with a comparable baseline was not established. RBI displays Wednesday FBIL reference 91.9857 rupees per dollar at 13:00 IST; that is neither a Thursday quote nor a closing rate."
+    },
+    "Brent": {
+      "level": 87.18,
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-asian-markets-nikkei-kospi-nasdaq-gold-silver-crude-oil-dow-rupee-4412734/",
+      "history": [],
+      "note": "Financial Express 17 December 07:50 IST reports Brent futures at $87.18 per barrel. Retrieved with live report after 09:50 IST. Contract month and matching previous settlement were not established; no day change is computed. This is an earlier intraday quote, not a settlement or 09:45 observation."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.ibjarates.com/",
+      "unavailableReason": "Thursday AM/PM IBJA rates were pending when checked at 09:50:52 IST. Wednesday PM 999-purity gold was 124896 rupees per ten grams, excluding tax and making charges. It is background, not Thursday gold."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "A timestamped Thursday yield and matching close were not established. RBI displays 7.1882% for the 6.94% GS 2036 benchmark as of Tuesday; that older reference is not a Thursday observation."
+    }
+  },
+  "flows": {
+    "fii": 1984.41,
+    "dii": -426.36,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-16",
+    "unavailableReason": "Wednesday daily cash trades are available. Month-to-date totals were not established from the daily report; Thursday final flows are not released."
+  },
+  "niftyPE": {
+    "now": 20.91,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
+    "asOf": "2026-12-16",
+    "unavailableReason": "Wednesday closing trailing P/E is available. A comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25500.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -0.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 25666.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 63136.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -0.18,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 63250.95,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 32711.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -0.72,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 32949.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 28185.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -1.24,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 28539.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 30735.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -0.23,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 30808.05,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 22560.55,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -0.44,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 22660.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 17869.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -0.38,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 17937.05,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 14.74,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 1.13,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 14.58,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 83051.27,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 0.58,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": -0.58,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 83537.32,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 87.18,
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-asian-markets-nikkei-kospi-nasdaq-gold-silver-crude-oil-dow-rupee-4412734/",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 124896,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 20.91,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_16122026.csv",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 0.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 1.24,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 0.72,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 0.18,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 1984.41,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": 426.36,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-16"
+    },
+    {
+      "value": -426.36,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-16"
+    }
+  ]
+}
