@@ -46,15 +46,11 @@
     "remotePatterns": [
       {
         "protocol": "https",
+        "hostname": "about.fb.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "app.financewire.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "assets.exodusgame.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "assets.maestronewsroom.com"
       },
       {
         "protocol": "https",
@@ -78,6 +74,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "cdn.prod.website-files.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "cdn.uc.assets.prezly.com"
       },
       {
@@ -98,10 +98,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "etimg.etb2bimg.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "hermes.media.transform.aol.com"
       },
       {
@@ -110,15 +106,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "ichef.bbci.co.uk"
-      },
-      {
-        "protocol": "https",
         "hostname": "images.ctfassets.net"
-      },
-      {
-        "protocol": "https",
-        "hostname": "images.gmanews.tv"
       },
       {
         "protocol": "https",
@@ -142,10 +130,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "img.helpnetsecurity.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "img.sbs.co.kr"
       },
       {
@@ -155,10 +139,6 @@
       {
         "protocol": "https",
         "hostname": "institute.anthropic.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "marketech-apac.com"
       },
       {
         "protocol": "https",
@@ -174,7 +154,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "objectstorage.us-ashburn-1.oraclecloud.com"
+        "hostname": "platform.theverge.com"
       },
       {
         "protocol": "https",
@@ -195,6 +175,10 @@
       {
         "protocol": "https",
         "hostname": "static.toiimg.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "staticprintenglish.theprint.in"
       },
       {
         "protocol": "https",
@@ -222,6 +206,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.frontiersin.org"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.gematsu.com"
       },
       {
@@ -234,7 +222,19 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.mediainfoline.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.notebookcheck.net"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.repsol.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.tovima.com"
       },
       {
         "protocol": "https",
