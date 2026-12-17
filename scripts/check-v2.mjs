@@ -102,7 +102,17 @@ noNifty.series['Nifty 50'] = noYield.series['India 10-year G-sec yield'];
 assert.throws(() => marketDashboard(noNifty,date),/level/);
 const duplicate = structuredClone(issue);
 duplicate.sections.psychology[1].concept = duplicate.sections.psychology[0].concept;
-assert.ok(publicationErrors(duplicate).some(error => error.startsWith('Psychology')));
+assert.ok(publicationErrors(duplicate).some(error => error.includes('is used twice today')), 'a repeated concept names the card');
+// Each failure names the card and the field, so the writer can fix it in one go.
+const vague = structuredClone(issue);
+vague.sections.marketing[0].agency = '';
+vague.sections.marketing[1].region = 'Global';
+vague.sections.world[0].indiaLink = '';
+const messages = publicationErrors(vague);
+assert.ok(messages.some(error => error.startsWith(vague.sections.marketing[0].id + ': campaign fields missing or empty: agency')), 'missing marketing field is named');
+assert.ok(messages.some(error => error.includes('found 2 India and 3 Global')), 'marketing split shows the count');
+assert.ok(messages.some(error => error.startsWith(vague.sections.world[0].id + ': needs "indiaLink"')), 'missing India link names the card');
+console.log('Validated specific error messages.');
 const repeated = structuredClone(issue);
 repeated.sections.india[0].why = repeated.sections.india[0].summary;
 assert.ok(publicationErrors(repeated).some(error => error.includes('why repeats')));
