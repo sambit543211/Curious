@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T09:46:49+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE · 09:46 IST, retrieved 09:46:49 IST",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "NSE · Thursday official index close and valuation",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "Moneycontrol · Sensex 09:42 IST, retrieved 09:46:47 IST",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "NSE · Thursday institutional cash trades",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "IBJA · Friday benchmarks pending; Thursday PM background",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "RBI · fresh currency and yield references unavailable",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "Financial Express · Friday market, IPO and company reporting",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-nasdaq-dow-us-markets-crude-oil-rupee-stock-market-updates-4413588/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "BSE · official revised charge filing",
+      "url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "Business Standard · BSE fee comparisons",
+      "url": "https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "label": "Axis Capital · Anjali Labtech offer document",
+      "url": "https://www.axiscapital.co.in/contents/Anjali%20Labtech%20Ltd-Abridged%20Prospectus-1797307170.pdf",
+      "accessedOn": "2026-12-18"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25576.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 25660.25
+        }
+      ],
+      "note": "NSE observation 18 December 09:46 IST; retrieved 09:46:49 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Bank Nifty": {
+      "level": 63291.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 63579.75
+        }
+      ],
+      "note": "NSE observation 18 December 09:46 IST; retrieved 09:46:49 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Nifty Midcap 150": {
+      "level": 22651.6,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 22724
+        }
+      ],
+      "note": "NSE observation 18 December 09:46 IST; retrieved 09:46:49 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18069.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 18045.75
+        }
+      ],
+      "note": "NSE observation 18 December 09:46 IST; retrieved 09:46:49 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "India VIX": {
+      "level": 14.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 14.16
+        }
+      ],
+      "note": "NSE observation 18 December 09:46 IST; retrieved 09:46:49 IST. Only the previous session baseline is available; longer closing comparisons were not established."
+    },
+    "Sensex": {
+      "level": 83231.73,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 83586.55
+        }
+      ],
+      "note": "Visible Moneycontrol quote: 18 December 09:42 IST; retrieved 09:46:47 IST. This earlier observation is not a 09:45 quote or simultaneous with NSE. Longer closing comparisons were not established."
+    },
+    "₹/US$": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "RBI returned an access error. A same-day timestamped currency observation and matching previous reference were not established; no older rate is presented as Friday currency."
+    },
+    "Brent": {
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-nasdaq-dow-us-markets-crude-oil-rupee-stock-market-updates-4413588/",
+      "unavailableReason": "A same-contract Friday observation with a stated quote time and comparable settlement was not established from the pages read. Reported shipping risk is discussed without assigning an unsupported current price."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.ibjarates.com/",
+      "unavailableReason": "Friday AM/PM IBJA benchmarks were pending when checked at 09:46:46 IST. Thursday PM fine gold was 125548 rupees per ten grams, excluding tax and making charges; it is background, not Friday gold."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "RBI returned an access error. A Friday benchmark yield and matching previous close were not established."
+    }
+  },
+  "flows": {
+    "fii": 1472.66,
+    "dii": 1350.49,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-17",
+    "unavailableReason": "Thursday daily cash trades are available. Month-to-date totals were not established from the daily report; Friday final flows are not released."
+  },
+  "niftyPE": {
+    "now": 20.9,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+    "asOf": "2026-12-17",
+    "unavailableReason": "Thursday closing trailing P/E is available. A comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25576.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": -0.33,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 25660.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 63291.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": -0.45,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 63579.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 28307.65,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 28436.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 32285,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 0.08,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 32258.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 31274.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 0.14,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 31231.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 22651.6,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": -0.32,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 22724,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 18069.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 0.13,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 18045.75,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 14.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 0.93,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 14.16,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 0.33,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 83231.73,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 0.42,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 83586.55,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 4.14,
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-nasdaq-dow-us-markets-crude-oil-rupee-stock-market-updates-4413588/",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 0.45,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 3550,
+      "url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 300,
+      "url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 1472.66,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 1350.49,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 20.9,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+      "asOf": "2026-12-17"
+    },
+    {
+      "value": 125548,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-17"
+    }
+  ]
+}
