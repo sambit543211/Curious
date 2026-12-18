@@ -1,0 +1,10 @@
+Publishing 2026-12-18 failed at 09:55 IST. Fix the draft and save it again.
+
+file:///home/runner/work/Curious/Curious/scripts/publish-v2.mjs:26
+  if (problems.length) throw new Error('Edition misses big stories:\n' + problems.join('\n'));
+                             ^
+
+Error: Edition misses big stories:
+coverage: tech4 "Stranger Than Heaven Prologue Demo Out Now on PS5 and Xbox Consoles" (Technology #4) needs a real reason to skip
+
+Node.js v22.24.0
