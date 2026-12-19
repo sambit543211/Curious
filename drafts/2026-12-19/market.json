@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-19",
+  "timestamp": "2026-12-19T09:46:52+05:30",
+  "mode": "latest",
+  "session": "closed",
+  "lastSession": "2026-12-18",
+  "calendarUrl": "https://www.nseindia.com/market-data/market-timings",
+  "sources": [
+    {
+      "label": "NSE Friday official index close",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "NSE Thursday comparison close",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "Moneycontrol Sensex Friday close",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "NSE institutional cash trades Friday",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "IBJA Friday AM and PM bullion benchmarks",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "RBI FBIL Friday currency reference and older yield",
+      "url": "https://www.rbi.org.in/",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "NSE session calendar and weekend closure",
+      "url": "https://www.nseindia.com/market-data/market-timings",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "Brent Friday reporting checked",
+      "url": "https://www.nationthailand.com/news/world/40074805",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "Dated public financial evidence",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "Dated public financial evidence",
+      "url": "https://www.bajajbroking.in/share-market-news/closing-bell",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "Dated public financial evidence",
+      "url": "https://bazaarwatch.com/announcement/388817/indusind-bank-limited-general-updates",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "Dated public financial evidence",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/oyo-shares-end-13-higher-on-debut-valued-at-2-8bn/articleshow/136857815.cms",
+      "accessedOn": "2026-12-19"
+    },
+    {
+      "label": "Dated public financial evidence",
+      "url": "https://www.moneycontrol.com/news/business/bitcoin-investors-face-over-400-billion-in-paper-losses-as-crypto-selloff-deepens-14107379.html",
+      "accessedOn": "2026-12-19"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25728.55,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 25660.25
+        }
+      ],
+      "note": "Friday official closing level; retrieved Saturday 09:46:50 IST. Thursday is the day-comparison baseline. Longer historical comparisons were not established."
+    },
+    "Bank Nifty": {
+      "level": 63909.6,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 63579.75
+        }
+      ],
+      "note": "Friday official closing level; retrieved Saturday 09:46:50 IST. Thursday is the day-comparison baseline. Longer historical comparisons were not established."
+    },
+    "Nifty Midcap 150": {
+      "level": 22859.25,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 22724.0
+        }
+      ],
+      "note": "Friday official closing level; retrieved Saturday 09:46:50 IST. Thursday is the day-comparison baseline. Longer historical comparisons were not established."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18164.15,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 18045.75
+        }
+      ],
+      "note": "Friday official closing level; retrieved Saturday 09:46:50 IST. Thursday is the day-comparison baseline. Longer historical comparisons were not established."
+    },
+    "India VIX": {
+      "level": 13.39,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 14.16
+        }
+      ],
+      "note": "Friday official closing level; retrieved Saturday 09:46:50 IST. Thursday is the day-comparison baseline. Longer historical comparisons were not established."
+    },
+    "Sensex": {
+      "level": 83654.4,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 83586.55
+        }
+      ],
+      "note": "Moneycontrol Friday closing quote displayed 18 December 16:10 IST; retrieved Saturday 09:46:48 IST. Thursday previous close cross-checked with RBI. Longer baselines were not established."
+    },
+    "Gold (₹/10 g)": {
+      "level": 124974,
+      "url": "https://www.ibjarates.com/",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "level": 125548
+        }
+      ],
+      "note": "IBJA 999 purity Friday PM rupees per ten grams, excluding GST and making charges; Thursday PM comparison. Saturday has no new IBJA rate."
+    },
+    "₹/US$": {
+      "level": 92.3659,
+      "url": "https://www.rbi.org.in/",
+      "history": [],
+      "note": "FBIL reference displayed by RBI for Friday 18 December 13:00 IST, not the equity closing time. Comparable previous reference was not established."
+    },
+    "Brent": {
+      "url": "https://www.nationthailand.com/news/world/40074805",
+      "unavailableReason": "Friday settlement reports disagree by one cent; a consistent same-contract settlement and previous-session baseline were not established. No price is shown."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.rbi.org.in/",
+      "unavailableReason": "RBI displays a Thursday benchmark yield; a Friday observation of the same benchmark and matching comparison were not established."
+    }
+  },
+  "flows": {
+    "fii": 4126.17,
+    "dii": -150.79,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-18",
+    "unavailableReason": "Friday daily cash trades are available; comparable month-to-date totals were not established."
+  },
+  "niftyPE": {
+    "now": 20.96,
+    "median5y": null,
+    "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+    "asOf": "2026-12-18",
+    "unavailableReason": "Friday trailing P/E is available; a comparable five-year median was not established."
+  },
+  "facts": [
+    {
+      "value": 25728.55,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 68.3,
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18122026.csv",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 83654.4,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 67.85,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 50,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 6,
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 3.13,
+      "url": "https://www.bajajbroking.in/share-market-news/closing-bell",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 9.99,
+      "url": "https://bazaarwatch.com/announcement/388817/indusind-bank-limited-general-updates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 14.68,
+      "url": "https://timesofindia.indiatimes.com/business/india-business/oyo-shares-end-13-higher-on-debut-valued-at-2-8bn/articleshow/136857815.cms",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 13,
+      "url": "https://timesofindia.indiatimes.com/business/india-business/oyo-shares-end-13-higher-on-debut-valued-at-2-8bn/articleshow/136857815.cms",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 4126.17,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 150.79,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 124974,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 125548,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 400,
+      "url": "https://www.moneycontrol.com/news/business/bitcoin-investors-face-over-400-billion-in-paper-losses-as-crypto-selloff-deepens-14107379.html",
+      "asOf": "2026-12-19"
+    }
+  ]
+}
