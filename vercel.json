@@ -50,7 +50,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "app.financewire.com"
+        "hostname": "assets-cdn.kathmandupost.com"
       },
       {
         "protocol": "https",
@@ -58,11 +58,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "c.ndtvimg.com"
+        "hostname": "campaignbrief.com"
       },
       {
         "protocol": "https",
-        "hostname": "cdn-thumbnails.huggingface.co"
+        "hostname": "campaignbriefasia.com"
       },
       {
         "protocol": "https",
@@ -98,7 +98,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "elevenflo.com"
+        "hostname": "fdn.gsmarena.com"
       },
       {
         "protocol": "https",
@@ -114,11 +114,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "images.ctfassets.net"
+        "hostname": "im.rediff.com"
       },
       {
         "protocol": "https",
-        "hostname": "images.jpost.com"
+        "hostname": "images.ctfassets.net"
       },
       {
         "protocol": "https",
@@ -134,10 +134,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "img.global.news.samsung.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "img.sbs.co.kr"
       },
       {
@@ -146,11 +142,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "institute.anthropic.com"
+        "hostname": "media.assettype.com"
       },
       {
         "protocol": "https",
-        "hostname": "media.assettype.com"
+        "hostname": "media.crypto.news"
       },
       {
         "protocol": "https",
@@ -162,7 +158,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "media.nationthailand.com"
+        "hostname": "media.nbcnewyork.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "ml-eu.globenewswire.com"
       },
       {
         "protocol": "https",
@@ -171,6 +171,10 @@
       {
         "protocol": "https",
         "hostname": "res.infoq.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "static.foxnews.com"
       },
       {
         "protocol": "https",
@@ -210,7 +214,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.cityairnews.com"
+        "hostname": "www.bajajbroking.in"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.devdiscourse.com"
       },
       {
         "protocol": "https",
@@ -230,19 +238,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.notebookcheck.net"
-      },
-      {
-        "protocol": "https",
         "hostname": "www.repsol.com"
       },
       {
         "protocol": "https",
         "hostname": "www.tovima.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.triveniturbines.com"
       }
     ]
   }
