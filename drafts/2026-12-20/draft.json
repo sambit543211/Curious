@@ -1,0 +1,1658 @@
+{
+  "date": "2026-12-20",
+  "top3": [
+    {
+      "cardId": "2026-12-20-mine-toll-fifty",
+      "line": "Mine death toll reaches 50 as water obstructs rescue."
+    },
+    {
+      "cardId": "2026-12-20-child-safe-design",
+      "line": "Child-safety proposals target platform design rather than a blanket ban."
+    },
+    {
+      "cardId": "2026-12-20-bank-cyber-incident",
+      "line": "Bank cyber investigation separates stolen funds from service continuity."
+    }
+  ],
+  "coverage": {
+    "top1": "2026-12-20-mine-toll-fifty",
+    "top2": "2026-12-20-legal-procedures",
+    "top3": "2026-12-20-israel-opposition-protests",
+    "top4": "2026-12-20-cuba-warning",
+    "top5": "skip: Year-end trade overview repeats the trade-pact and investment context covered in recent editions.",
+    "india1": "2026-12-20-mine-toll-fifty",
+    "india2": "2026-12-20-security-claims",
+    "india3": "2026-12-20-security-claims",
+    "india4": "2026-12-20-legal-procedures",
+    "india5": "2026-12-20-bangladesh-clashes",
+    "world1": "2026-12-20-france-cost-living",
+    "world2": "2026-12-20-somali-removal-policy",
+    "world3": "skip: Personality-driven crowd-heckling clip adds no new policy or institutional decision.",
+    "world4": "skip: Cricket score coverage belongs to sports rather than this briefing.",
+    "world5": "skip: Older anticipated-indictment report repeats the Nvidia investigation background; the new board correspondence is covered separately.",
+    "business1": "2026-12-20-bank-cyber-incident",
+    "business2": "2026-12-20-transport-capacity",
+    "business3": "2026-12-20-transport-capacity",
+    "business4": "2026-12-20-bank-cyber-incident",
+    "business5": "2026-12-20-nvidia-board-letter",
+    "tech1": "2026-12-20-phone-week-review",
+    "tech2": "2026-12-20-phone-week-review",
+    "tech3": "skip: Cryptanalytic resource-estimation research is outside the permitted scope of this briefing.",
+    "tech4": "skip: Podcast discussion repeats the live-voice launch covered yesterday rather than supplying a distinct new announcement.",
+    "tech5": "skip: Shopping-oriented upgrade commentary repeats existing specifications rather than reporting a new development."
+  },
+  "sections": {
+    "india": [
+      {
+        "id": "2026-12-20-legal-procedures",
+        "rank": 1,
+        "label": "20 Dec 2026",
+        "headline": "Two court developments change procedure, not findings of guilt",
+        "crux": "The Sonia Gandhi voter-roll case moves to investigation; Mehul Choksi’s fugitive designation enables asset proceedings. Neither is a new criminal conviction.",
+        "summary": "Delhi police registered a case after a court ordered investigation of allegations about Sonia Gandhi’s inclusion in an electoral roll before citizenship. Congress rejects the allegations; registration does not establish guilt. Separately, a Mumbai court has declared Mehul Choksi a fugitive economic offender in the Punjab National Bank case, enabling further asset proceedings. That designation is distinct from conviction for the underlying alleged fraud.",
+        "why": "An investigation gathers evidence; a fugitive designation addresses evasion of the legal process and property consequences. These are separate cases using different powers. Keeping those stages clear prevents a procedural decision from becoming a claim that every allegation has been proved.",
+        "soWhat": "Voters and bank stakeholders need the written orders, evidence and recovery steps rather than rival political conclusions.",
+        "take": "The process changed in both cases; the legal questions remain distinct.",
+        "watch": "Check the voter-case compliance report and subsequent Choksi property orders.",
+        "terms": [
+          {
+            "term": "FIR",
+            "meaning": "A police record opening investigation of a reported offence."
+          },
+          {
+            "term": "fugitive economic offender",
+            "meaning": "Legal status enabling action against an absconding economic accused."
+          }
+        ],
+        "image": null,
+        "photo": "Sonia Gandhi",
+        "sources": [
+          {
+            "label": "Sonia",
+            "url": "https://www.moneycontrol.com/news/india/delhi-police-registers-fir-against-sonia-gandhi-over-alleged-voter-list-entry-before-she-acquired-indian-citizenship-14107638.html",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Choksi",
+            "url": "https://www.rediff.com/news/report/mehul-choksi-declared-fugitive-economic-offender-by-pmla-court/20261219.htm",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-20-child-safe-design",
+        "rank": 2,
+        "label": "20 Dec 2026",
+        "headline": "Child-safety proposals target platform design rather than a blanket ban",
+        "crux": "India’s child-rights body proposes safer defaults and limits on addictive features; consultation remains open, so these are not completed rules.",
+        "summary": "India’s child-rights commission says its proposed social-media and gaming safeguards aim to regulate access rather than ban children outright. Saturday’s briefing describes private-by-default accounts, restrictions on personalised advertising and limits on features such as autoplay. It also proposes age-based restrictions on AI chatbots. The draft was released Friday and comments are invited until January 20; companies and families should not confuse consultation with final enforcement.",
+        "why": "An endless feed can keep offering another item without a deliberate choice from the user. Changing the default therefore acts earlier than asking parents to supervise every click. Age checks and family controls also need to protect privacy and legitimate access.",
+        "soWhat": "Parents can review existing privacy, contact and spending controls now, without waiting for the final document.",
+        "take": "Safer defaults deserve attention, alongside evidence that age checks work without excessive data collection.",
+        "watch": "Check the consultation responses and the final age-specific obligations.",
+        "terms": [
+          {
+            "term": "autoplay",
+            "meaning": "Starting the next video or item without another request."
+          },
+          {
+            "term": "default",
+            "meaning": "The setting applied unless someone changes it."
+          }
+        ],
+        "image": null,
+        "photo": "National Commission for Protection of Child Rights",
+        "sources": [
+          {
+            "label": "Childgov",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Childnews",
+            "url": "https://www.theweek.in/wire-updates/national/2026/12/19/regulation-not-ban-needed-to-safeguard-children-on-social-media-ncpcr.amp.html",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-20-transport-capacity",
+        "rank": 3,
+        "label": "20 Dec 2026",
+        "headline": "IndiGo and Essar advance different links in transport capacity",
+        "crux": "IndiGo approves engine and maintenance agreements; Essar wins a Dadri logistics award. Both still need execution before capacity reaches customers.",
+        "summary": "IndiGo’s board approved agreements with CFM covering more than 1,000 aircraft engines, maintenance and a dedicated repair facility, following an earlier memorandum. Separately, Essar Ports says it received the award for a Dadri logistics hub in Uttar Pradesh, with estimated investment around ₹8,000 crore. The airline decision and freight project are distinct developments; neither means all engines or the completed hub are available today.",
+        "why": "Transport capacity depends on supporting systems as much as vehicles. Aircraft need dependable maintenance, while freight needs connections between rail, road and ports. Approvals and awards start a delivery chain that still includes construction, permissions, financing and operating performance.",
+        "soWhat": "Passengers and exporters benefit only when added capacity becomes reliable service at a workable cost.",
+        "take": "Follow the delivery milestones, not just the size of the announcements.",
+        "watch": "Check contract execution, project financing and the first operating milestones.",
+        "terms": [
+          {
+            "term": "MRO",
+            "meaning": "Maintenance, repair and overhaul of aircraft or equipment."
+          },
+          {
+            "term": "multimodal",
+            "meaning": "Using more than one form of transport."
+          }
+        ],
+        "image": null,
+        "photo": "IndiGo",
+        "sources": [
+          {
+            "label": "Indigo",
+            "url": "https://bazaarwatch.com/announcement/391100/interglobe-aviation-limited-general-updates",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Indigonews",
+            "url": "https://www.moneycontrol.com/news/business/indigo-approves-deal-with-cfm-international-for-over-1-000-leap-1a-engines-dedicated-mro-facility-in-india-14107690.html",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Essar",
+            "url": "https://www.moneycontrol.com/news/business/essar-ports-wins-rs-8-000-crore-contract-to-develop-multi-modal-logistics-hub-in-greater-noida-14107592.html",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "business"
+      },
+      {
+        "id": "2026-12-20-mine-toll-fifty",
+        "rank": 4,
+        "label": "20 Dec 2026",
+        "headline": "Mine death toll reaches 50 as water obstructs rescue",
+        "crux": "The known toll rises from 42 to 50; water and toxic gases hinder recovery, while court proceedings begin against accused officials.",
+        "summary": "The known death toll at Chinakuri mine near Asansol in West Bengal has reached 50, up from 42 in yesterday’s edition. Reuters reports that rescuers located more bodies underwater, while water and toxic gases continued to restrict access. About eight workers were still reported missing. Separately, three accused, including a company director, surrendered before an Asansol court. Those proceedings do not themselves determine responsibility for the explosion.",
+        "why": "A rescue team needs a safe route, breathable air and a reliable account of who remains underground. Flooding adds another barrier and can delay identification. The investigation must also separate the duties of operators, contractors and supervisors rather than treating an arrest count as a safety finding.",
+        "soWhat": "Families need consistent identification, relief and missing-worker information; other mines need actionable lessons.",
+        "take": "The rising toll demands both careful rescue and an independent account of failures.",
+        "watch": "Check casualty reconciliation, pumping progress and the investigators’ findings.",
+        "terms": [
+          {
+            "term": "casualty reconciliation",
+            "meaning": "Matching separate reports into a dependable count."
+          }
+        ],
+        "image": null,
+        "photo": "Raniganj Coalfield",
+        "sources": [
+          {
+            "label": "Mine",
+            "url": "https://malaysia.news.yahoo.com/hopes-fade-survivors-india-coal-033444224.html",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Arrests",
+            "url": "https://theprint.in/india/bengal-mine-blast-three-accused-surrender-before-asansol-court-total-arrests-rise-to-six/3131269/?amp=",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "society",
+        "keyNumber": {
+          "value": "50",
+          "label": "Known deaths; rescue continues"
+        }
+      },
+      {
+        "id": "2026-12-20-security-claims",
+        "rank": 5,
+        "label": "20 Dec 2026",
+        "headline": "Two armed incidents require evidence beyond claims of responsibility",
+        "crux": "India disputes Pakistan’s account of a border death; Delhi police investigate a separate shooting, without confirming its alleged extortion link.",
+        "summary": "India’s Border Security Force rejects Pakistan’s description of a man killed near the Punjab border as a civilian, saying an armed intruder fired first. Pakistan disputes that account and seeks an investigation. The shooting occurred earlier; the official exchange is Saturday’s development. Separately, assailants fired outside a Punjabi Bagh businessman’s Delhi home late Saturday. No injuries were reported, and police had not confirmed a link to an earlier alleged extortion call.",
+        "why": "An official account, a witness statement and a social-media claim are different kinds of evidence. They need location records, footage and other corroboration. These two incidents are unrelated, but both show why a claim about motive should not outrun the investigation.",
+        "soWhat": "Businesses should preserve threats and report them promptly; readers should avoid sharing unconfirmed identities or motives.",
+        "take": "Clear evidence is more useful than a dramatic claim of responsibility.",
+        "watch": "Check the border inquiry and Delhi police’s findings from CCTV and other evidence.",
+        "terms": [
+          {
+            "term": "extortion",
+            "meaning": "Demanding money through threats or intimidation."
+          }
+        ],
+        "image": null,
+        "photo": "Border Security Force",
+        "sources": [
+          {
+            "label": "Border",
+            "url": "https://www.moneycontrol.com/news/india/opened-fire-under-cover-of-darkness-bsf-rejects-pakistan-s-claim-that-ferozepur-border-victim-was-a-civilian-14107696.html",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Borderpak",
+            "url": "https://www.radio.gov.pk/19-12-2026/pakistan-calls-upon-india-to-ensure-restraint-by-border-forces",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Delhi",
+            "url": "https://theprint.in/india/firing-outside-businessmans-house-in-west-delhi-no-injuries/3131555/",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "wildcard"
+      }
+    ],
+    "world": [
+      {
+        "id": "2026-12-20-israel-opposition-protests",
+        "rank": 1,
+        "label": "20 Dec 2026",
+        "headline": "Large Israeli protests test the new government’s political footing",
+        "crux": "Opponents rally against Gadi Eisenkot’s new government; demonstrations and road disruption show political pressure, not a completed change of government.",
+        "summary": "Thousands protested in Tel Aviv against Prime Minister Gadi Eisenkot’s new government on Saturday. Former premier Benjamin Netanyahu addressed supporters, attacking the coalition and its reliance on Arab-party support. Reporting describes road closures and confrontations with police. The demonstrations show a mobilisation of opposition; they do not establish that the government has lost its parliamentary majority or that its policies have already changed.",
+        "why": "A coalition needs legislative support as well as public acceptance. Street mobilisation can put pressure on members and complicate governing, but formal confidence votes and coalition decisions determine whether it remains in office. The security situation makes that distinction particularly important.",
+        "soWhat": "India’s regional partnerships, travellers and firms need to follow official policy and transport advisories rather than assume political collapse.",
+        "take": "A large rally is consequential pressure, but it is not a parliamentary vote.",
+        "watch": "Check coalition statements, confidence proceedings and police updates on public safety.",
+        "terms": [
+          {
+            "term": "coalition",
+            "meaning": "Parties joining together to form or support a government."
+          }
+        ],
+        "image": null,
+        "photo": "Gadi Eisenkot",
+        "sources": [
+          {
+            "label": "Israel",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "India’s Israeli partnerships and regional travel interests make political stability relevant."
+      },
+      {
+        "id": "2026-12-20-cuba-warning",
+        "rank": 2,
+        "label": "20 Dec 2026",
+        "headline": "Cuba’s president answers US threats with a defence warning",
+        "crux": "Cuba’s president warns against an attack after US pressure and reported troop plans; neither rhetoric nor preparation establishes that war has begun.",
+        "summary": "Cuban President Miguel Díaz-Canel said he did not want confrontation, but warned Saturday that an attack would encounter fierce resistance, responding to Donald Trump’s threats and reports of additional US troops at Guantanamo Bay. This is a new public response to the pressure campaign described yesterday. It is not evidence that an invasion has begun or that Washington has announced a final attack order.",
+        "why": "Public warnings can aim to deter an opponent while reassuring supporters at home. They may also make it harder to interpret a military exercise or unexpected movement calmly. The relevant distinction is between a stated intention, an operational order and an action that has actually occurred.",
+        "soWhat": "Indian travellers and firms with Caribbean exposure should follow consular and transport updates rather than alarmist clips.",
+        "take": "The warning raises the stakes without making an armed clash inevitable.",
+        "watch": "Check confirmed deployment orders, diplomatic exchanges and official travel advisories.",
+        "terms": [
+          {
+            "term": "deterrence",
+            "meaning": "Discouraging an action by raising its expected cost."
+          }
+        ],
+        "image": null,
+        "photo": "Miguel Díaz-Canel",
+        "sources": [
+          {
+            "label": "Cuba",
+            "url": "https://www.channelnewsasia.com/world/cuba-leader-vows-hell-earth-trump-comment-6727406",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "Escalation would affect Caribbean travel, commercial links and consular planning."
+      },
+      {
+        "id": "2026-12-20-france-cost-living",
+        "rank": 3,
+        "label": "20 Dec 2026",
+        "headline": "French cost-of-living protests hit a major shopping weekend",
+        "crux": "Police arrest hundreds during French demonstrations; retail disruption is observed, while the wider economic cost still needs measurement.",
+        "summary": "Police arrested hundreds as cost-of-living protests spread across French cities on Saturday, disrupting a busy pre-Christmas shopping day. Demonstrations grew from earlier complaints about schools and public funding into wider anger over household costs. Authorities restricted some gatherings and deployed a large police presence. Reports of disruption are established; a national sales loss or lasting economic effect has not been measured in the reporting used here.",
+        "why": "When budgets are stretched, a dispute about one public service can connect with wider dissatisfaction. Restricting access to city centres then affects workers, shops and transport as well as protesters. The economic question depends on duration and whether spending is delayed, moved elsewhere or lost.",
+        "soWhat": "Indian travellers should check local transport; exporters and retailers should track actual delivery or order disruption.",
+        "take": "The immediate business effect is interrupted access, not a quantified recession claim.",
+        "watch": "Check reopening notices, retailer sales reports and the government’s response.",
+        "terms": [
+          {
+            "term": "cost of living",
+            "meaning": "The amount needed for ordinary household expenses."
+          }
+        ],
+        "image": null,
+        "photo": "France",
+        "sources": [
+          {
+            "label": "Francereuters",
+            "url": "https://www.trtworld.com/article/9f972c411315",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "France",
+            "url": "https://www.gulfnews.com/world/europe/tear-gas-arrests-as-france-cracks-down-on-pre-christmas-protests-1.500789278",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "economy",
+        "indiaLink": "French travel disruption and retail conditions can affect Indian visitors and exporters."
+      },
+      {
+        "id": "2026-12-20-somali-removal-policy",
+        "rank": 4,
+        "label": "20 Dec 2026",
+        "headline": "US decision opens removal proceedings against Somali refugees",
+        "crux": "The US moves to start proceedings against more than 4,400 Somali refugees; a policy decision is not proof that each person committed wrongdoing.",
+        "summary": "Marco Rubio has determined that Somali nationals remaining in the US under refugee status face removal proceedings, with reporting putting the affected group above 4,400. The administration cites foreign-policy and security concerns. Refugee advocates challenge its rationale and point to prior screening. The decision sets proceedings in motion; it does not show that everyone has been deported or establish individual guilt for alleged fraud.",
+        "why": "Refugee status, permanent residence and citizenship carry different protections. A broad policy claim does not replace the legal process or evidence relevant to a particular person. The practical consequences depend on notices, available challenges and court decisions.",
+        "soWhat": "Indian readers with overseas family should check their exact immigration status rather than infer rules from a different nationality’s case.",
+        "take": "Collective accusations should not become findings about every person affected.",
+        "watch": "Check formal notices, legal challenges and any court orders governing removals.",
+        "terms": [
+          {
+            "term": "removal proceedings",
+            "meaning": "The legal process deciding whether someone must leave."
+          },
+          {
+            "term": "refugee status",
+            "meaning": "Protection granted to someone fleeing qualifying persecution."
+          }
+        ],
+        "image": null,
+        "photo": "Somali Americans",
+        "sources": [
+          {
+            "label": "Somali",
+            "url": "https://amp.dw.com/en/somali-somalia-refugees-deported-us-rubio/a-80265534",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "us-china",
+        "indiaLink": "The case illustrates why overseas families must distinguish legal statuses and individual proceedings."
+      },
+      {
+        "id": "2026-12-20-bangladesh-clashes",
+        "rank": 5,
+        "label": "20 Dec 2026",
+        "headline": "Bangladesh clashes kill seven as Hasina’s return fuels tensions",
+        "crux": "Clashes between security forces and Awami League supporters kill at least seven; the violence raises direct safety and diplomatic concerns for India.",
+        "summary": "At least seven people were killed and more than 80 injured in clashes involving security forces and supporters of Sheikh Hasina’s banned Awami League on Saturday, PTI reported. Violence centred on Gopalganj and Madaripur as supporters blocked roads during a party-called shutdown. Earlier reports carried lower tolls. Hasina’s proposed return from exile in India remains a source of political tension, not a completed journey.",
+        "why": "An exiled leader’s return can mobilise supporters and intensify demands for accountability at the same time. Security responses, roadblocks and disputed accounts can then deepen mistrust. Casualty totals need updating without presenting each report as an independent new incident.",
+        "soWhat": "India faces border, travel and diplomatic consequences; travellers should check route and consular guidance.",
+        "take": "Civilian protection and credible investigation matter more than competing victory claims.",
+        "watch": "Check hospital-confirmed casualties, transport restoration and official statements about Hasina’s status.",
+        "terms": [
+          {
+            "term": "extradition",
+            "meaning": "Legally transferring a person to another country for proceedings."
+          }
+        ],
+        "image": null,
+        "photo": "Gopalganj District, Bangladesh",
+        "sources": [
+          {
+            "label": "Bangladesh",
+            "url": "https://www.freepressjournal.in/world/bangladesh-political-unrest-7-killed-over-80-injured-in-fresh-clashes-amid-sheikh-hasinas-planned-return",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "wildcard",
+        "indiaLink": "Hasina is in India, and unrest affects cross-border travel, trade and diplomacy."
+      }
+    ],
+    "investing": [
+      {
+        "id": "2026-12-20-indiamart",
+        "rank": 1,
+        "label": "20 Dec 2026",
+        "headline": "IndiaMART’s cheaper valuation needs paying suppliers to return",
+        "crux": "IndiaMART connects buyers and sellers without stocking goods; its lower earnings multiple matters only if suppliers keep finding worthwhile business.",
+        "summary": "IndiaMART runs an online marketplace where businesses find suppliers, and sellers pay for visibility and enquiries. Over five years, sales grew about 19% annually and profit about 11%. Average return on capital was 25.4%, and operating cash flow was positive in all five years. The figures were collected Saturday; the market quote is Friday’s close, not a new Sunday trade.",
+        "why": "A marketplace becomes useful when buyers find suitable sellers and sellers receive worthwhile enquiries. That can support a network advantage, but a large directory alone does not guarantee paying renewals. Recent reporting highlights weaker enquiries and a declining paid-supplier base.",
+        "soWhat": "The trailing P/E is 18.15, against the supplied five-year median of 46; growth uncertainty may explain part of that discount.",
+        "take": "The valuation invites research, but supplier retention must support the thesis.",
+        "watch": "Check paying-supplier additions, collections and renewal commentary in the next results.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Profit earned relative to money employed in the business."
+          },
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          }
+        ],
+        "image": null,
+        "photo": "IndiaMART",
+        "sources": [
+          {
+            "label": "Indiamart",
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Indiamartfall",
+            "url": "https://tradebrains.in/indian-markets/indiamart-can-strong-cash-reserves-and-a-lower-valuation-offset-weakening-marketplace-growth-12853748",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "avgDailyValue · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "high52 · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "symbol": "INDIAMART",
+        "slot": "dip",
+        "thesis": [
+          "An inventory-free marketplace can turn subscriptions into cash.",
+          "A large buyer-and-seller network can be difficult to recreate.",
+          "Very low debt reduces financing pressure."
+        ],
+        "breakers": [
+          "Continued losses of paying suppliers would weaken the network’s economics.",
+          "Poor-quality enquiries or stronger alternatives could reduce renewals."
+        ],
+        "moat": "Network effect",
+        "moatWhy": "Buyers attract suppliers and supplier choice attracts buyers; value depends on useful matches, not listing count.",
+        "whyFell": "Recent reporting links the weaker share performance to slowing marketplace activity and a declining paying-supplier base; this is not evidence that every decline had one cause.",
+        "evidence": [
+          {
+            "value": 9104,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 1.98,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 25.4,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.01,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 19,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 11,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 9.64,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 49.07,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 83.42,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 46,
+            "url": "https://www.screener.in/company/INDIAMART/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 11.63,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 2310.7,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 1452.4,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 18.15,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-pageind",
+        "rank": 2,
+        "label": "20 Dec 2026",
+        "headline": "Page’s Jockey franchise faces a slower-profit test",
+        "crux": "Page’s licensed brands and distribution support the business, but recent profit growth lagged sales as input costs and fulfilment weighed.",
+        "summary": "Page Industries makes and sells Jockey and Speedo products under licences, with a broad retail network. Over five years, sales grew about 13% annually and profit about 18%. Average return on capital was 57.8%; cash flow was positive in four of five years. The latest supplied yearly profit comparison is only 4.1%, showing why long-run growth should not be treated as the current pace.",
+        "why": "A trusted everyday brand can support repeat purchases, but the licensee must keep products available at acceptable prices. November results and reporting describe higher material costs and supply constraints. Those pressures matter even if demand improves later.",
+        "soWhat": "The trailing P/E is 42.75 versus a five-year median of 73.2; a lower multiple still requires durable earnings.",
+        "take": "The franchise is valuable; the key question is profitable volume recovery.",
+        "watch": "Check volume, gross margin and fulfilment in the next quarterly report.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Profit earned relative to money employed in the business."
+          },
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          }
+        ],
+        "image": null,
+        "photo": "Page Industries",
+        "sources": [
+          {
+            "label": "Pageind",
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Page",
+            "url": "https://nsearchives.nseindia.com/corporate/PAGEIND_12112026143403_PRIPQ2FY27.pdf",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Pagefall",
+            "url": "https://www.moneycontrol.com/news/business/markets/page-industries-shares-hit-10-lower-circuit-after-q2-results-profit-rises-4-margins-shrink-14078253.html",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "avgDailyValue · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "high52 · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "symbol": "PAGEIND",
+        "slot": "dip",
+        "thesis": [
+          "Licensed brands support repeat everyday purchases.",
+          "The retail network offers reach that a new entrant must build.",
+          "High historical capital returns show an efficient established business."
+        ],
+        "breakers": [
+          "Weak volumes or persistent cost pressure would undermine the recovery.",
+          "Licence terms and dependence on key brands remain important risks."
+        ],
+        "moat": "Brand",
+        "moatWhy": "Jockey’s recognised positioning and Page’s established distribution support repeat purchases; the brand is licensed, not owned outright.",
+        "whyFell": "Shares fell after November’s results as modest profit growth, higher input costs and supply constraints disappointed expectations; reporting also flags the returned foreign-exchange compliance application.",
+        "evidence": [
+          {
+            "value": 33746,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 1.82,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 57.8,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.26,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 13,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 18,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 4,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 4.1,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 42.89,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 707.72,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 73.2,
+            "url": "https://www.screener.in/company/PAGEIND/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 57.74,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 43855,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 29805,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 42.75,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-kpittech",
+        "rank": 3,
+        "label": "20 Dec 2026",
+        "headline": "KPIT’s vehicle-software expertise meets weaker current profit",
+        "crux": "KPIT’s long-term growth record is strong, but a sharp recent profit decline means its lower earnings multiple needs careful investigation.",
+        "summary": "KPIT develops software used in vehicles, including electronic controls and software-led functions. Five-year annual sales growth is 26% and profit growth 37% in the supplied history. Average return on capital is 31.6%, with positive operating cash flow in every year. The latest supplied yearly profit comparison fell 28.4%, so the historical growth rate should not be projected unchanged.",
+        "why": "Carmakers need specialist engineering that fits existing vehicle systems and development programmes. That expertise can make replacement costly, but customer budgets, programme delays and pricing still affect the supplier. Technical capability does not remove exposure to an automaker’s spending cycle.",
+        "soWhat": "Trailing P/E is 27.02 versus the supplied historical median of 55.9; the recent earnings decline makes the comparison less comforting.",
+        "take": "I would investigate the profit change before calling the discount a bargain.",
+        "watch": "Check programme starts, margins and the next explanation of profit trends.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Profit earned relative to money employed in the business."
+          },
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          }
+        ],
+        "image": null,
+        "photo": "KPIT Technologies",
+        "sources": [
+          {
+            "label": "Kpittech",
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Kpit",
+            "url": "https://www.kpit.com/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "avgDailyValue · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "high52 · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "symbol": "KPITTECH",
+        "slot": "pick",
+        "thesis": [
+          "Vehicle software is central to more automotive functions.",
+          "Specialist customer knowledge can support repeat programme work.",
+          "Operating cash flow stayed positive across the supplied history."
+        ],
+        "breakers": [
+          "Delayed vehicle programmes or lower customer budgets would slow growth.",
+          "Further margin or profit deterioration would challenge the valuation case."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "Vehicle-specific software knowledge and integration work make changing engineering partners costly, although customers can still move projects.",
+        "evidence": [
+          {
+            "value": 15560,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 1.32,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 31.6,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.21,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 26,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 37,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -28.4,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 38.59,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 21.01,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 55.9,
+            "url": "https://www.screener.in/company/KPITTECH/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 215.81,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 1242.7,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 470.1,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 27.02,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-suzlon",
+        "rank": 4,
+        "label": "20 Dec 2026",
+        "headline": "Suzlon’s wind opportunity needs earnings quality and cash discipline",
+        "crux": "Suzlon’s wind business and service base support a growth case, but the latest profit decline needs explanation before past growth is extrapolated.",
+        "summary": "Suzlon supplies wind turbines and services the installed equipment. Its supplied five-year history shows annual sales growth of 38% and profit growth of 45%, with average return on capital of 26.6%. Operating cash flow was positive in all five years. The latest yearly profit comparison fell 69.19%; that contrast is too large to hide behind the long-term growth numbers.",
+        "why": "A turbine order becomes useful only when a project is delivered, connected and paid for. Servicing an existing fleet can support repeat relationships, while manufacturing and installation expose cash to execution delays. A profit comparison also needs checking for one-off items and the earlier period’s base.",
+        "soWhat": "Trailing P/E is 20.16 against a five-year median of 65.2; changing earnings can make a historical multiple misleading.",
+        "take": "The energy transition is a market opportunity, not a substitute for earnings scrutiny.",
+        "watch": "Check order conversion, receivables and the next profit reconciliation.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Profit earned relative to money employed in the business."
+          },
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          }
+        ],
+        "image": null,
+        "photo": "Suzlon",
+        "sources": [
+          {
+            "label": "Suzlon",
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "avgDailyValue · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "high52 · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "symbol": "SUZLON",
+        "slot": "pick",
+        "thesis": [
+          "Wind equipment serves demand for additional renewable generation.",
+          "An installed service base can support recurring customer relationships.",
+          "The supplied history records positive operating cash flow each year."
+        ],
+        "breakers": [
+          "Project delays or slow collections could consume cash.",
+          "A persistent underlying profit decline would weaken the growth case."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "Installed turbines need compatible maintenance expertise and parts, supporting service relationships; new equipment orders remain competitive.",
+        "evidence": [
+          {
+            "value": 45629,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 26.6,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.07,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 38,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 45,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -69.19,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 11.7,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 1.66,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 65.2,
+            "url": "https://www.screener.in/company/SUZLON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 151.41,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 60.45,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 33.15,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 20.16,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-dixon",
+        "rank": 5,
+        "label": "20 Dec 2026",
+        "headline": "Dixon’s assembly scale needs durable margins and customer orders",
+        "crux": "Dixon’s manufacturing growth is rapid, but a recent profit decline and customer dependence make scale alone an incomplete value argument.",
+        "summary": "Dixon assembles electronics for other brands. The supplied five-year history shows sales growing about 50% annually and profit about 43%, with average return on capital of 29%. Operating cash flow was positive in all five years. The latest yearly profit comparison fell 44.91%. Those figures describe different periods, so fast historical growth does not erase the recent decline.",
+        "why": "Contract manufacturers earn their place by combining quality, delivery and cost at scale. Large orders can improve factory use, but customers retain bargaining power and product cycles change quickly. A new factory adds value only when utilisation and cash returns justify the investment.",
+        "soWhat": "Trailing P/E is 50.89 versus the supplied five-year median of 112.6; it remains a demanding earnings multiple despite that discount.",
+        "take": "I would prioritise sustainable margins and cash conversion over headline production growth.",
+        "watch": "Check customer concentration, plant use and the next explanation of profit changes.",
+        "terms": [
+          {
+            "term": "return on capital",
+            "meaning": "Profit earned relative to money employed in the business."
+          },
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          }
+        ],
+        "image": null,
+        "photo": "Dixon Technologies",
+        "sources": [
+          {
+            "label": "Dixon",
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Dixon",
+            "url": "https://www.dixoninfo.com/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "avgDailyValue · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "high52 · 2026-12-18",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "symbol": "DIXON",
+        "slot": "pick",
+        "thesis": [
+          "Scale can support purchasing and manufacturing efficiency.",
+          "Local electronics production offers room for additional outsourced work.",
+          "The supplied history records positive operating cash flow each year."
+        ],
+        "breakers": [
+          "Loss of a major customer or programme would affect factory use.",
+          "Thin margins and investment ahead of orders could weaken returns."
+        ],
+        "moat": "Cost leadership",
+        "moatWhy": "Manufacturing scale and purchasing efficiencies can support competitive assembly costs; the advantage depends on execution and customer volumes.",
+        "evidence": [
+          {
+            "value": 79216,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.08,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 29,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.21,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 50,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 43,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -44.91,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 28.5,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -0.05,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 254.29,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 112.6,
+            "url": "https://www.screener.in/company/DIXON/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 516.42,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 15000,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 9600,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_18122026.csv",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 50.89,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          }
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "2026-12-20-open-agent-model",
+        "rank": 1,
+        "label": "20 Dec 2026",
+        "headline": "INTELLECT-4 makes long-running agent work open to inspection",
+        "crux": "Prime Intellect releases a model and supporting tools for extended tasks; company benchmark claims still need testing on your own work.",
+        "summary": "Prime Intellect has released INTELLECT-4 and its supporting software, with public availability highlighted Saturday. It is designed to write code, call tools and continue lengthy tasks through a persistent working environment. The company’s release post is dated Friday. Its performance comparisons come from its own evaluations, not a guarantee of correct results on every task. Open weights permit inspection and deployment subject to the released licence.",
+        "why": "A useful working assistant needs more than a good next answer. It must keep track of progress, use tools safely and recognise failure. Publishing the surrounding tools makes those choices easier to examine, while moving more responsibility for access controls onto the deployer.",
+        "soWhat": "Indian teams can test a public, noncritical workflow before trusting customer data or system permissions.",
+        "take": "Openness makes evaluation possible; it does not replace evaluation.",
+        "watch": "Check independent task results and errors under restricted permissions.",
+        "terms": [
+          {
+            "term": "open weights",
+            "meaning": "Published model parameters that others can inspect or run."
+          },
+          {
+            "term": "persistent environment",
+            "meaning": "A working session that retains state between steps."
+          }
+        ],
+        "image": null,
+        "photo": "Artificial intelligence",
+        "sources": [
+          {
+            "label": "Prime",
+            "url": "https://www.primeintellect.ai/blog/intellect-4",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Primenews",
+            "url": "https://runtimewire.com/article/prime-intellect-launches-intellect-4-an-open-284b-parameter-model-for-long",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Give it a public sample task with a fixed answer and inspect every tool action before expanding access."
+      },
+      {
+        "id": "2026-12-20-phone-week-review",
+        "rank": 2,
+        "label": "20 Dec 2026",
+        "headline": "This week’s phone roundup mixes launched devices with previews",
+        "crux": "Saturday’s roundup covers earlier phone launches; Vivo has an Indian sale date, while leaked Apple models remain unconfirmed previews.",
+        "summary": "Saturday’s phone roundup highlights Vivo’s V80 FE and OnePlus’s Turbo range, announced earlier in the week. Vivo’s official India release sets sales for December 23 and promises extended software support. OnePlus’s launch was in China, not an Indian availability announcement. The circulating iPhone dummy-unit images covered yesterday remain unconfirmed design previews, not working hardware or an Apple launch.",
+        "why": "A regional announcement, a local sale date and a design leak answer different questions. Battery capacity and a camera label also do not establish endurance or picture quality in daily use. Clear dates prevent a weekly recap from looking like several new launches this morning.",
+        "soWhat": "Indian buyers can compare support commitments and retail availability while waiting for tests of the actual devices.",
+        "take": "The useful distinction is what you can obtain and support locally.",
+        "watch": "Check Vivo’s retail launch and independent endurance and camera tests.",
+        "terms": [
+          {
+            "term": "dummy unit",
+            "meaning": "A model showing shape without working electronics."
+          }
+        ],
+        "image": null,
+        "photo": "Vivo (technology company)",
+        "sources": [
+          {
+            "label": "Vivo",
+            "url": "https://vivonewsroom.in/press-release/vivo-launches-v80-fe-bringing-zeiss-cinematic-portraits2-wider-perspectives-and-powerful-performance-to-a-premium-compact-smartphone/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Phones",
+            "url": "https://delhincr.news/tech-wrap-from-vivo-v80-fe-to-oneplus-turbo-top-launches-this-week-cnbc-tv18/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Iphone",
+            "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Compare the published update period and local warranty before comparing headline hardware specifications."
+      },
+      {
+        "id": "2026-12-20-nanda-safety-warning",
+        "rank": 3,
+        "label": "20 Dec 2026",
+        "headline": "Neel Nanda leaves DeepMind and warns safety is falling behind",
+        "crux": "A senior researcher’s departure adds a consequential warning about AI development; his risk forecasts remain judgments, not measured countdowns.",
+        "summary": "AI researcher Neel Nanda has publicly left Google DeepMind and warned that capability development is outpacing safety work. Reporting says he led work on understanding how models operate internally. His departure is a confirmed personnel development; predictions about future incidents are his assessment, not evidence that a particular catastrophe is scheduled. Other researchers and companies may disagree about the pace and severity of risk.",
+        "why": "Understanding a model’s internal behaviour is different from observing that it performs well on a test. A system may succeed on common tasks while failing in unfamiliar settings. That makes independent evaluation and clear deployment limits useful regardless of which forecast proves right.",
+        "soWhat": "For users and businesses, keep human review and limited permissions around consequential automated work.",
+        "take": "Take the warning seriously without turning an expert opinion into a countdown.",
+        "watch": "Check published evaluations, incident reports and the scope of his next research work.",
+        "terms": [
+          {
+            "term": "interpretability",
+            "meaning": "Studying how a model produces its behaviour."
+          }
+        ],
+        "image": null,
+        "photo": "Neel Nanda",
+        "sources": [
+          {
+            "label": "Nanda",
+            "url": "https://www.nbcnewyork.com/news/national-international/second-google-engineer-resigns-ai-danger/6586655/",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "policy",
+        "tryThis": "List the decisions your current AI workflow can make without review, then remove unnecessary permissions."
+      },
+      {
+        "id": "2026-12-20-bank-cyber-incident",
+        "rank": 4,
+        "label": "20 Dec 2026",
+        "headline": "Bank cyber investigation separates stolen funds from service continuity",
+        "crux": "Police report a major Bank of Maharashtra fraud; the bank says operations should continue. That assurance does not settle losses or responsibility.",
+        "summary": "Pune police report about ₹92 crore allegedly siphoned from Bank of Maharashtra accounts, including cricket-board and state-scheme funds. The bank disclosed a cyber incident and said it did not expect a material impact on operations or business continuity, with assessment continuing. That is not a finding that the reported loss has been recovered. Separately, the earlier WhatsApp SIM-binding rollout calls for in-app checks, not verification through unsolicited links.",
+        "why": "A service can remain available while investigators assess a loss. Account controls, transaction approvals and recovery are separate questions. Linking a messaging account to its registered SIM is another security measure; it does not explain or prevent every kind of bank-system fraud.",
+        "soWhat": "Organisations should review payment approvals and reconciliation. Individuals should use official bank and app channels for any security instruction.",
+        "take": "Operational continuity and financial loss need separate, specific answers.",
+        "watch": "Check the bank’s next exchange disclosure and police recovery updates.",
+        "terms": [
+          {
+            "term": "reconciliation",
+            "meaning": "Matching transactions against records to find unexplained differences."
+          },
+          {
+            "term": "SIM binding",
+            "meaning": "Linking an app account to its registered mobile SIM."
+          }
+        ],
+        "image": null,
+        "photo": "Bank of Maharashtra",
+        "sources": [
+          {
+            "label": "Bank",
+            "url": "https://www.freepressjournal.in/amp/pune/bank-of-maharashtra-cyber-fraud-92-crore-stolen-from-bcci-maharashtra-govt-accounts",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Whatsappofficial",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348812&lang=2&reg=48",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Whatsappnews",
+            "url": "https://www.theweek.in/wire-updates/business/2026/12/18/whatsapp-rolls-out-sim-binding-in-india-warns-users-about-service-deactivation.amp.html",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "india",
+        "tryThis": "Review recent account activity through the official bank app and reject security prompts arriving through unknown links."
+      },
+      {
+        "id": "2026-12-20-nvidia-board-letter",
+        "rank": 5,
+        "label": "20 Dec 2026",
+        "headline": "Nvidia’s return arrangement faces new questions about government assurances",
+        "crux": "A newly reported board letter describes security consultations before Huang’s return; lawmakers seek answers, and neither assurances nor allegations settle criminal liability.",
+        "summary": "A newly reported Nvidia board letter describes consultations with US officials before Jensen Huang’s return as chief executive. Senator Cory Booker says the company’s response leaves questions about Donald Trump’s role and has requested further answers. The return happened earlier; the current development is disclosure of the discussions and renewed congressional scrutiny. Assurances about national-security risk are not a court ruling or immunity from investigation.",
+        "why": "A board must make its own leadership decision while responding to government rules affecting an important supplier. When officials influence that process, investors need to understand who said what and whether investigations remained independent. A disclosed conversation is evidence of contact, not proof of an improper bargain.",
+        "soWhat": "Indian AI buyers should follow supply and licensing commitments separately from personalities around the company.",
+        "take": "The useful accountability test is a documented decision trail and clear commitments.",
+        "watch": "Check Nvidia’s response to Booker’s January deadline and related hearing records.",
+        "terms": [
+          {
+            "term": "board",
+            "meaning": "The directors responsible for overseeing a company."
+          }
+        ],
+        "image": null,
+        "photo": "Nvidia",
+        "sources": [
+          {
+            "label": "Booker",
+            "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Nvidia",
+            "url": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "beat": "deal",
+        "tryThis": "For a supplier you depend on, record the contractual service commitment separately from leadership announcements."
+      }
+    ],
+    "psychology": [
+      {
+        "id": "2026-12-20-spacing-review",
+        "rank": 1,
+        "label": "20 Dec 2026 · classic",
+        "headline": "Space your reviews around when you need the memory",
+        "concept": "Spacing reviews for a chosen retention period",
+        "study": {
+          "authors": "Nicholas J. Cepeda, Edward Vul, Doug Rohrer, John T. Wixted and Harold Pashler",
+          "year": 2008,
+          "published": "2008-11-01",
+          "sample": 1354,
+          "era": "classic"
+        },
+        "summary": "You finish a useful briefing and remember it easily that morning. A month later, the idea feels familiar but the details are gone. Reading the same paragraph repeatedly today may feel productive, yet the timing of the next encounter can matter more than another immediate pass.",
+        "belief": "We often assume the best review interval is one fixed schedule, regardless of whether the information is needed next week or next year.",
+        "experiment": "Cepeda and colleagues taught 1,354 online participants a set of 32 facts. They varied the gap before a review and the delay before a final memory test, using 26 combinations. Some test delays extended to a year. This let them compare review timing against the intended period of retention.",
+        "finding": "Increasing the gap initially helped memory, but excessive gaps reduced it. The best interval grew with the final test delay. The published paper places useful gaps around 20–40% of a week-long delay, compared with roughly 5–10% of a year-long delay.",
+        "why": "An immediate rereading can borrow support from information still active in your mind. A later encounter requires rebuilding access, which can strengthen a usable route back to it. But waiting until the material is almost inaccessible makes review harder. That explains a balance rather than a rule that longer gaps always win.",
+        "examples": [
+          "Revisit one useful work concept after a few days instead of rereading the whole briefing immediately.",
+          "For an exam months away, plan later reviews rather than treating one weekend’s study as permanent learning."
+        ],
+        "soWhat": "Choose your review date from when you will need the knowledge, then adjust using actual recall.",
+        "useThisWeek": "Pick one card, explain it without looking later this week, then schedule another review.",
+        "limits": "The study used short factual answers and people who completed all sessions. A complex skill may need different practice.",
+        "take": "The right gap depends on how long you want to remember.",
+        "terms": [
+          {
+            "term": "retention",
+            "meaning": "Keeping information available for later use."
+          }
+        ],
+        "image": null,
+        "photo": "Spaced repetition",
+        "sources": [
+          {
+            "label": "Spacing",
+            "url": "https://files.eric.ed.gov/fulltext/ED505660.pdf",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Published study abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+            "accessedOn": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-reading-aloud",
+        "rank": 2,
+        "label": "20 Dec 2026 · classic",
+        "headline": "Say selected words aloud to give memory another cue",
+        "concept": "The production effect in word recognition",
+        "study": {
+          "authors": "Colin M. MacLeod, Nigel Gopie, Kathleen L. Hourihan, Karen R. Neary and Jason D. Ozubko",
+          "year": 2010,
+          "published": "2010-05-01",
+          "sample": 44,
+          "era": "classic"
+        },
+        "summary": "You silently read a list of unfamiliar names and struggle to remember which ones were there. A few names you said aloud feel easier to recognise later. The extra cue is not simply louder information: it includes the memory of producing that particular word yourself.",
+        "belief": "We might assume speaking every line must improve learning equally, or that hearing any sound alongside a word is enough.",
+        "experiment": "MacLeod and colleagues tested 23 students in one experiment and 21 in its replication. Students read some words aloud and others silently, then judged which test words they had studied. Later experiments changed whether whole lists were spoken and whether the response was specific to the word.",
+        "finding": "Across the first two experiments, recognition was 76.0% for aloud words and 59.8% for silently read words. The original series found the advantage mainly when spoken and silent items appeared in the same list. Saying everything aloud did not produce the same comparison advantage.",
+        "why": "Memory can use evidence about how something was encountered. A particular speaking action supplies a cue that a silent word lacks. The contrast helps selected items stand out, so the mechanism is different from merely making more effort. It also explains why an indiscriminate read-aloud routine may not recreate the original result.",
+        "examples": [
+          "When learning product names for a meeting, say the few most important ones aloud.",
+          "Use selected spoken cues for a short vocabulary list, then test recognition later."
+        ],
+        "soWhat": "Use the technique selectively, and check memory rather than assuming fluency means learning.",
+        "useThisWeek": "Speak a few target terms from a short list and compare later recall with silent items.",
+        "limits": "These were student word-recognition experiments, not proof that reading whole textbooks aloud improves understanding.",
+        "take": "A distinctive action can give a memory another way back.",
+        "terms": [
+          {
+            "term": "production effect",
+            "meaning": "A memory benefit from producing selected material aloud."
+          }
+        ],
+        "image": null,
+        "photo": "Memory",
+        "sources": [
+          {
+            "label": "Production",
+            "url": "https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf",
+            "accessedOn": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-observer-perspective",
+        "rank": 3,
+        "label": "20 Dec 2026 · classic",
+        "headline": "An observer’s perspective can change how conflict feels",
+        "concept": "Self-distanced reflection after recalling anger",
+        "study": {
+          "authors": "Özlem Ayduk and Ethan Kross",
+          "year": 2008,
+          "published": "2008-03-01",
+          "sample": 90,
+          "era": "classic"
+        },
+        "summary": "You replay an argument, hoping to understand it, but each replay feels like another round of the fight. Reflection and reliving can look similar from outside. The question is whether you can examine the same event while changing the perspective from which you view it.",
+        "belief": "We often assume looking closely at an upsetting memory must either make us more distressed or be avoided entirely.",
+        "experiment": "Ayduk and Kross recruited 90 undergraduates to recall an anger-provoking experience. Participants were assigned to relive it from their own viewpoint or observe a distant version of themselves. They then analysed why they felt that way. Researchers recorded emotional responses and blood pressure, with exclusions and missing sensor data reducing some analyses.",
+        "finding": "Adjusted emotional-reactivity scores averaged 3.05 in the distanced group and 4.01 in the immersed group. Blood-pressure increases were also lower during reflection and recovery. These are laboratory group results, not a guaranteed response for a particular person.",
+        "why": "Changing viewpoint can loosen the sense that the argument is happening again right now. That creates room to describe causes and consequences instead of repeating the original accusation. The event stays the same; the mental position from which it is considered changes. This is different from pretending the event never mattered.",
+        "examples": [
+          "After an ordinary office disagreement, describe what an outside observer would notice before drafting a reply.",
+          "In a minor family conflict, distinguish what happened from the story you immediately told yourself."
+        ],
+        "soWhat": "For everyday disagreements, try a wider view before deciding what action would help.",
+        "useThisWeek": "Write a short neutral account of one minor disagreement, then identify a useful next step.",
+        "limits": "The sample was young and the task brief. The experiment does not establish long-term treatment effects or suitability for traumatic memories.",
+        "take": "Understanding an argument need not mean reliving it from inside.",
+        "terms": [
+          {
+            "term": "self-distancing",
+            "meaning": "Viewing your experience from an observer’s perspective."
+          }
+        ],
+        "image": null,
+        "photo": "Emotion regulation",
+        "sources": [
+          {
+            "label": "Distance",
+            "url": "https://sites.lsa.umich.edu/emotion-selfcontrol-psych/wp-content/uploads/sites/1322/2024/07/Ayduk-and-Kross-Enhancing-the-Pace-of-Recovery-2008.pdf",
+            "accessedOn": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-nature-creative-test",
+        "rank": 4,
+        "label": "20 Dec 2026 · recent",
+        "headline": "Feeling creative and producing more ideas are different outcomes",
+        "concept": "Nature exposure, movement and creative self-perception",
+        "study": {
+          "authors": "Maral Jafari Ranjbar, Yongyeon Cho, Sarah Zenti and Stephen B. Gilbert",
+          "year": 2026,
+          "published": "2026-01-12",
+          "sample": 64,
+          "era": "recent"
+        },
+        "summary": "A short outdoor break leaves you feeling refreshed and more imaginative. A virtual forest can feel refreshing too. But feeling more creative and producing more unusual ideas are different outcomes. A recent study measured both, then revealed why the comparison needs careful interpretation.",
+        "belief": "We may assume a change in creative confidence proves an equal change in actual idea generation, or that two nature experiences differ only in scenery.",
+        "experiment": "The researchers assigned 64 university students to physical nature or virtual nature using alternating sign-ups. Thirty went outdoors and 34 used the virtual setting. Exposure lasted three minutes. They measured unusual uses for objects, perceived creativity and restoration. The outdoor group walked, while the virtual group remained stationary.",
+        "finding": "The outdoor group’s idea-task score rose from 12.67 to 14.80. The virtual group’s increase was smaller and uncertain. Both groups reported higher creative self-perception, but their changes in that measure did not clearly differ from each other.",
+        "why": "A change of surroundings can interrupt a narrow train of thought, while movement may also influence how ideas develop. Because the conditions differed in movement as well as environment, the result cannot isolate scenery alone. The useful lesson is to measure the actual outcome you care about, alongside how the experience feels.",
+        "examples": [
+          "For a workshop, count distinct usable ideas rather than only asking whether participants enjoyed the break.",
+          "Compare your own idea notes after a short walk with a similar seated break."
+        ],
+        "soWhat": "An outdoor break may be worth trying without treating it as a proven creativity prescription.",
+        "useThisWeek": "Try a brief walk before one brainstorming task and record the ideas you actually use.",
+        "limits": "The study was small, lacked full random assignment and had no equivalent walking condition indoors.",
+        "take": "Feeling inspired and demonstrating creativity should be measured separately.",
+        "terms": [
+          {
+            "term": "creative self-perception",
+            "meaning": "How creative someone believes themselves to be."
+          }
+        ],
+        "image": null,
+        "photo": "Creativity",
+        "sources": [
+          {
+            "label": "Nature",
+            "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1706001/full",
+            "accessedOn": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-20-ai-music-confidence",
+        "rank": 5,
+        "label": "20 Dec 2026 · recent",
+        "headline": "AI-assisted music students reported more confidence, not proven mastery",
+        "concept": "AI-supported collaboration and perceived creative competence",
+        "study": {
+          "authors": "Ziqiu Zhuang and Xue Li",
+          "year": 2026,
+          "published": "2026-01-06",
+          "sample": 405,
+          "era": "recent"
+        },
+        "summary": "A beginner can produce an impressive musical draft with an AI tool and suddenly feel capable of composing. That feeling may support further practice. It also raises a different question: did the person’s independent skill improve, or did the supported experience mainly change their confidence?",
+        "belief": "We often treat a polished assisted output, a confident learner and a better independent performer as though they were the same result.",
+        "experiment": "Zhuang and Li studied 405 music students at one Chinese university in a course involving collaborative creation. Classes were assigned to AI-supported or comparison conditions, and students completed questionnaires about interest, confidence and perceived competence. The teaching programme ran over thirteen weeks. The paper combines group comparisons with relationships between questionnaire measures.",
+        "finding": "The AI-supported group reported perceived creative competence of 4.30, compared with 3.20 in the comparison group. Creative confidence was 4.24 versus 2.62. These are self-report scores; the reported comparisons do not establish an equally large improvement on an independent composition test.",
+        "why": "A tool can lower the barrier between an idea and a draft, giving someone quicker feedback and more reasons to keep working. That can change motivation even before underlying skills catch up. To understand learning, the next assessment should separate supported performance, self-belief and what a person can do without assistance.",
+        "examples": [
+          "In an AI music workshop, keep one short composition task without the tool.",
+          "At work, ask someone to explain and revise an AI-assisted draft rather than judging the polished output alone."
+        ],
+        "soWhat": "Confidence is useful evidence about the experience, but it is not a complete skill assessment.",
+        "useThisWeek": "Keep an unassisted before-and-after task whenever you test a new learning tool.",
+        "limits": "The study used one university and questionnaire outcomes. Teaching support and tool use were bundled together.",
+        "take": "A helpful tool can build confidence before it proves independent competence.",
+        "terms": [
+          {
+            "term": "self-efficacy",
+            "meaning": "Belief that you can carry out a particular task."
+          }
+        ],
+        "image": null,
+        "photo": "Music education",
+        "sources": [
+          {
+            "label": "Music",
+            "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1709513/full",
+            "accessedOn": "2026-12-20"
+          }
+        ]
+      }
+    ],
+    "marketing": [
+      {
+        "id": "2026-12-20-phonepe-role-reversal",
+        "rank": 1,
+        "label": "India · 20 Dec 2026",
+        "headline": "PhonePe’s family films reverse who gets to give financial advice",
+        "crux": "PhonePe Invest’s campaign uses familiar family roles to make financial independence approachable; the films do not establish investment performance or campaign sales results.",
+        "summary": "PhonePe Invest and Ogilvy India use family role reversals in the renamed platform’s first campaign. A son surprises his mother by investing independently; another film shows a husband explaining his financial decision. Reported this week, the films connect the platform’s Portfolio Optimiser with the message Smart Investing Sab Ke Liye. The agency is Ogilvy India, with Amit Sharma directing through Chrome Pictures.",
+        "why": "People often borrow confidence from someone familiar, even when that person lacks specialist knowledge. The story makes a change in that relationship visible before introducing the tool. That is a creative use of social roles, not evidence that an app removes investment risk.",
+        "soWhat": "Marketers can dramatise the hesitation their product addresses through a recognisable interaction rather than lead with a feature list.",
+        "take": "The role reversal makes the proposition understandable; financial claims still need their own evidence.",
+        "watch": "Check published brand-lift, adoption or conversion results; none were supplied in the reports.",
+        "terms": [],
+        "image": null,
+        "photo": "PhonePe",
+        "sources": [
+          {
+            "label": "Phonepe",
+            "url": "https://www.medianews4u.com/phonepe-invest-launches-first-campaign-with-ogilvy-india-to-make-smart-investing-more-approachable/",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "region": "India",
+        "brand": "PhonePe Invest",
+        "agency": "Ogilvy India; Chrome Pictures production, directed by Amit Sharma.",
+        "objective": "Make the rebranded investing platform approachable to first-time investors.",
+        "insight": "Familiar family advice can substitute for financial confidence or expertise.",
+        "channels": "Integrated campaign led by two family-story films.",
+        "results": "No measured campaign reach, brand-lift, customer acquisition or investment outcomes were published."
+      },
+      {
+        "id": "2026-12-20-salad-identity",
+        "rank": 2,
+        "label": "India · 20 Dec 2026",
+        "headline": "Salad Days uses packaging to explain a broader food identity",
+        "crux": "Salad Days’ December rebrand pairs a founder film with clearer packaging; the aim is broader meal relevance, while measured campaign results remain unpublished.",
+        "summary": "Salad Days’ Wildly Good identity, developed with Thought Over Design, moves the brand beyond a salad-only association. The December campaign combines a founder-led film with a new logo, packaging, labels and communication. A nutritional macro bar shows the meal’s protein, carbohydrate, fat and fibre. Reports dated earlier this week and Saturday describe rollout across digital, packaging, outdoor communication and retail.",
+        "why": "A name can create a narrow expectation even after the product range expands. Changing colours alone would leave that expectation intact. Showing what the meals contain and how they are prepared gives the new identity a concrete explanation at the point of choice.",
+        "soWhat": "Marketers can connect a repositioning claim to the pack or interface where customers actually compare options.",
+        "take": "The useful design change is better product understanding, not simply a fresh logo.",
+        "watch": "Check category mix, repeat orders and any published campaign-effectiveness study.",
+        "terms": [],
+        "image": null,
+        "photo": "Salad",
+        "sources": [
+          {
+            "label": "Saladagency",
+            "url": "https://www.impactonnet.com/more-from-impact/salad-days-rebrands-with-wildly-good-campaign-as-salads-fall-to-about-half-of-revenue-18084.html",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Salad",
+            "url": "https://www.medianews4u.com/salad-days-unveils-wildly-good-campaign-to-introduce-refreshed-brand-identity/",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "region": "India",
+        "brand": "Salad Days",
+        "agency": "Thought Over Design",
+        "objective": "Explain the shift from salad-focused delivery to a broader clean-eating brand.",
+        "insight": "A familiar category name can constrain how customers see an expanded range.",
+        "channels": "Founder-led Instagram film, packaging, nutritional labels, digital, outdoor and retail rollout.",
+        "results": "No measured campaign impact was published; rollout plans are not results."
+      },
+      {
+        "id": "2026-12-20-siren-family",
+        "rank": 3,
+        "label": "India · 20 Dec 2026",
+        "headline": "Siren makes the family’s informal tech helper its campaign hero",
+        "crux": "Siren’s debut film recognises relatives who help others avoid scams; its family-support proposition needs consent, privacy and evidence of effectiveness.",
+        "summary": "Bureau’s SirenHaiNa campaign centres on the family member who checks a suspicious parcel message or helps a parent with a fake pension alert. The film accompanies the scam-safety app’s launch, first reported Thursday and covered again Saturday. The brand positions Siren as backup for that informal protector, with a consent-based family feature. The reports do not name a separate creative agency.",
+        "why": "Fear-based fraud messages can leave people ashamed or passive. Recognising an existing helpful role gives the audience an identity and a practical next step. That is a plausible behavioural interpretation of the creative; no study in the campaign report proves reduced victimisation.",
+        "soWhat": "Marketers can support a real household habit rather than inventing a new behaviour, while keeping privacy promises precise.",
+        "take": "The encouraging tone is useful only if the product respects the people being helped.",
+        "watch": "Check published adoption, false-alert rates and independently measured prevention outcomes.",
+        "terms": [],
+        "image": null,
+        "photo": "Cybercrime",
+        "sources": [
+          {
+            "label": "Siren",
+            "url": "https://www.medianews4u.com/bureau-launches-consumer-scam-safety-app-siren-with-debut-campaign-sirenhaina/",
+            "accessedOn": "2026-12-20"
+          },
+          {
+            "label": "Sirenearly",
+            "url": "https://www.mediainfoline.com/advertising/siren-debut-brand-campaign-sirenhaina",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "region": "India",
+        "brand": "Siren / Bureau",
+        "agency": "Not identified in the campaign reports.",
+        "objective": "Introduce consumer scam-safety and consent-based support for adult families.",
+        "insight": "Families already turn to an informal tech protector when a message feels suspicious.",
+        "channels": "Brand film and digital launch communication linked to the app and family feature.",
+        "results": "No measured campaign reach, adoption or prevented-loss results were published."
+      },
+      {
+        "id": "2026-12-20-jetstar-human-star",
+        "rank": 4,
+        "label": "Global · 20 Dec 2026",
+        "headline": "Jetstar gives viewers a shared job in a live stunt",
+        "crux": "Jetstar’s live Christmas-tree stunt links audience likes to a participant’s reward; reported engagement is not a count of travellers or bookings.",
+        "summary": "Jetstar and Thinkerbell put participant Tamika McCoy on top of a Christmas tree at Sydney’s Overseas Passenger Terminal for Be a Star. A four-hour livestream asked viewers to help her reach a likes target to win a year of flights. Campaign Brief’s Friday report attributes 4.2 million likes in four hours to the activation. That is reported engagement, not unique people reached or tickets sold.",
+        "why": "The airline’s star name, its familiar jump and a Christmas decoration create one simple visual joke. Giving viewers a shared task turns observation into participation. The target supplies progress, while the reward belongs to a recognisable person rather than an abstract brand metric.",
+        "soWhat": "Marketers can build a clear audience action into live content and decide in advance what business outcome would count as success.",
+        "take": "The stunt connects to the brand, but likes alone cannot prove commercial value.",
+        "watch": "Check independent audience measures and any published booking or brand-lift effect.",
+        "terms": [],
+        "image": null,
+        "photo": "Jetstar",
+        "sources": [
+          {
+            "label": "Jetstar",
+            "url": "https://campaignbrief.com/jetstar-puts-a-human-on-top-of-a-christmas-tree-in-new-be-a-star-activation-via-thinkerbell/",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "region": "Global",
+        "brand": "Jetstar",
+        "agency": "Thinkerbell",
+        "objective": "Create festive participation around the airline’s star identity.",
+        "insight": "A visible person and shared target can make a simple interaction feel consequential.",
+        "channels": "Live Sydney activation, hosted livestream and audience likes.",
+        "results": "Campaign Brief reports 4.2 million likes in four hours; no unique-reach, incremental-booking or sales result was published."
+      },
+      {
+        "id": "2026-12-20-greyhound-people",
+        "rank": 5,
+        "label": "Global · 20 Dec 2026",
+        "headline": "Greyhound turns regional coach travel into three human stories",
+        "crux": "Greyhound Australia’s new campaign chapter follows people travelling for different reasons; the common product is connection, with no published effectiveness result.",
+        "summary": "Greyhound Australia’s Heartbeat: People and Connection, reported Friday, follows a grandmother, a student and a travelling couple. A combined film introduces the journeys before individual passenger stories explore their reasons for travelling. Production and post-production are credited to All is Light; the report does not name a separate creative agency. It extends a platform introduced earlier in the year rather than launching an entirely new brand.",
+        "why": "An intercity coach is usually described through routes, seats and fares. Showing the person behind the trip makes the same service relevant to several needs without pretending everyone wants the same experience. The emotional idea remains tied to the actual function of getting people somewhere.",
+        "soWhat": "Marketers can use distinct customer situations to explain one shared benefit, while keeping practical product information easy to find.",
+        "take": "The campaign’s strength is a human reason to care about a functional service.",
+        "watch": "Check route-level consideration, bookings or other published campaign results.",
+        "terms": [],
+        "image": null,
+        "photo": "Greyhound Australia",
+        "sources": [
+          {
+            "label": "Greyhound",
+            "url": "https://campaignbrief.com/greyhound-australia-puts-people-at-the-heart-of-its-latest-heartbeat-of-australia-campaign/",
+            "accessedOn": "2026-12-20"
+          }
+        ],
+        "region": "Global",
+        "brand": "Greyhound Australia",
+        "agency": "Separate creative agency uncredited; All is Light produced and handled post-production.",
+        "objective": "Build the existing brand platform around passengers and regional connections.",
+        "insight": "Every functional journey serves a personal reason that can make the service meaningful.",
+        "channels": "Combined campaign video followed by individual passenger-story films.",
+        "results": "No quantified audience, booking or effectiveness results were published."
+      }
+    ]
+  }
+}
