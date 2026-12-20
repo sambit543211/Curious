@@ -1,0 +1,9 @@
+Publishing 2026-12-20 failed at 09:52 IST. Fix the draft and save it again.
+
+file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454
+  if (problems.length) throw new Error(problems.join('\n'));
+                             ^
+
+Error: 2026-12-20-dixon: plain words please: "utilisation": say "use"
+
+Node.js v22.24.0
