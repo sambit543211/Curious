@@ -1,9 +1,9 @@
-Publishing 2026-12-20 failed at 09:52 IST. Fix the draft and save it again.
+Publishing 2026-12-20 failed at 09:55 IST. Fix the draft and save it again.
 
-file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454
-  if (problems.length) throw new Error(problems.join('\n'));
-                             ^
+file:///home/runner/work/Curious/Curious/lib/edition-v2.js:416
+    if (!list.includes(written.symbol)) throw new Error((written.symbol ?? 'Stock card ' + (index + 1)) + ' was not chosen by the selection code for the ' + (group === 'dip' ? '52-week-low cards (1-2)' : 'quality cards (3-5)') + '. Chosen: ' + (list.join(', ') || 'none'));
+                                              ^
 
-Error: 2026-12-20-dixon: plain words please: "utilisation": say "use"
+Error: INDIAMART was not chosen by the selection code for the 52-week-low cards (1-2). Chosen: none
 
 Node.js v22.24.0
