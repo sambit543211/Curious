@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-21",
+  "timestamp": "2026-12-21T09:48:56+05:30",
+  "retrievedAt": "2026-12-21T09:48:56+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "Nse",
+      "url": "https://www.nseindia.com/api/allIndices",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Sensex",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Close",
+      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-21-nifty-stuck-in-tight-tug-of-war-range-can-bulls-hit-26-100-12491168",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Flows",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Oil",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Gold",
+      "url": "https://www.ibjarates.com/",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Fbil",
+      "url": "https://www.fbil.org.in/",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Marketnews",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-rise-early-analysts-expect-further-consolidation-2026-12-21/",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Live",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-dow-jones-nasdaq-us-markets-crude-oil-rupee-stocks-in-focus-4415548/",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Krishna",
+      "url": "https://krishna.build/assets/docs/Red_Herring_Prospectus.pdf?v=1",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Carlsberg",
+      "url": "https://secure.icicidirect.com/Trading/Ipo/StaticData/CRB-NEWIPO-IPO.pdf",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "label": "Ipos",
+      "url": "https://www.livemint.com/market/ipo/upcoming-ipos-this-week-dec-21-25-sagar-defence-krishna-buildspace-supreet-3-more-price-band-issue-size-key-date-11797753907181.html",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25617.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "level": 25728.55
+        },
+        {
+          "date": "2026-12-14",
+          "level": 25931.5
+        },
+        {
+          "date": "2026-11-20",
+          "level": 25800.6
+        }
+      ],
+      "observedAt": "2026-12-21T09:46:00+05:30",
+      "retrievedAt": "2026-12-21T09:48:56+05:30",
+      "note": "NSE observation 09:46 IST. Prior-year-end close unavailable; YTD omitted."
+    },
+    "Bank Nifty": {
+      "level": 63263.8,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "level": 63909.6
+        },
+        {
+          "date": "2026-12-14",
+          "level": 64391.65
+        },
+        {
+          "date": "2026-11-20",
+          "level": 64635.2
+        }
+      ],
+      "observedAt": "2026-12-21T09:46:00+05:30",
+      "retrievedAt": "2026-12-21T09:48:56+05:30",
+      "note": "NSE observation 09:46 IST. Prior-year-end close unavailable; YTD omitted."
+    },
+    "Nifty Midcap 150": {
+      "level": 22622.2,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "level": 22859.25
+        },
+        {
+          "date": "2026-12-14",
+          "level": 22825.1
+        },
+        {
+          "date": "2026-11-20",
+          "level": 22750.8
+        }
+      ],
+      "observedAt": "2026-12-21T09:46:00+05:30",
+      "retrievedAt": "2026-12-21T09:48:56+05:30",
+      "note": "NSE observation 09:46 IST. Prior-year-end close unavailable; YTD omitted."
+    },
+    "Nifty Smallcap 250": {
+      "level": 18019.7,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "level": 18164.15
+        },
+        {
+          "date": "2026-12-14",
+          "level": 18078.8
+        },
+        {
+          "date": "2026-11-20",
+          "level": 17785.5
+        }
+      ],
+      "observedAt": "2026-12-21T09:46:00+05:30",
+      "retrievedAt": "2026-12-21T09:48:56+05:30",
+      "note": "NSE observation 09:46 IST. Prior-year-end close unavailable; YTD omitted."
+    },
+    "India VIX": {
+      "level": 13.98,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "level": 13.39
+        },
+        {
+          "date": "2026-12-14",
+          "level": 14.97
+        },
+        {
+          "date": "2026-11-20",
+          "level": 17.32
+        }
+      ],
+      "observedAt": "2026-12-21T09:46:00+05:30",
+      "retrievedAt": "2026-12-21T09:48:56+05:30",
+      "note": "NSE observation 09:46 IST. Prior-year-end close unavailable; YTD omitted."
+    },
+    "Sensex": {
+      "level": 83334.62,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "level": 83654.4
+        }
+      ],
+      "observedAt": "2026-12-21T09:33:54+05:30",
+      "retrievedAt": "2026-12-21T09:48:56+05:30",
+      "note": "Delayed Yahoo/BSE observation 09:33:54 IST, collected 09:48:56; not simultaneous with NSE. Longer historical baselines unavailable."
+    },
+    "₹/US$": {
+      "url": "https://www.fbil.org.in/",
+      "unavailableReason": "FBIL page supplied no readable dated quote at collection. No replacement from a different date is shown."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.fbil.org.in/",
+      "unavailableReason": "FBIL page supplied no readable dated quote at collection. No replacement from a different date is shown."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.ibjarates.com/",
+      "unavailableReason": "Monday AM/PM rates not posted at collection. The latest dated PM benchmark is Friday; it is discussed separately, not shown as a Monday quote."
+    },
+    "Brent": {
+      "level": 90.5,
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "history": [],
+      "observedAt": "2026-12-21T06:46:00+05:30",
+      "retrievedAt": "2026-12-21T09:48:56+05:30",
+      "note": "Reuters Brent futures, USD/barrel, 01:16 GMT / 06:46 IST. Earlier than equity quotes; prior settlement not separately obtained, so daily comparison omitted."
+    }
+  },
+  "facts": [
+    {
+      "value": 4126.17,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": -150.79,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 25617.25,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 25728.55,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 0.43,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 2.37,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 0.89,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 0.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 83334.62,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 83654.4,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 0.38,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 4.5,
+      "url": "https://www.reuters.com/world/india/indian-shares-may-rise-early-analysts-expect-further-consolidation-2026-12-21/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 900,
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-dow-jones-nasdaq-us-markets-crude-oil-rupee-stocks-in-focus-4415548/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 90.82,
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-dow-jones-nasdaq-us-markets-crude-oil-rupee-stocks-in-focus-4415548/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 90.5,
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 0.53,
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 124974,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "value": 125548,
+      "url": "https://www.ibjarates.com/",
+      "asOf": "2026-12-17"
+    }
+  ],
+  "flows": {
+    "fii": 4126.17,
+    "dii": -150.79,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-18",
+    "unavailableReason": "Friday daily cash-market flows available. Complete dated December cumulative totals unavailable; no MTD estimate shown."
+  },
+  "niftyPE": {
+    "now": 20.96,
+    "median5y": null,
+    "url": "https://www.nseindia.com/api/allIndices",
+    "asOf": "2026-12-21",
+    "unavailableReason": "Current NSE ratio available; a matching five-year daily median was not obtained. No valuation-history comparison is shown."
+  }
+}
