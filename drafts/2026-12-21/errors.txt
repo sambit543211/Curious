@@ -1,9 +1,0 @@
-Publishing 2026-12-21 failed at 09:57 IST. Fix the draft and save it again.
-
-file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454
-  if (problems.length) throw new Error(problems.join('\n'));
-                             ^
-
-Error: 2026-12-21-ipo-calendar: invalid glossary
-
-Node.js v22.24.0

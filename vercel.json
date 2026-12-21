@@ -46,11 +46,15 @@
     "remotePatterns": [
       {
         "protocol": "https",
-        "hostname": "about.fb.com"
+        "hostname": "akm-img-a-in.tosshub.com"
       },
       {
         "protocol": "https",
         "hostname": "assets-cdn.kathmandupost.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "assets.claude.com"
       },
       {
         "protocol": "https",
@@ -66,19 +70,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "cdn.mos.cms.futurecdn.net"
-      },
-      {
-        "protocol": "https",
-        "hostname": "cdn.prod.website-files.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "claude.com"
       },
       {
         "protocol": "https",
-        "hostname": "d2csxpduxe849s.cloudfront.net"
+        "hostname": "corporate.truecaller.com"
       },
       {
         "protocol": "https",
@@ -91,6 +87,10 @@
       {
         "protocol": "https",
         "hostname": "fdn.gsmarena.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "gcaptain.com"
       },
       {
         "protocol": "https",
@@ -118,10 +118,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "img.etimg.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "img.sbs.co.kr"
       },
       {
@@ -138,10 +134,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "media.internazionale.it"
-      },
-      {
-        "protocol": "https",
         "hostname": "media.licdn.com"
       },
       {
@@ -154,11 +146,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "platform.theverge.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "res.infoq.com"
+        "hostname": "opengraph.githubassets.com"
       },
       {
         "protocol": "https",
@@ -175,10 +163,6 @@
       {
         "protocol": "https",
         "hostname": "static.pib.gov.in"
-      },
-      {
-        "protocol": "https",
-        "hostname": "static.themoscowtimes.com"
       },
       {
         "protocol": "https",
@@ -218,11 +202,23 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.bcci.tv"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.deccanchronicle.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.devdiscourse.com"
       },
       {
         "protocol": "https",
         "hostname": "www.frontiersin.org"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.indiancooperative.com"
       },
       {
         "protocol": "https",
@@ -243,6 +239,10 @@
       {
         "protocol": "https",
         "hostname": "www.tovima.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.unb.com.bd"
       }
     ]
   }
