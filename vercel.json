@@ -58,10 +58,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "bsmedia.business-standard.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "campaignbrief.com"
       },
       {
@@ -70,7 +66,19 @@
       },
       {
         "protocol": "https",
-        "hostname": "claude.com"
+        "hostname": "cdn.beebom.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.openai.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.sanity.io"
+      },
+      {
+        "protocol": "https",
+        "hostname": "cdn.videocardz.com"
       },
       {
         "protocol": "https",
@@ -86,19 +94,19 @@
       },
       {
         "protocol": "https",
+        "hostname": "ddindia.co.in"
+      },
+      {
+        "protocol": "https",
         "hostname": "fdn.gsmarena.com"
       },
       {
         "protocol": "https",
+        "hostname": "gazettetracker.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "gcaptain.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "hermes.media.static.aol.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "hermes.media.transform.aol.com"
       },
       {
         "protocol": "https",
@@ -134,10 +142,6 @@
       },
       {
         "protocol": "https",
-        "hostname": "media.licdn.com"
-      },
-      {
-        "protocol": "https",
         "hostname": "media.nbcnewyork.com"
       },
       {
@@ -154,6 +158,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "sociapanews.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "static.dw.com"
       },
       {
@@ -167,10 +175,6 @@
       {
         "protocol": "https",
         "hostname": "static.toiimg.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "staticprintenglish.theprint.in"
       },
       {
         "protocol": "https",
@@ -194,7 +198,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.apple.com"
+        "hostname": "w3assets.angelone.in"
       },
       {
         "protocol": "https",
@@ -234,11 +238,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.repsol.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.tovima.com"
+        "hostname": "www.tribuneindia.com"
       },
       {
         "protocol": "https",

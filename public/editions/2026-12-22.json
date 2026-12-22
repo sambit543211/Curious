@@ -1,0 +1,3005 @@
+{
+  "version": 2,
+  "stockLayout": "dip-quality",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-22T04:27:39.468Z",
+  "publicationMode": "morning",
+  "top3": [
+    {
+      "cardId": "2026-12-22-kuwait-threats",
+      "line": "Iran claims a Kuwait strike as Gulf operational risks rise."
+    },
+    {
+      "cardId": "2026-12-22-foreigners-order",
+      "line": "India’s new immigration order restricts foreigners’ participation in protests."
+    },
+    {
+      "cardId": "2026-12-22-un-caretaker",
+      "line": "The UN Security Council recommends Catherine Pollard as temporary caretaker."
+    }
+  ],
+  "stockSelection": {
+    "session": "2026-12-21",
+    "fundamentalsDate": "2026-12-19",
+    "counts": {
+      "universe": 494,
+      "verified": 494,
+      "passed": 66,
+      "buyOrWait": 58,
+      "heldBack": 41,
+      "dipEligible": 3
+    }
+  },
+  "sections": {
+    "india": [
+      {
+        "id": "2026-12-22-foreigners-order",
+        "rank": 1,
+        "label": "22 Dec 2026",
+        "headline": "New immigration order restricts foreigners’ participation in protests",
+        "crux": "India has added protest restrictions to its immigration rules, including for OCI cardholders; foreign residents need to understand the changed conditions.",
+        "summary": "Foreign nationals living in India face new restrictions on political activity. Monday’s immigration order bars participation in protests, marches, strikes or agitation against the State or its development works. Such participation can also affect permission to enter or stay. It separately limits Overseas Citizen of India cardholders to permitted activities. The order took effect on publication; it is not merely a proposal.",
+        "why": "An OCI card is a form of immigration status, not Indian citizenship. Connecting public activity to permission to remain makes the consequences different for foreign residents. The exact wording, enforcement guidance and any court review matter more than a broad social-media description.",
+        "soWhat": "Foreign employees, students and OCI families should check their status conditions before joining public campaigns or organising events.",
+        "take": "Wide powers need clear boundaries that people can understand before acting.",
+        "watch": "Check Home Ministry implementation guidance and any court challenge to the order.",
+        "terms": [
+          {
+            "term": "OCI",
+            "meaning": "Overseas Citizen of India, an immigration status."
+          }
+        ],
+        "image": {
+          "url": "https://gazettetracker.com/static/og-card.png",
+          "credit": "Photo: Gazette Tracker",
+          "alt": "Immigration and Foreigners (Second Amendment) Order, 2026",
+          "sourceUrl": "https://gazettetracker.com/g/CG-DL-E-21122026-278976",
+          "auto": true
+        },
+        "photo": "Ministry of Home Affairs (India)",
+        "sources": [
+          {
+            "label": "Indian Express · Home Ministry order",
+            "url": "https://indianexpress.com/article/india/centres-protest-curbs-foreigners-barred-from-protests-strikes-and-marches-against-government-11015521/"
+          },
+          {
+            "label": "Gazette text · 21 December",
+            "url": "https://gazettetracker.com/g/CG-DL-E-21122026-278976"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-22-gst-introduced",
+        "rank": 2,
+        "label": "22 Dec 2026",
+        "headline": "GST bills move from a planned agenda into Parliament",
+        "crux": "Three GST amendment bills were introduced, but businesses still need passage and effective dates before treating proposed relief as current law.",
+        "summary": "The government introduced three Goods and Services Tax amendment bills in the Lok Sabha on Monday. That advances yesterday’s planned agenda into a formal legislative step. Both Houses then adjourned after protests. Ministers also briefed Parliament on recent overseas visits and trade agreements. Introduction lets lawmakers examine the text; it does not, by itself, change what a business must do today.",
+        "why": "Tax administration and market access work through different legal steps. A speech about trade opportunities does not create an export order, and a bill needs approval before its protections become usable. Short parliamentary sessions make scrutiny time especially valuable.",
+        "soWhat": "Businesses should track the final tax text and treaty implementation notices before changing dispute-handling or export plans.",
+        "take": "A completed procedural step is progress; the operational details still decide its value.",
+        "watch": "Check today’s debate, amendments and the government’s proposed commencement provisions.",
+        "terms": [
+          {
+            "term": "GST",
+            "meaning": "Goods and Services Tax on supplies."
+          },
+          {
+            "term": "Lok Sabha",
+            "meaning": "The elected lower house of Parliament."
+          }
+        ],
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Jawaharal_Nehru_and_other_members_taking_pledge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Jawaharal Nehru and other members taking pledge",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Parliament_of_India",
+          "auto": true
+        },
+        "photo": "Parliament of India",
+        "sources": [
+          {
+            "label": "Akashvani · Parliament proceedings",
+            "url": "https://newsonair.gov.in/winter-session-begins-amid-opposition-uproar-key-bills-including-gst-amendment-bills-introduced-in-lok-sabha/"
+          },
+          {
+            "label": "Wikipedia · Parliament of India",
+            "url": "https://en.wikipedia.org/wiki/Parliament_of_India"
+          }
+        ],
+        "beat": "policy"
+      },
+      {
+        "id": "2026-12-22-upi-fraud",
+        "rank": 3,
+        "label": "22 Dec 2026",
+        "headline": "Reported UPI fraud losses already exceed last year’s total",
+        "crux": "Reported UPI fraud reached about ₹1,701 crore in eight months, above the previous full year; account safeguards deserve regular attention.",
+        "summary": "UPI lets people transfer money instantly between bank accounts. Parliament was told Monday that reported fraud involving it reached ₹1,701.29 crore from April through November. The previous full financial year recorded ₹1,300.43 crore. The new partial-year amount is already larger, but these are different-length periods. The figures measure reported losses, not the chance that any individual payment will fail.",
+        "why": "More use can increase the number of opportunities for criminals, while reporting practices also affect recorded totals. That means a loss total alone cannot tell us whether fraud per transaction rose. Banks combine device checks, authentication and alerts to reduce exposure.",
+        "soWhat": "Review payment limits and unfamiliar collection requests. Contact your bank immediately after an unauthorised transfer rather than waiting for certainty.",
+        "take": "Convenient payments need deliberate checks at the moment money leaves your account.",
+        "watch": "Check the next comparable-period loss figures and banks’ customer-control changes.",
+        "terms": [
+          {
+            "term": "UPI",
+            "meaning": "Instant bank-to-bank payments using a shared interface."
+          }
+        ],
+        "image": {
+          "url": "https://im.rediff.com/1200-630/money/2013/aug/20bank6.jpg",
+          "credit": "Photo: rediff.com",
+          "alt": "",
+          "sourceUrl": "https://www.rediff.com/business/report/upi-frauds-worth-rs-1701-cr-reported-in-first-8-months-of-fy27/20261221.htm",
+          "auto": true
+        },
+        "photo": "Unified Payments Interface",
+        "sources": [
+          {
+            "label": "PTI / Rediff · Finance Ministry reply",
+            "url": "https://www.rediff.com/business/report/upi-frauds-worth-rs-1701-cr-reported-in-first-8-months-of-fy27/20261221.htm"
+          }
+        ],
+        "beat": "business",
+        "economicData": true,
+        "previousValue": "₹1,300.43 crore in full FY2025–26.",
+        "trend": "April–November FY2026–27 losses exceed the previous full year; periods differ.",
+        "keyNumber": {
+          "value": "₹1,701 crore",
+          "label": "Reported eight-month fraud"
+        }
+      },
+      {
+        "id": "2026-12-22-safety-accountability",
+        "rank": 4,
+        "label": "22 Dec 2026",
+        "headline": "Mine families demand answers while Delhi investigates a deadly crash",
+        "crux": "Chinakuri families dispute recovery delays and compensation; a separate Delhi bus crash has triggered an inquiry, keeping public-safety accountability in focus.",
+        "summary": "At West Bengal’s Chinakuri mine, teams have located 50 bodies and recovered 36, Reuters reports Tuesday. Families protested over delays and alleged changes to promised support; the ministry and operator had not answered those allegations. Separately, Delhi police reported seven deaths and about 36 injuries after a bus struck vehicles at a traffic signal. The driver was detained and an investigation opened.",
+        "why": "Rescue, identification, compensation and prevention are separate duties. Publishing a toll does not settle who remains missing or what support a family receives. In transport, early accounts of speed still need examination alongside vehicle condition, operating practices and road design.",
+        "soWhat": "Affected families need named contact points, written assistance terms and dependable updates, rather than conflicting verbal assurances.",
+        "take": "Accountability means closing the information gaps while investigators establish responsibility.",
+        "watch": "Check recovery and identification updates, written compensation orders and the bus inquiry’s findings.",
+        "terms": [],
+        "image": {
+          "url": "https://ddindia.co.in/wp-content/uploads/2026/12/20261221665L-scaled.jpg",
+          "credit": "Photo: DD India",
+          "alt": "Seven Killed, 36 Injured as DTC Bus Rams Into Vehicles in South Delhi; Driver Detained - DD India",
+          "sourceUrl": "https://ddindia.co.in/2026/12/seven-killed-36-injured-as-dtc-bus-rams-into-vehicles-in-south-delhi-driver-detained/",
+          "auto": true
+        },
+        "photo": "Occupational safety and health",
+        "sources": [
+          {
+            "label": "Reuters · Chinakuri recovery, 22 December",
+            "url": "https://www.reuters.com/world/india/families-patience-wears-thin-india-coal-mine-rescue-enters-10th-day-2026-12-22/"
+          },
+          {
+            "label": "DD India / police briefing",
+            "url": "https://ddindia.co.in/2026/12/seven-killed-36-injured-as-dtc-bus-rams-into-vehicles-in-south-delhi-driver-detained/"
+          }
+        ],
+        "beat": "society"
+      },
+      {
+        "id": "2026-12-22-neighbour-claims",
+        "rank": 5,
+        "label": "22 Dec 2026",
+        "headline": "Neighbouring political claims raise questions, without confirming new actions",
+        "crux": "Hasina narrowed her proposed return dates, while India rejected Pakistan’s mining-attack allegations; statements are not proof of travel or responsibility.",
+        "summary": "Sheikh Hasina now says she may return to Bangladesh between December 25 and 27, according to her party’s statement reported Tuesday. She is currently in India. This is an announced intention, not a completed journey. In a separate diplomatic dispute, India rejected Pakistan’s allegation of involvement in the Reko Diq mining attack. The accusation and denial should not be presented as an independently established account.",
+        "why": "Political leaders can use a deadline or an accusation to shape expectations before an event happens. That can change diplomatic pressure without changing conditions on the ground. For neighbouring countries, the useful distinction is between public messaging and a documented operational step.",
+        "soWhat": "Travellers and cross-border businesses should use official entry and security advice, rather than build plans around political declarations.",
+        "take": "Treat a claimed next step as a question to resolve, not an accomplished fact.",
+        "watch": "Check confirmed travel arrangements, Bangladesh’s official response and any disclosed attack evidence.",
+        "terms": [],
+        "image": {
+          "url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTZjZGQ3YWEwLWZkYjgtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+          "credit": "Photo: The Tribune",
+          "alt": "Sheikh Hasina narrows return window to December 25-27 amid Bangladesh tensions - The Tribune",
+          "sourceUrl": "https://www.tribuneindia.com/news/world/sheikh-hasina-announces-possible-return-to-bangladesh-any-day-between-dec-25-27/amp/",
+          "auto": true
+        },
+        "photo": "South Asia",
+        "sources": [
+          {
+            "label": "ANI / Tribune · party statement",
+            "url": "https://www.tribuneindia.com/news/world/sheikh-hasina-announces-possible-return-to-bangladesh-any-day-between-dec-25-27/amp/"
+          },
+          {
+            "label": "UrduPoint · Indian response",
+            "url": "https://www.urdupoint.com/en/world/india-rejects-pakistan-reko-diq-attack-allegations-2317470.html"
+          }
+        ],
+        "beat": "wildcard"
+      }
+    ],
+    "world": [
+      {
+        "id": "2026-12-22-kuwait-threats",
+        "rank": 1,
+        "label": "22 Dec 2026",
+        "headline": "Iran claims a Kuwait strike as regional risks widen",
+        "crux": "Iran says it targeted US air defences in Kuwait; Kuwait reports responding to threats, while damage and responsibility need independent confirmation.",
+        "summary": "Iran’s Revolutionary Guards say they targeted a US Patriot air-defence system at a Kuwaiti airbase. Kuwait’s army says it is responding to drone and missile threats. Those statements establish an escalation in claims and alerts; they do not independently confirm the claimed damage. Separately in Israel, reports describe a tree set alight near Yair Golan’s home and an Arab driver targeted during protests.",
+        "why": "Air defence protects bases and nearby activity, while uncertainty can affect routes before damage is fully assessed. Domestic unrest adds another kind of risk; it should not be confused with the military confrontation. Cargo owners and airlines react to official restrictions, insurance terms and actual operations.",
+        "soWhat": "For India, Gulf energy imports, freight costs and citizens working in the region make confirmed operational updates especially important.",
+        "take": "Keep claims, observed damage and economic consequences in separate boxes.",
+        "watch": "Check US and Kuwaiti damage assessments, airspace notices and shipping advisories.",
+        "terms": [
+          {
+            "term": "Patriot",
+            "meaning": "A system designed to intercept airborne threats."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/MarinetimeMKuwaitAlshami.jpg/960px-MarinetimeMKuwaitAlshami.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "MarinetimeMKuwaitAlshami",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kuwait",
+          "auto": true
+        },
+        "photo": "Kuwait",
+        "sources": [
+          {
+            "label": "Reuters · statements from Iran and Kuwait",
+            "url": "https://www.reuters.com/world/middle-east/kuwaits-army-says-it-is-responding-hostile-drone-missile-threats-2026-12-21/"
+          },
+          {
+            "label": "Hindustan Times · Israel protests",
+            "url": "https://www.hindustantimes.com/world-news/violent-israel-protests-continue-as-demonstrators-torch-trees-near-deputy-pm-yair-golan-home-assault-arab-driver-eisenkot-netanyahu-101797830955289.html"
+          },
+          {
+            "label": "Wikipedia · Kuwait",
+            "url": "https://en.wikipedia.org/wiki/Kuwait"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "India depends on Gulf energy, shipping routes and the safety of its large expatriate workforce."
+      },
+      {
+        "id": "2026-12-22-un-caretaker",
+        "rank": 2,
+        "label": "22 Dec 2026",
+        "headline": "UN council recommends a caretaker while leadership talks remain deadlocked",
+        "crux": "The Security Council recommended Catherine Pollard for a temporary UN role; the General Assembly still needs to act as succession talks continue.",
+        "summary": "The UN Security Council recommended senior official Catherine Pollard as caretaker leader through February after failing to agree on a permanent successor. António Guterres’s term ends on December 31. The General Assembly is expected to vote in the coming days. This is a recommendation for a temporary arrangement, not the completed selection of a permanent secretary-general.",
+        "why": "Keeping administration running is different from giving a leader a long political mandate. A temporary appointment can preserve continuity while leaving difficult choices unresolved. The deadlock also shows how major powers can limit an institution even when its everyday work must continue.",
+        "soWhat": "India’s diplomats, peacekeepers and aid partners need to track which decisions proceed and which await a lasting leadership settlement.",
+        "take": "Continuity helps, but it cannot replace agreement on the institution’s direction.",
+        "watch": "Check the General Assembly vote and renewed talks on the permanent appointment.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Catherine_Pollard%2C_2025.jpg/960px-Catherine_Pollard%2C_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Catherine Pollard",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Catherine_Pollard",
+          "auto": true
+        },
+        "photo": "Catherine Pollard",
+        "sources": [
+          {
+            "label": "Reuters · UN Security Council vote",
+            "url": "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/"
+          },
+          {
+            "label": "Wikipedia · Catherine Pollard",
+            "url": "https://en.wikipedia.org/wiki/Catherine_Pollard"
+          }
+        ],
+        "beat": "geopolitics",
+        "indiaLink": "India works with the UN on peacekeeping, humanitarian assistance and diplomatic negotiations."
+      },
+      {
+        "id": "2026-12-22-senegal-funding",
+        "rank": 3,
+        "label": "22 Dec 2026",
+        "headline": "Senegal gains a new IMF funding arrangement",
+        "crux": "The IMF approved a lending programme for Senegal, opening immediate access to funds; later reviews will determine how the wider package unfolds.",
+        "summary": "The International Monetary Fund’s board approved a three-year, $2 billion lending arrangement for Senegal on Monday. About $365.6 million becomes immediately accessible, according to the fund’s announcement reported by Reuters. Approval is a concrete funding step. It does not mean the entire package has already arrived, nor that the country’s public-finance challenges have ended.",
+        "why": "A government needs cash when payments come due, but a lending programme also creates future review points. The important distinction is between immediate liquidity and a durable ability to meet obligations. Budget execution and programme conditions will shape what happens after approval.",
+        "soWhat": "Indian exporters with West African exposure should assess the actual buyer, payment protections and country risk, rather than infer safety from one headline.",
+        "take": "New financing buys time; how that time is used determines the lasting benefit.",
+        "watch": "Check the published programme conditions, first disbursement and next board review.",
+        "terms": [
+          {
+            "term": "IMF",
+            "meaning": "International lender that supports countries facing financing problems."
+          },
+          {
+            "term": "liquidity",
+            "meaning": "Cash available to meet payments when due."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AMH-8133-KB_Floor_plan_of_the_fort_on_Goeree.jpg/960px-AMH-8133-KB_Floor_plan_of_the_fort_on_Goeree.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "AMH-8133-KB Floor plan of the fort on Goeree",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Senegal",
+          "auto": true
+        },
+        "photo": "Senegal",
+        "sources": [
+          {
+            "label": "Reuters · IMF board decision",
+            "url": "https://www.reuters.com/world/africa/imf-approves-2-billion-loan-arrangement-senegal-2026-12-22/"
+          },
+          {
+            "label": "Wikipedia · Senegal",
+            "url": "https://en.wikipedia.org/wiki/Senegal"
+          }
+        ],
+        "beat": "economy",
+        "indiaLink": "Country financing conditions matter to Indian firms trading with or bidding for projects in West Africa."
+      },
+      {
+        "id": "2026-12-22-chip-export-bill",
+        "rank": 4,
+        "label": "22 Dec 2026",
+        "headline": "US chip-export bill adds another decision point for AI supply",
+        "crux": "The US House approved tighter chip-export legislation; the president’s decision and implementation details now matter for suppliers and overseas buyers.",
+        "summary": "The US House approved legislation giving Congress more power over advanced chip exports. It also adds tracking requirements against smuggling and seeks wider restrictions by allies on chipmaking equipment sales to China. Reuters says the bill now goes to President Donald Trump for approval. Passage through the House is a real change, but it is not the same as every proposed restriction already being enforced.",
+        "why": "Computing supply depends on permissions as well as factory capacity. Buyers can face longer planning cycles when rules change, while suppliers must establish where products will end up. The effect varies by chip, customer and destination; a broad headline cannot settle each application.",
+        "soWhat": "Indian technology teams should ask suppliers about approved configurations, delivery terms and alternatives before committing to a long computing project.",
+        "take": "A chip’s availability is partly a policy question, not just a price quote.",
+        "watch": "Check the presidential decision, implementing guidance and suppliers’ revised export disclosures.",
+        "terms": [],
+        "image": null,
+        "photo": "Export controls",
+        "sources": [
+          {
+            "label": "Reuters · US House vote",
+            "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
+          }
+        ],
+        "beat": "us-china",
+        "indiaLink": "Indian data centres and software firms depend on international computing supply and export permissions."
+      },
+      {
+        "id": "2026-12-22-sharjah-workers",
+        "rank": 5,
+        "label": "22 Dec 2026",
+        "headline": "Sharjah crash kills workers as Indian consulate offers assistance",
+        "crux": "A truck-bus collision killed twelve people, including Indians; consular support and confirmed identities matter most to affected families.",
+        "summary": "A bus and truck collided in Sharjah in the United Arab Emirates on Monday, killing twelve people and injuring 31. Several Indians were among those killed, according to police and the Indian Consulate’s statement. Officials said they had contacted hospitals and injured Indian nationals and were coordinating assistance. The number of Indian fatalities should not be guessed before identities are confirmed.",
+        "why": "For migrant workers, a serious accident crosses several systems at once: hospitals, employers, insurers and consular offices. Relatives may need help with documentation and travel before the full investigation is complete. Early assistance and a later account of responsibility serve different needs.",
+        "soWhat": "Families should use the Indian Consulate’s official channels to confirm information, and keep employment and insurance records available.",
+        "take": "Fast, accurate support matters more than circulating unconfirmed victim lists.",
+        "watch": "Check consular updates, hospital information and the police investigation into the collision.",
+        "terms": [],
+        "image": {
+          "url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTUwOWIzMmQwLWZkNTItMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+          "credit": "Photo: The Tribune",
+          "alt": "Indian Consulate mourns Sharjah bus-truck crash victims; several Indians among 12 dead - The Tribune",
+          "sourceUrl": "https://www.tribuneindia.com/news/world/indian-consulate-mourns-sharjah-bus-truck-crash-victims-several-indians-among-12-dead/",
+          "auto": true
+        },
+        "photo": "Sharjah",
+        "sources": [
+          {
+            "label": "ANI / Tribune · Indian Consulate statement",
+            "url": "https://www.tribuneindia.com/news/world/indian-consulate-mourns-sharjah-bus-truck-crash-victims-several-indians-among-12-dead/"
+          }
+        ],
+        "beat": "wildcard",
+        "indiaLink": "Indian workers and their families are directly affected; consular assistance links the response across countries."
+      }
+    ],
+    "markets": {
+      "dashboard": {
+        "id": "2026-12-22-market-dashboard",
+        "rank": 1,
+        "label": "22 Dec 2026",
+        "headline": "Indian shares extend their fall despite Wall Street’s stronger close",
+        "crux": "Indian benchmarks are lower after Monday’s one-month lows, with oil risk and foreign selling weighing; the NSE and Sensex observations have different times.",
+        "summary": "Indian shares are lower in this morning’s collection: Nifty is at 25,435.40, down 0.50% from Monday’s 25,562.55 close. The delayed Sensex observation is 82,776.26, down about 0.60% from 83,277.82, and predates the NSE reading. Reuters attributes the wider caution to profit-taking after November’s rally and oil-supply risks; Monday also brought heavy foreign selling, despite a stronger completed US session.",
+        "why": "Overseas gains do not remove local costs or selling pressure. Indices also contain different companies, so a stronger global technology session need not lift Indian banks or smaller shares. These observations are a dated picture, not simultaneous prices available for a trade.",
+        "soWhat": "Compare your holdings’ sector concentration with the actual market breadth, and check a fresh quote before making any decision.",
+        "take": "The useful question is which earnings and cash flows the market is repricing.",
+        "watch": "Check subsequent exchange readings, sector breadth and fresh oil or funding disclosures.",
+        "terms": [],
+        "image": null,
+        "photo": "National Stock Exchange of India",
+        "sources": [
+          {
+            "label": "NSE · indices, 09:46 IST",
+            "url": "https://www.nseindia.com/api/allIndices"
+          },
+          {
+            "label": "Yahoo Finance / BSE · delayed quote",
+            "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d"
+          },
+          {
+            "label": "NSE · institutional flows, 21 December",
+            "url": "https://www.nseindia.com/api/fiidiiTradeReact"
+          },
+          {
+            "label": "IBJA · dated bullion benchmarks",
+            "url": "https://ibjarates.com/"
+          },
+          {
+            "label": "FBIL · benchmark page",
+            "url": "https://www.fbil.org.in/"
+          },
+          {
+            "label": "Reuters · Indian market opening",
+            "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+          },
+          {
+            "label": "Reuters / Moneycontrol · SpiceJet funding",
+            "url": "https://www.moneycontrol.com/news/business/companies/spicejet-in-talks-with-three-investors-ajay-singh-assures-employees-airline-won-t-shut-down-report-14108676.html"
+          },
+          {
+            "label": "Times of India · Tata Sons directorship",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-legal-experts-split-over-chandras-directorship/articleshow/136933612.cms"
+          },
+          {
+            "label": "ICICI Direct · current IPO calendar",
+            "url": "https://www.icicidirect.com/share-market-today"
+          },
+          {
+            "label": "Krishna Buildspace · red herring prospectus",
+            "url": "https://krishna.build/assets/docs/Red_Herring_Prospectus.pdf?v=1"
+          },
+          {
+            "label": "Carlsberg India · red herring prospectus",
+            "url": "https://secure.icicidirect.com/Trading/Ipo/StaticData/CRB-NEWIPO-IPO.pdf"
+          },
+          {
+            "label": "Reuters · completed US session, 21 December",
+            "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+          },
+          {
+            "label": "VideoCardz · Unitcom product announcement",
+            "url": "https://videocardz.com/newz/japanese-pc-builder-expands-gaming-pc-lineup-with-refurbished-ddr4-memory-to-reduce-costs"
+          },
+          {
+            "label": "Reuters · US House vote",
+            "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 25435.4,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 25562.55,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -0.5,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -1.21,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -0.48,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -0.62,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -0.62,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -0.48,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -1.21,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 82776.26,
+            "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 83277.82,
+            "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": -0.602,
+            "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 7654.64,
+            "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": -9429.67,
+            "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 90,
+            "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+            "asOf": "2026-12-22"
+          }
+        ],
+        "asOf": "09:48 IST",
+        "timestamp": "2026-12-22T09:48:46+05:30",
+        "mode": "latest",
+        "session": "open",
+        "rows": [
+          {
+            "name": "Nifty 50",
+            "level": 25435.4,
+            "previousClose": 25562.55,
+            "d1": -0.5,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable.",
+            "w1": -1.8,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Sensex",
+            "level": 82776.26,
+            "previousClose": 83277.82,
+            "d1": -0.6,
+            "source": {
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+              "asOf": "2026-12-22"
+            },
+            "note": "Delayed BSE/Yahoo quote, observed 09:33:35 IST, collected 09:48:36. Earlier than NSE; longer historical comparisons unavailable.",
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Bank Nifty",
+            "level": 62496.05,
+            "previousClose": 62906.95,
+            "d1": -0.65,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable.",
+            "w1": -2.47,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Nifty Midcap 150",
+            "level": 22367.15,
+            "previousClose": 22563.3,
+            "d1": -0.87,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable.",
+            "w1": -2.01,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Nifty Smallcap 250",
+            "level": 17784.4,
+            "previousClose": 18001.8,
+            "d1": -1.21,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable.",
+            "w1": -1.4,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "₹/US$",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "FBIL page did not supply a readable dated quote at collection. No number from another session is substituted.",
+            "source": {
+              "url": "https://www.fbil.org.in/",
+              "asOf": "2026-12-22"
+            }
+          },
+          {
+            "name": "Brent",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "Morning Reuters coverage reports futures above USD 90 per barrel but supplies no exact level and observation time. An approximate threshold is not used as an exact quote.",
+            "source": {
+              "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+              "asOf": "2026-12-22"
+            }
+          },
+          {
+            "name": "Gold (₹/10 g)",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "Tuesday AM/PM benchmarks were not posted at collection. Monday PM is cited separately in the narrative, not labelled a Tuesday quote.",
+            "source": {
+              "url": "https://ibjarates.com/",
+              "asOf": "2026-12-22"
+            }
+          },
+          {
+            "name": "India 10-year G-sec yield",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "FBIL page did not supply a readable dated quote at collection. No number from another session is substituted.",
+            "source": {
+              "url": "https://www.fbil.org.in/",
+              "asOf": "2026-12-22"
+            }
+          },
+          {
+            "name": "India VIX",
+            "level": 13.51,
+            "previousClose": 13.62,
+            "d1": -0.81,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable."
+          }
+        ],
+        "flows": {
+          "fii": -9429.67,
+          "dii": 7654.64,
+          "fiiMtd": null,
+          "diiMtd": null,
+          "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+          "asOf": "2026-12-21",
+          "unavailableReason": "Monday daily cash-market flows obtained. A complete dated month-to-date total was unavailable; no estimate substituted."
+        },
+        "niftyPE": {
+          "now": 20.82,
+          "median5y": null,
+          "url": "https://www.nseindia.com/api/allIndices",
+          "asOf": "2026-12-22",
+          "unavailableReason": "Current exchange P/E obtained; a matching five-year daily median was unavailable, so no historical valuation comparison is shown."
+        },
+        "dataQualityNotes": [
+          "Nifty 50: unverified historical comparisons are omitted.",
+          "Sensex: unverified historical comparisons are omitted.",
+          "Bank Nifty: unverified historical comparisons are omitted.",
+          "Nifty Midcap 150: unverified historical comparisons are omitted.",
+          "Nifty Smallcap 250: unverified historical comparisons are omitted.",
+          "₹/US$: FBIL page did not supply a readable dated quote at collection. No number from another session is substituted.",
+          "Brent: Morning Reuters coverage reports futures above USD 90 per barrel but supplies no exact level and observation time. An approximate threshold is not used as an exact quote.",
+          "Gold (₹/10 g): Tuesday AM/PM benchmarks were not posted at collection. Monday PM is cited separately in the narrative, not labelled a Tuesday quote.",
+          "India 10-year G-sec yield: FBIL page did not supply a readable dated quote at collection. No number from another session is substituted.",
+          "Flows: Monday daily cash-market flows obtained. A complete dated month-to-date total was unavailable; no estimate substituted.",
+          "Nifty valuation: Current exchange P/E obtained; a matching five-year daily median was unavailable, so no historical valuation comparison is shown."
+        ]
+      },
+      "cards": [
+        {
+          "id": "2026-12-22-sector-breadth",
+          "rank": 2,
+          "label": "22 Dec 2026",
+          "headline": "Smaller shares fall harder as technology faces mixed global signals",
+          "crux": "Indian small caps are weaker than the headline index; contrasting US technology moves and reused-memory PCs show why a single tech narrative is misleading.",
+          "summary": "NSE’s small-cap basket is down 1.21%, compared with the main Nifty’s 0.50% decline. Its state-bank index is down 0.62% and technology index 0.48%. TCS, Infosys and SBI therefore sit within different sector exposures, not one identical story. Overseas, Wall Street rose while Anthropic fell on its index debut. Japan’s Unitcom is also using refurbished memory in new PCs to contain hardware costs.",
+          "why": "An index change can prompt buying from tracking funds without preventing other investors from selling. Hardware shortages and software competition are separate pressures again. For Indian portfolios, that means examining the business and valuation rather than treating every AI-related name as one trade.",
+          "soWhat": "Separate small-company exposure, lenders and technology holdings when reviewing where today’s portfolio change came from.",
+          "take": "A popular theme can contain winners, losers and very different operating risks.",
+          "watch": "Check breadth through the session and company disclosures on orders, costs and demand.",
+          "terms": [],
+          "image": {
+            "url": "https://cdn.videocardz.com/1/2026/12/UNITCOM-REFURBISHED-MEMORY-PCS.webp",
+            "credit": "Photo: VideoCardz.com",
+            "alt": "Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs | VideoCardz.com",
+            "sourceUrl": "https://videocardz.com/newz/japanese-pc-builder-expands-gaming-pc-lineup-with-refurbished-ddr4-memory-to-reduce-costs",
+            "auto": true
+          },
+          "photo": "Stock market",
+          "sources": [
+            {
+              "label": "NSE · indices, 09:46 IST",
+              "url": "https://www.nseindia.com/api/allIndices"
+            },
+            {
+              "label": "Reuters · completed US session, 21 December",
+              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+            },
+            {
+              "label": "VideoCardz · Unitcom product announcement",
+              "url": "https://videocardz.com/newz/japanese-pc-builder-expands-gaming-pc-lineup-with-refurbished-ddr4-memory-to-reduce-costs"
+            }
+          ],
+          "evidence": [
+            {
+              "value": 25435.4,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": 25562.55,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": -0.5,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": -1.21,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": -0.48,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": -0.62,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": -0.62,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": -0.48,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": -1.21,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-company-funding",
+          "rank": 3,
+          "label": "22 Dec 2026",
+          "headline": "SpiceJet’s funding talks and Tata’s board dispute need formal outcomes",
+          "crux": "SpiceJet says it is seeking reorganisation rather than closure; Tata Sons faces a separate directorship dispute, so statements need follow-through in formal records.",
+          "summary": "SpiceJet chairman Ajay Singh told staff the airline was not shutting down and was in advanced talks with potential investors, Reuters reports. Staff had protested over unpaid salaries. The talks are not a completed financing. Separately, Tata Sons and legal experts disagree over N Chandrasekaran’s directorship if the shareholder-meeting deadline passes. That is a disputed legal position, not an announced leadership change.",
+          "why": "Financial support and board authority address different problems, but both need formal records before outsiders can assess the outcome. For an airline, wages and day-to-day payments determine continuity. For a holding company, valid decision-making authority matters to how major choices are made.",
+          "soWhat": "Employees, passengers and shareholders should distinguish reassurance from paid dues, signed funding and formally recorded board decisions.",
+          "take": "A credible next step leaves a document or a payment, not just a promise.",
+          "watch": "Check SpiceJet’s funding filings and salary updates, and Tata’s shareholder-meeting decisions.",
+          "terms": [],
+          "image": {
+            "url": "https://images.moneycontrol.com/static-mcnews/2026/12/20261210061530_478334898.jpg",
+            "credit": "Photo: Moneycontrol",
+            "alt": "SpiceJet in talks with three investors, Ajay Singh assures employees airline won&#039;t shut down: Report- Moneycontrol.com",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/companies/spicejet-in-talks-with-three-investors-ajay-singh-assures-employees-airline-won-t-shut-down-report-14108676.html",
+            "auto": true
+          },
+          "photo": "Corporate governance",
+          "sources": [
+            {
+              "label": "Reuters / Moneycontrol · SpiceJet funding",
+              "url": "https://www.moneycontrol.com/news/business/companies/spicejet-in-talks-with-three-investors-ajay-singh-assures-employees-airline-won-t-shut-down-report-14108676.html"
+            },
+            {
+              "label": "Times of India · Tata Sons directorship",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-legal-experts-split-over-chandras-directorship/articleshow/136933612.cms"
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "id": "2026-12-22-ipo-handover",
+          "rank": 4,
+          "label": "22 Dec 2026",
+          "headline": "Krishna opens bidding while Carlsberg moves beyond subscriptions",
+          "crux": "The IPO calendar shifts from Carlsberg’s closed bidding to Krishna’s opening window; application, allotment and listing remain different stages.",
+          "summary": "Krishna Buildspace’s public offer opens today and is scheduled to close Thursday, according to its prospectus and the current offer calendar. Carlsberg India’s bidding closed Monday, so it moves into the post-subscription process rather than fresh retail applications. These dates describe offer stages; they do not guarantee allotment, a listing gain or that an exchange has already admitted the shares to trading.",
+          "why": "An initial public offer can finance the business, let existing owners sell, or combine the two. The prospectus tells you which. A busy subscription calendar can make deadlines feel like opportunities, but neither a queue nor a closing date measures what the business is worth.",
+          "soWhat": "Read the use of funds, selling-shareholder structure and risk factors before considering an application or judging a listing headline.",
+          "take": "Treat an application deadline as a calendar fact, not an investment thesis.",
+          "watch": "Check closing subscription, allotment notices and the exchange’s final listing approval.",
+          "terms": [
+            {
+              "term": "initial public offer",
+              "meaning": "A company’s first public share offering."
+            },
+            {
+              "term": "allotment",
+              "meaning": "The allocation of offered shares to applicants."
+            }
+          ],
+          "image": null,
+          "photo": "Initial public offering",
+          "sources": [
+            {
+              "label": "Krishna Buildspace · red herring prospectus",
+              "url": "https://krishna.build/assets/docs/Red_Herring_Prospectus.pdf?v=1"
+            },
+            {
+              "label": "Carlsberg India · red herring prospectus",
+              "url": "https://secure.icicidirect.com/Trading/Ipo/StaticData/CRB-NEWIPO-IPO.pdf"
+            },
+            {
+              "label": "ICICI Direct · current IPO calendar",
+              "url": "https://www.icicidirect.com/share-market-today"
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "id": "2026-12-22-flows-commodities",
+          "rank": 5,
+          "label": "22 Dec 2026",
+          "headline": "Foreign selling and costly oil complicate the domestic support story",
+          "crux": "Monday’s domestic buying did not fully offset foreign selling; oil remains above a threshold, while gold’s available benchmark still belongs to Monday.",
+          "summary": "NSE’s Monday report shows foreign net selling of ₹9,429.67 crore and domestic institutional net buying of ₹7,654.64 crore. These are completed cash-market flows, not today’s orders. Reuters reports Brent above $90 a barrel in Tuesday’s opening coverage, without an exact timed quote here. IBJA’s latest posted PM gold benchmark is Monday’s ₹1,24,890 per ten grams; Tuesday’s rates were not posted when checked.",
+          "why": "Institutions can buy and sell for different reasons, so one day does not prove a lasting trend. Oil costs affect importers and airlines such as IndiGo differently from producers such as ONGC. A bullion benchmark also excludes the extra charges in a finished jewellery purchase.",
+          "soWhat": "Keep flow dates and commodity observation times separate when relating market news to fuel-sensitive shares or a planned gold purchase.",
+          "take": "Domestic support is useful context, but it does not cancel every external cost pressure.",
+          "watch": "Check the next institutional flow release and the next dated IBJA benchmark.",
+          "terms": [],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mate_mit_St%C3%A4ngeln.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "credit": "Photo: Wikimedia Commons",
+            "alt": "Commodity",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Commodity",
+            "auto": true
+          },
+          "photo": "Commodity",
+          "sources": [
+            {
+              "label": "NSE · institutional flows, 21 December",
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact"
+            },
+            {
+              "label": "Reuters · Indian market opening",
+              "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+            },
+            {
+              "label": "IBJA · dated bullion benchmarks",
+              "url": "https://ibjarates.com/"
+            },
+            {
+              "label": "Wikipedia · Commodity",
+              "url": "https://en.wikipedia.org/wiki/Commodity"
+            }
+          ],
+          "evidence": [
+            {
+              "value": 7654.64,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-21"
+            },
+            {
+              "value": -9429.67,
+              "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+              "asOf": "2026-12-21"
+            },
+            {
+              "value": 90,
+              "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+              "asOf": "2026-12-22"
+            },
+            {
+              "value": 124890,
+              "url": "https://ibjarates.com/",
+              "asOf": "2026-12-21"
+            },
+            {
+              "value": 124974,
+              "url": "https://ibjarates.com/",
+              "asOf": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
+    "investing": [
+      {
+        "id": "2026-12-22-iex",
+        "rank": 1,
+        "label": "22 Dec 2026",
+        "headline": "IEX’s cheap-looking earnings face a rule-change test",
+        "crux": "IEX combines strong historic returns with a lower earnings multiple, but proposed power-market changes threaten the advantages investors used to pay for.",
+        "summary": "Indian Energy Exchange runs a marketplace where electricity buyers and sellers trade power. Over five years, sales grew about 14% annually and profit about 20%. Average return on capital was 53%, with very little debt. Operating cash was positive in four years. These histories were collected Saturday; Monday’s close anchors the valuation. Strong past numbers do not settle the regulatory question ahead.",
+        "why": "Market coupling means matching orders across exchanges through a common process. IEX’s filing describes its challenge to that change. Earlier market analysis linked the share’s pressure to uncertainty over its future market share and fees. That is a business-model risk, not just a price fluctuation.",
+        "soWhat": "The P/E is about 18.46 against a five-year median of 39; changing earning power can make an old comparison less useful.",
+        "take": "A low multiple deserves attention, but the rules may change the moat itself.",
+        "watch": "Check final coupling regulations, transaction charges and the next reported trading volumes.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": null,
+        "photo": "Indian Energy Exchange",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: Indian Energy Exchange Ltd.",
+            "url": "https://www.screener.in/company/IEX/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv"
+          },
+          {
+            "label": "IEX · exchange-filed investor presentation",
+            "url": "https://nsearchives.nseindia.in/corporate/IEX_29102026170658_IEX_Intimation_Investor_presentation_Q2_Sep26_signed.pdf"
+          },
+          {
+            "label": "Financial Express · market-coupling analysis",
+            "url": "https://www.financialexpress.com/market/bernstein-upgrades-iex-sees-delay-in-market-coupling-lowering-near-term-pressures-4356181/"
+          }
+        ],
+        "symbol": "IEX",
+        "slot": "dip",
+        "thesis": [
+          "An established trading network attracts buyers and sellers.",
+          "Low debt leaves financing pressure limited.",
+          "Historic earnings growth and cash generation support further research."
+        ],
+        "breakers": [
+          "Common order matching could weaken pricing power and market share.",
+          "Lower electricity-trading volumes or fees could reduce earnings."
+        ],
+        "moat": "Network effect",
+        "moatWhy": "A large pool of participating buyers and sellers supports useful matching, but common market coupling can weaken that advantage.",
+        "whyFell": "Earlier reporting linked price pressure to market-coupling uncertainty and possible fee and market-share erosion. The company’s exchange-filed presentation discusses the contested rules; this does not establish one cause for every daily move.",
+        "evidence": [
+          {
+            "value": 108.15,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 9816,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 3.18,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 53,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.01,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 14,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 20,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 4,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 13.01,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5.86,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 39,
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 30.02,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 160.27,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 99.5,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 18.46,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          }
+        ],
+        "sector": "Financial Services",
+        "kind": "non-financial",
+        "price": 108.15,
+        "quoteDate": "2026-12-21",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 9816,
+          "divYield": 3.18,
+          "roce5y": 53,
+          "de": 0.01,
+          "salesCagr5y": 14,
+          "profitCagr5y": 20,
+          "ocfPositiveYears": 4,
+          "profitYoY": 13.01,
+          "promoterHolding": 0,
+          "promoterChange": 0,
+          "pledge": 0,
+          "eps": 5.86,
+          "peMedian5y": 39,
+          "avgDailyValue": 30.02,
+          "high52": 160.27,
+          "low52": 99.5,
+          "pe": 18.46
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "pledge": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/IEX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": true,
+          "liquidity": true
+        },
+        "fairValue": 228.54,
+        "buyBelow": 182.83,
+        "verdict": "Buy",
+        "dip": {
+          "fromHigh": -32.5,
+          "fromLow": 8.7,
+          "peers": 96,
+          "sectorFromHigh": -20.3,
+          "fall": "sector-wide"
+        }
+      },
+      {
+        "id": "2026-12-22-kei",
+        "rank": 2,
+        "label": "22 Dec 2026",
+        "headline": "KEI’s cable growth meets a tougher inventory and margin test",
+        "crux": "KEI has grown sales and profit strongly, but cable-sector inventory pressure helps explain why a near-low share price needs business checks.",
+        "summary": "KEI makes electrical wires and cables for buildings, industry and infrastructure. Over five years, sales grew about 23% annually and profit about 27%. Average return on capital was 23.6%, and debt was low. Operating cash was positive in four years. Saturday’s collected histories and Monday’s closing quote are the basis here, rather than this morning’s changing price.",
+        "why": "A cable maker can buy metal before it sells the finished cable. If metal prices then fall, the stockroom contains expensive material while customers expect lower prices. Earlier reporting identified that mismatch as a sector margin risk; it is not proof of a permanent demand collapse.",
+        "soWhat": "Its P/E is about 33.48 against a five-year median of 48.2. Check whether margins and cash justify that historical comparison.",
+        "take": "A cheaper cable business still needs stockrooms, collections and capacity to work together.",
+        "watch": "Check the next cable margins, inventory disclosures and customer-payment cycle.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Electric_guide_3%C3%972.5_mm.jpg/960px-Electric_guide_3%C3%972.5_mm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Electric guide 3×2.5 mm",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Electrical_cable",
+          "auto": true
+        },
+        "photo": "Electrical cable",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: KEI Industries Ltd.",
+            "url": "https://www.screener.in/company/KEI/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv"
+          },
+          {
+            "label": "Mint · cable inventory and margin risks",
+            "url": "https://www.livemint.com/market/stock-market-news/falling-metal-prices-squeeze-cable-wire-margins-near-term/amp-11796189038852.html"
+          },
+          {
+            "label": "Wikipedia · Electrical cable",
+            "url": "https://en.wikipedia.org/wiki/Electrical_cable"
+          }
+        ],
+        "symbol": "KEI",
+        "slot": "dip",
+        "thesis": [
+          "Building and industrial wiring create recurring demand.",
+          "A dealer network and product approvals support access to customers.",
+          "Historic growth comes with relatively low debt."
+        ],
+        "breakers": [
+          "Expensive metal inventory could depress margins.",
+          "Expansion or slow collections could tie up cash."
+        ],
+        "moat": "Brand",
+        "moatWhy": "Product trust, distribution and qualification for projects help KEI compete beyond the raw metal content.",
+        "whyFell": "Earlier cable-sector reporting described inventory and margin pressure after metal-price falls. That gives a sourced risk behind the weaker valuation, without claiming it explains the entire decline from the high.",
+        "evidence": [
+          {
+            "value": 3697,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 34830,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.12,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 23.6,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.05,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 23,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 27,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 4,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 28.43,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 35,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 110.43,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 48.2,
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 163.36,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 5899,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 3626,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 33.48,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          }
+        ],
+        "sector": "Capital Goods",
+        "kind": "non-financial",
+        "price": 3697,
+        "quoteDate": "2026-12-21",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 34830,
+          "divYield": 0.12,
+          "roce5y": 23.6,
+          "de": 0.05,
+          "salesCagr5y": 23,
+          "profitCagr5y": 27,
+          "ocfPositiveYears": 4,
+          "profitYoY": 28.43,
+          "promoterHolding": 35,
+          "promoterChange": 0,
+          "eps": 110.43,
+          "peMedian5y": 48.2,
+          "avgDailyValue": 163.36,
+          "high52": 5899,
+          "low52": 3626,
+          "pe": 33.48
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/KEI/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 5322.73,
+        "buyBelow": 4258.18,
+        "verdict": "Buy",
+        "dip": {
+          "fromHigh": -37.3,
+          "fromLow": 2,
+          "peers": 68,
+          "sectorFromHigh": -27.2,
+          "fall": "sector-wide"
+        }
+      },
+      {
+        "id": "2026-12-22-bls",
+        "rank": 3,
+        "label": "22 Dec 2026",
+        "headline": "BLS grows by handling paperwork governments choose to outsource",
+        "crux": "BLS’s fast historic growth and lower earnings multiple invite research, while government contracts and country-specific disputes remain central risks.",
+        "summary": "BLS International handles visa applications and other outsourced public-service tasks. It collects documents and runs service centres; governments decide whether visas are granted. Over five years, sales grew about 44% annually and profit about 68%. Average return on capital was 29.6%, and operations generated cash in all five years. Histories were collected Saturday, with Monday’s close used for valuation.",
+        "why": "Winning a contract gives access to an operating network, not permanent control of a country’s visa system. Renewals and service quality matter. In its November presentation, BLS denied involvement in alleged Spanish visa irregularities and said its operations were unaffected; those are company statements.",
+        "soWhat": "The P/E is about 16.91 against a five-year median of 36.2; check how durable contract earnings are before using that comparison.",
+        "take": "The attractive number is useful only alongside a careful contract-by-contract risk review.",
+        "watch": "Check contract renewals, Spain-related disclosures and cash conversion in the next results.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Visa_usa.jpg/960px-Visa_usa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Travel visa",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Travel_visa",
+          "auto": true
+        },
+        "photo": "Visa policy",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: BLS International Services Ltd.",
+            "url": "https://www.screener.in/company/BLS/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv"
+          },
+          {
+            "label": "BLS · November investor presentation",
+            "url": "https://www.blsinternational.com/assets/pdf/investor-relations/Investor-Presentation-November-03%2C2026.pdf"
+          },
+          {
+            "label": "Wikipedia · Travel visa",
+            "url": "https://en.wikipedia.org/wiki/Travel_visa"
+          }
+        ],
+        "symbol": "BLS",
+        "slot": "pick",
+        "thesis": [
+          "Operating service networks can be costly to recreate quickly.",
+          "Historic growth has been accompanied by positive operating cash.",
+          "A broader service footprint offers several sources of activity."
+        ],
+        "breakers": [
+          "A lost or restricted major government contract would weaken the thesis.",
+          "Poor service, data failures or legal disputes could damage renewals."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "An installed application-centre network and workflows create transition effort for contracting authorities; competitive tenders still limit that protection.",
+        "evidence": [
+          {
+            "value": 294.43,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 11949,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.86,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 29.6,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.15,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 44,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 68,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 8.6,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 70.42,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.03,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 17.41,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 36.2,
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 296.98,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 340,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 203.15,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 16.91,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          }
+        ],
+        "sector": "Consumer Services",
+        "kind": "non-financial",
+        "price": 294.43,
+        "quoteDate": "2026-12-21",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 11949,
+          "divYield": 0.86,
+          "roce5y": 29.6,
+          "de": 0.15,
+          "salesCagr5y": 44,
+          "profitCagr5y": 68,
+          "ocfPositiveYears": 5,
+          "profitYoY": 8.6,
+          "promoterHolding": 70.42,
+          "promoterChange": 0.03,
+          "eps": 17.41,
+          "peMedian5y": 36.2,
+          "avgDailyValue": 296.98,
+          "high52": 340,
+          "low52": 203.15,
+          "pe": 16.91
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/BLS/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 630.24,
+        "buyBelow": 504.19,
+        "verdict": "Buy",
+        "score": 0.929
+      },
+      {
+        "id": "2026-12-22-gillette",
+        "rank": 4,
+        "label": "22 Dec 2026",
+        "headline": "Gillette’s familiar shelf space supports a repeat-purchase business",
+        "crux": "Gillette’s high historic capital returns and repeat-use products support its brand case, while the price still needs comparison with future demand.",
+        "summary": "Gillette India sells shaving and oral-care products that households replace repeatedly. Over five years, sales grew about 13% annually and profit about 23%. Average return on capital was 61.8%, debt was zero, and operations generated cash in all five years. These are the histories collected Saturday. The earnings comparison uses Monday’s close, not a live quote.",
+        "why": "Familiar products and broad distribution can reduce the effort involved in choosing again. But a well-known name is not a guarantee of unlimited pricing power. Customers can move to cheaper alternatives, and changes in grooming habits can affect replacement demand.",
+        "soWhat": "Its P/E is about 35.32 against a five-year median of 56.1; compare that discount with volume growth and pricing in the next filing.",
+        "take": "A familiar brand earns its premium by keeping customers, not by being familiar alone.",
+        "watch": "Check sales volumes, pricing contribution and advertising costs in the next results.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/King_Camp_Gillette.jpg/960px-King_Camp_Gillette.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "King Camp Gillette",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gillette",
+          "auto": true
+        },
+        "photo": "Gillette",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: Gillette India Ltd.",
+            "url": "https://www.screener.in/company/GILLETTE/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv"
+          },
+          {
+            "label": "Wikipedia · Gillette",
+            "url": "https://en.wikipedia.org/wiki/Gillette"
+          }
+        ],
+        "symbol": "GILLETTE",
+        "slot": "pick",
+        "thesis": [
+          "Repeat-use products support ongoing household demand.",
+          "Distribution and product recognition help maintain shelf presence.",
+          "Strong historic capital returns came without debt."
+        ],
+        "breakers": [
+          "Customers trading down could weaken growth and margins.",
+          "A loss of product relevance or distribution could damage repeat demand."
+        ],
+        "moat": "Brand",
+        "moatWhy": "Product recognition, retail reach and repeat purchasing support a brand advantage, though alternatives remain available.",
+        "evidence": [
+          {
+            "value": 7408,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 24452,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 2.4,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 61.8,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 13,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 23,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 10.42,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 75,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 209.76,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 56.1,
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 10.81,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 8925,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 6860,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 35.32,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          }
+        ],
+        "sector": "Fast Moving Consumer Goods",
+        "kind": "non-financial",
+        "price": 7408,
+        "quoteDate": "2026-12-21",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 24452,
+          "divYield": 2.4,
+          "roce5y": 61.8,
+          "de": 0,
+          "salesCagr5y": 13,
+          "profitCagr5y": 23,
+          "ocfPositiveYears": 5,
+          "profitYoY": 10.42,
+          "promoterHolding": 75,
+          "promoterChange": 0,
+          "eps": 209.76,
+          "peMedian5y": 56.1,
+          "avgDailyValue": 10.81,
+          "high52": 8925,
+          "low52": 6860,
+          "pe": 35.32
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/GILLETTE/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 11767.54,
+        "buyBelow": 9414.03,
+        "verdict": "Buy",
+        "score": 0.881
+      },
+      {
+        "id": "2026-12-22-eclerx",
+        "rank": 5,
+        "label": "22 Dec 2026",
+        "headline": "eClerx must turn automation into client value and fresh growth",
+        "crux": "eClerx’s long-term growth and cash record support research, but softer recent profit makes delivery quality and contract economics the next test.",
+        "summary": "eClerx handles data, operational and customer-work processes for business clients. Over five years, sales and profit both grew about 21% annually. Average return on capital was 32.8%, with low debt and positive operating cash in all five years. The latest recorded profit comparison was slightly negative. Histories were collected Saturday; Monday’s closing quote anchors the valuation.",
+        "why": "Clients buy dependable delivery and knowledge of their systems, not just employee hours. Automation can improve efficiency, but contracts must let the provider retain some value. Work can also move elsewhere if a client decides the process is easy to replace.",
+        "soWhat": "The P/E is about 20.39 against a five-year median of 22.6, a smaller gap than the other candidates; earnings execution matters.",
+        "take": "The useful bet is on valuable delivery, not on automation as a slogan.",
+        "watch": "Check client concentration, new-contract economics and profit growth in the next filing.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": null,
+        "photo": "Business process outsourcing",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: eClerx Services Ltd.",
+            "url": "https://www.screener.in/company/ECLERX/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-21",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv"
+          }
+        ],
+        "symbol": "ECLERX",
+        "slot": "pick",
+        "thesis": [
+          "Embedded workflows can make changing providers inconvenient.",
+          "Historic growth has translated into operating cash.",
+          "Specialist process knowledge can support recurring client work."
+        ],
+        "breakers": [
+          "A major client loss or weak renewals would reduce the earnings base.",
+          "Automation savings passed entirely to clients could erode margins."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "Process knowledge and integration with client operations create migration effort, but do not prevent competitive repricing.",
+        "evidence": [
+          {
+            "value": 1574,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 14640,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.06,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 32.8,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.18,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 21,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 21,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -1.09,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 54.53,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 77.19,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 22.6,
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 13.18,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 2497.5,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 1320,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          {
+            "value": 20.39,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          }
+        ],
+        "sector": "Services",
+        "kind": "non-financial",
+        "price": 1574,
+        "quoteDate": "2026-12-21",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 14640,
+          "divYield": 0.06,
+          "roce5y": 32.8,
+          "de": 0.18,
+          "salesCagr5y": 21,
+          "profitCagr5y": 21,
+          "ocfPositiveYears": 5,
+          "profitYoY": -1.09,
+          "promoterHolding": 54.53,
+          "promoterChange": 0,
+          "eps": 77.19,
+          "peMedian5y": 22.6,
+          "avgDailyValue": 13.18,
+          "high52": 2497.5,
+          "low52": 1320,
+          "pe": 20.39
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/ECLERX/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "asOf": "2026-12-21"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_21122026.csv",
+            "asOf": "2026-12-21"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 1744.49,
+        "buyBelow": 1395.59,
+        "verdict": "Wait",
+        "score": 0.643
+      }
+    ],
+    "tech": [
+      {
+        "id": "2026-12-22-voyager",
+        "rank": 1,
+        "label": "22 Dec 2026",
+        "headline": "OpenAI opens a partner programme for its internal frontier models",
+        "crux": "Voyager gives selected organisations access to GPT-Ada; public demonstrations are promising, but access and real-world results remain use-case specific.",
+        "summary": "OpenAI announced Voyager on Monday, giving selected companies and researchers access to capabilities previously used inside its lab. GPT-Ada is the first model offered. The company describes demonstrations in chip design, software and robotics, with partners including AMD, Shopify and Epic Games. This is a selective partner programme, not an announcement that every ChatGPT user can choose the model today.",
+        "why": "Hard engineering work involves testing an idea against physical or software constraints. A successful demonstration shows potential, while deployment adds integration, reliability and cost questions. Partner results can help reveal where a capability transfers beyond the original task.",
+        "soWhat": "Indian teams should define a stubborn, measurable problem before seeking access, and compare outcomes against their current tools.",
+        "take": "Access matters when it solves a clear problem, not when it supplies a prestigious model name.",
+        "watch": "Check published partner outcomes, eligibility terms and wider availability announcements.",
+        "terms": [],
+        "image": {
+          "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+          "credit": "Photo: OpenAI",
+          "alt": "OpenAI Voyager beneath a teal mesh, green particles, and a curling cyan wave.",
+          "sourceUrl": "https://openai.com/index/voyager/",
+          "auto": true
+        },
+        "photo": "OpenAI",
+        "sources": [
+          {
+            "label": "OpenAI · Voyager announcement",
+            "url": "https://openai.com/index/voyager/"
+          },
+          {
+            "label": "Yahoo Finance · Voyager reporting",
+            "url": "https://ca.finance.yahoo.com/news/openai-launches-voyager-partner-program-giving-some-organizations-early-access-to-its-top-models-165720987.html"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Write one difficult work problem, its current baseline and a measurable success test before evaluating an advanced model."
+      },
+      {
+        "id": "2026-12-22-claude-spatial",
+        "rank": 2,
+        "label": "22 Dec 2026",
+        "headline": "Claude’s new models add spatial tools and stricter safeguards",
+        "crux": "Claude Opus and Sonnet 5.6 are available, with improved spatial work and new safeguards; test a small task before changing a workflow.",
+        "summary": "Anthropic released Opus 5.6 and Sonnet 5.6 on Monday. Both are available across its supported platforms, and their spatial skills feed a new tool for creating and refining three-dimensional models. The company also details tighter safety controls and different data-retention arrangements. These are available products, but a generated model still needs checking before it becomes a manufactured or client-delivered design.",
+        "why": "Making a plausible shape and making a dependable engineering object are different jobs. Dimensions, materials, tolerances and export formats can determine whether the output is usable. Software vendors face competition, but one release does not prove their specialist products are obsolete.",
+        "soWhat": "Designers can test rough concepts, while employers should confirm retention terms before uploading confidential drawings or customer information.",
+        "take": "Judge the finished, checked artefact rather than the smoothness of the demonstration.",
+        "watch": "Check independent task comparisons, supported export formats and published safeguards documentation.",
+        "terms": [
+          {
+            "term": "data-retention",
+            "meaning": "How long a provider keeps submitted information."
+          }
+        ],
+        "image": {
+          "url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+          "credit": "Photo: anthropic.com",
+          "alt": "Claude Opus 5.6 and Claude Sonnet 5.6",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "auto": true
+        },
+        "photo": "Anthropic",
+        "sources": [
+          {
+            "label": "Anthropic · model release",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          },
+          {
+            "label": "Reuters · Claude launch",
+            "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
+          },
+          {
+            "label": "TechCrunch · spatial-tool coverage",
+            "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+          }
+        ],
+        "beat": "launch",
+        "tryThis": "Create a simple non-confidential object, specify its dimensions and check the exported result in an independent viewer."
+      },
+      {
+        "id": "2026-12-22-nursing-ai",
+        "rank": 3,
+        "label": "22 Dec 2026",
+        "headline": "Nurses press for enforceable limits on hospital AI",
+        "crux": "Kaiser nurses began a two-day strike over AI protections; the dispute concerns authority, safety and privacy rather than a proven failure of every tool.",
+        "summary": "Nurses at 22 Kaiser Permanente facilities in California began a two-day strike Monday over rules for artificial intelligence in patient care. Their union wants stronger rights to reject tools it considers unsafe and protect patient data. Kaiser says its existing contract protects clinical judgment and that hospitals remain open. The dispute is real; the competing claims about safety are not a completed independent assessment.",
+        "why": "A clinical worker can be accountable for a decision while having little control over the software influencing it. That makes notification, override rights and responsibility central design questions. Bargaining over those rules is part of deployment, not an administrative detail after purchase.",
+        "soWhat": "Indian healthcare employers and staff can use the dispute to ask who approves a tool, who can override it and who investigates harm.",
+        "take": "A tool is not safely deployed until people know their authority around it.",
+        "watch": "Check the next bargaining statement and any agreed language on overrides and data.",
+        "terms": [],
+        "image": {
+          "url": "https://cdn.sanity.io/images/0vv8moc6/oncnurse/b07058f83060ba6368ae5c63621d05a25ef93a7f-1920x1080.png?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+          "credit": "Photo: oncnursingnews.com",
+          "alt": "Kaiser Nurses Strike Over AI, Seek Contract Protections in California | Oncology Nursing News",
+          "sourceUrl": "https://www.oncnursingnews.com/view/kaiser-nurses-strike-over-ai-seek-contract-protections-in-california",
+          "auto": true
+        },
+        "photo": "Kaiser Permanente",
+        "sources": [
+          {
+            "label": "National Nurses United · statement",
+            "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai"
+          },
+          {
+            "label": "Oncology Nursing News · both sides of dispute",
+            "url": "https://www.oncnursingnews.com/view/kaiser-nurses-strike-over-ai-seek-contract-protections-in-california"
+          }
+        ],
+        "beat": "policy",
+        "tryThis": "For one AI-supported workflow, list the human decision-maker, override route and incident-reporting owner."
+      },
+      {
+        "id": "2026-12-22-hardware-buying",
+        "rank": 4,
+        "label": "22 Dec 2026",
+        "headline": "Phone reservations and reused memory reward a closer specification check",
+        "crux": "OPPO opened Indian phone reservations before final buying decisions; Japan’s reused-memory PCs offer a separate reminder to inspect what a hardware price includes.",
+        "summary": "OPPO has opened pre-reservations in India for its Reno 17 series. The reservation window points to January 7, but the reporting distinguishes those terms from a separate explicit launch announcement. Final prices should not be taken from leaks. In Japan, Unitcom is selling otherwise new gaming desktops with tested refurbished memory, a different response to component-cost pressure rather than an Indian product launch.",
+        "why": "A reservation can secure an offer while making a buyer feel committed before the full comparison is available. Hardware labels also hide differences in memory condition, warranty and configuration. That is why the complete specification matters more than a headline discount.",
+        "soWhat": "Before replacing a phone or computer, compare the total cost, return conditions and actual components with a device that already meets your needs.",
+        "take": "An early place in a queue is less valuable than a purchase you understand.",
+        "watch": "Check OPPO’s final price and terms, plus the PC maker’s warranty details.",
+        "terms": [],
+        "image": {
+          "url": "https://cdn.beebom.com/content/2026/12/oppo-reno-17-series-design-showcased.jpg",
+          "credit": "Photo: Beebom Gadgets",
+          "alt": "Oppo Reno 17 and Reno 17c design showcased",
+          "sourceUrl": "https://gadgets.beebom.com/news/oppo-reno-17-reno-17c-launch-date-in-india-revealed",
+          "auto": true
+        },
+        "photo": "Computer hardware",
+        "sources": [
+          {
+            "label": "OPPO India · reservation page",
+            "url": "https://www.oppo.com/in/store/events/reno17_series_launch"
+          },
+          {
+            "label": "Beebom · OPPO pre-reservation terms",
+            "url": "https://gadgets.beebom.com/news/oppo-reno-17-reno-17c-launch-date-in-india-revealed"
+          },
+          {
+            "label": "VideoCardz · Unitcom product announcement",
+            "url": "https://videocardz.com/newz/japanese-pc-builder-expands-gaming-pc-lineup-with-refurbished-ddr4-memory-to-reduce-costs"
+          },
+          {
+            "label": "PC Koubou · Unitcom product range",
+            "url": "https://www.pc-koubou.jp/pc/game_zeta_division_pillerless_model_pc.php"
+          }
+        ],
+        "beat": "india",
+        "tryThis": "Make a checklist of memory condition, warranty, final price and refund terms before paying a reservation fee."
+      },
+      {
+        "id": "2026-12-22-zen-capabilities",
+        "rank": 5,
+        "label": "22 Dec 2026",
+        "headline": "Zen’s acquisition plans link radar, airborne systems and AI",
+        "crux": "Zen approved majority investments in aerospace and radar businesses; milestone funding and eventual completion matter more than treating every capability as delivered.",
+        "summary": "Zen Technologies’ weekend filing, followed in Monday’s company coverage, sets out majority investments in Dashagriv Aerospace and Traana Technologies. One develops high-altitude platforms; the other brings radar software and signal-processing capabilities. The broader board decisions also address robotics and AI businesses. These are approved transactions with completion steps, not proof that an integrated new defence system is already deployed.",
+        "why": "Owning complementary skills can shorten development work, but products still need integration, testing and customers. Staged funding ties part of the commitment to milestones. That is useful only if the milestones measure a working capability rather than a presentation or an internal deadline.",
+        "soWhat": "Indian technology suppliers can learn to distinguish an acquisition announcement, a completed purchase and an accepted operational product.",
+        "take": "Capabilities add up only when they work together under the conditions customers face.",
+        "watch": "Check transaction completion, milestone releases and subsequent customer-acceptance disclosures.",
+        "terms": [],
+        "image": {
+          "url": "https://w3assets.angelone.in/wp-content/uploads/1797834963394-Dividend-Stocks-Ajmera-Realtywebp-750x393.webp",
+          "credit": "Photo: oga-prod.angelone.in",
+          "alt": "Zen Technologies Share Price Surges Over 3%; Approves Investments in Dashagriv Aerospace and Traana Technologies",
+          "sourceUrl": "https://oga-prod.angelone.in/news/stocks/zen-technologies-share-price-surges-over-3-approves-investments-in-dashagriv-aerospace-and-traana-technologies",
+          "auto": true
+        },
+        "photo": "Zen Technologies",
+        "sources": [
+          {
+            "label": "Zen Technologies · NSE-filed release",
+            "url": "https://nsearchives.nseindia.in/corporate/ZENTEC_20122026080800_SEPR19122026.pdf"
+          },
+          {
+            "label": "Angel One · acquisition coverage",
+            "url": "https://oga-prod.angelone.in/news/stocks/zen-technologies-share-price-surges-over-3-approves-investments-in-dashagriv-aerospace-and-traana-technologies"
+          }
+        ],
+        "beat": "deal",
+        "tryThis": "Read one acquisition filing and separate approval, payment conditions, completion and first customer deployment into distinct steps."
+      }
+    ],
+    "psychology": [
+      {
+        "id": "2026-12-22-list-position",
+        "rank": 1,
+        "label": "22 Dec 2026 · Psychology",
+        "headline": "The middle of a list needs its own memory support",
+        "concept": "Serial position in immediate free recall",
+        "study": {
+          "authors": "Bennet B. Murdock Jr.",
+          "year": 1962,
+          "published": "1962-11-01",
+          "sample": 103,
+          "era": "classic"
+        },
+        "summary": "You hear a list of errands, remember the opening request and the final reminder, then lose something in the middle. It can feel as though that forgotten item mattered less. The arrangement of information can influence what survives, even when the items were equally worth remembering.",
+        "belief": "We often assume memory gives every item a roughly equal chance, unless one is especially meaningful or unusual.",
+        "experiment": "Murdock tested 103 introductory psychology students using spoken word lists. Different groups heard lists of different lengths and speeds. After each list, they had ninety seconds to write the words they remembered, in any order. Each person worked through repeated lists over several sessions.",
+        "finding": "Recall was stronger at the beginning and especially the end, with a flatter middle. Lists ranged from ten to forty words. The finding concerns immediate recall of lists, not a rule that everything first or last is always remembered best.",
+        "why": "Attention and rehearsal are limited. Early items can receive extra repetition before later words arrive. The newest words may still be readily available when recall begins. These are useful explanations of the pattern; a list experiment alone does not establish a separate memory box for each position.",
+        "examples": [
+          "In a project meeting, the second action point may disappear between a strong opening and the final deadline.",
+          "At home, put every shopping item on a list rather than relying on the last thing you were told."
+        ],
+        "soWhat": "Give middle items external support instead of assuming repetition of the whole list will distribute attention evenly.",
+        "useThisWeek": "After your next meeting, write the middle action points before checking the complete notes.",
+        "limits": "These were students recalling simple words immediately. Meaningful work, long delays and written reminders can change the pattern.",
+        "take": "A forgotten middle item may be a position problem, not a priority judgment.",
+        "terms": [],
+        "image": null,
+        "photo": "Serial-position effect",
+        "sources": [
+          {
+            "label": "Murdock · original 1962 paper transcription",
+            "url": "https://pdfcoffee.com/murdock-pdf-pdf-free.html"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-22-minimal-groups",
+        "rank": 2,
+        "label": "22 Dec 2026 · Psychology",
+        "headline": "A thin group label can begin to tilt a decision",
+        "concept": "Minimal group categorisation and allocation bias",
+        "study": {
+          "authors": "Henri Tajfel",
+          "year": 1970,
+          "published": "1970-11-01",
+          "sample": 64,
+          "era": "classic"
+        },
+        "summary": "A new office project gets two team names. Soon people favour their own side, even though everyone worked together last week. A meaningful rivalry is not always required before a group boundary starts influencing how benefits are shared.",
+        "belief": "We tend to think discrimination needs a long history, strong hostility or a clear competition over scarce resources.",
+        "experiment": "Tajfel’s first experiments involved 64 boys, aged fourteen and fifteen, from a school near Bristol. They completed a visual-estimation task and were assigned group labels. Later, they privately allocated money between other boys identified by code and group, rather than choosing rewards for themselves.",
+        "finding": "A large majority gave more to their own group when comparing one member of each group. Choices involving two boys from the same side were closer to fairness. The paper does not turn this pattern into a universal percentage for all workplaces.",
+        "why": "A category offers a quick answer to who belongs with us. Once that boundary becomes relevant, a person can start evaluating a choice through relative group advantage. This is one explanation of the allocation pattern; it does not mean people are unable to recognise or resist unfairness.",
+        "examples": [
+          "A Mumbai office may favour its own campus hires even when another applicant has the stronger work sample.",
+          "Two volunteer teams can argue over credit after being given arbitrary colour names."
+        ],
+        "soWhat": "Do not assume a harmless label will stay irrelevant when the same people later divide opportunities or recognition.",
+        "useThisWeek": "Before allocating a benefit, hide team labels and write the decision criteria first.",
+        "limits": "The first sample was a small group of schoolboys. Anonymous money allocations differ from lasting friendships and organisational decisions.",
+        "take": "Check the boundary you created before judging the people inside it.",
+        "terms": [],
+        "image": null,
+        "photo": "Social identity theory",
+        "sources": [
+          {
+            "label": "Tajfel · original 1970 paper",
+            "url": "https://faculty.ucmerced.edu/jvevea/classes/Spark/readings/tajfel-1970-experiments-in-intergroup-discrimination.pdf"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-22-weapon-attention",
+        "rank": 3,
+        "label": "22 Dec 2026 · Psychology",
+        "headline": "A vivid threat can take attention away from identifying details",
+        "concept": "Weapon focus and the limits of eyewitness detail",
+        "study": {
+          "authors": "Elizabeth F. Loftus, Geoffrey R. Loftus and Jane Messo",
+          "year": 1987,
+          "published": "1987-01-01",
+          "sample": 36,
+          "era": "classic"
+        },
+        "summary": "Someone vividly remembers the frightening object in an incident but struggles to describe the person holding it. That combination need not be dishonest. Remembering one striking part of a scene is different from having taken in every part equally.",
+        "belief": "We often expect a frightening event to make the whole scene clearer, as though strong emotion sharpens every detail together.",
+        "experiment": "The first experiment showed 36 university students restaurant slides. In one version, a customer held a gun; in the other, he handed over a cheque. The researchers recorded eye movements, then tested scene details and recognition of the customer from photographs.",
+        "finding": "Students made an average of 3.72 fixations on the gun versus 2.44 on the cheque. General-question accuracy was 45.8% versus 50.3%, a difference that was not clear enough to establish an effect in that first experiment. Attention findings were stronger than the memory comparison.",
+        "why": "Seeing is selective rather than a complete recording. An alarming or unexpected object can occupy the looking time that might otherwise go to faces or clothing. The experiment supports selective attention, but it does not settle how much comes from threat compared with unusualness.",
+        "examples": [
+          "After a street incident, someone may recall a raised object clearly while being uncertain about a jacket.",
+          "At work, one alarming dashboard warning can dominate attention while a nearby detail goes unread."
+        ],
+        "soWhat": "Keep separate what you directly noticed, what you later inferred and how confident you feel about each detail.",
+        "useThisWeek": "When describing a stressful incident, list observed details before discussing other people’s accounts.",
+        "limits": "This was a small student slideshow experiment, not a real robbery. The first memory differences were uncertain, so avoid claiming a guaranteed impairment.",
+        "take": "A vivid memory of one thing is not a recording of everything.",
+        "terms": [],
+        "image": null,
+        "photo": "Weapon focus",
+        "sources": [
+          {
+            "label": "Loftus, Loftus and Messo · original paper",
+            "url": "https://faculty.washington.edu/gloftus/Downloads/LoftusLoftusMessoWF.pdf"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-22-boring-talk",
+        "rank": 4,
+        "label": "22 Dec 2026 · Psychology",
+        "headline": "A dull topic can still produce an engaging conversation",
+        "concept": "Forecasting enjoyment of conversations about boring topics",
+        "study": {
+          "authors": "Elizabeth N. Trinh, Nicole Thio and Nadav Klein",
+          "year": 2026,
+          "published": "2026-04-13",
+          "sample": 1800,
+          "era": "recent"
+        },
+        "summary": "You avoid a colleague at the coffee machine because you expect another boring discussion about routines. Yet the conversations you do have sometimes feel warmer than expected. The subject on the invitation is not the whole experience of talking with another person.",
+        "belief": "We usually predict the conversation from the topic: an interesting subject should be enjoyable, and a dull one should waste time.",
+        "experiment": "Across nine planned experiments involving 1,800 people, the researchers compared predictions with real conversations. People discussed topics they regarded as boring or interesting, sometimes with friends and sometimes strangers, online or in person. Some topics were supplied; others came from the participants.",
+        "finding": "People repeatedly underestimated enjoyment and interest for boring topics. Their forecasts were better calibrated for interesting subjects. The pattern also appeared when both partners found the topic dull. The study does not say every dull conversation becomes enjoyable or better than an interesting one.",
+        "why": "Before a conversation starts, the topic is easy to imagine. The responsive parts are harder to picture: being heard, reacting to a detail and discovering something unexpected. Those experiences emerge during the exchange, so a prediction based mostly on the subject can miss them.",
+        "examples": [
+          "A discussion about the Mumbai commute can reveal how a colleague cares for an elderly parent.",
+          "A neighbour’s account of household repairs can become a shared laugh rather than a technical lecture."
+        ],
+        "soWhat": "Give a safe, low-pressure conversation a chance without assuming that a plain topic predicts a poor connection.",
+        "useThisWeek": "Try one short conversation you would normally skip, then compare expected and actual enjoyment.",
+        "limits": "The research concerns conversational forecasts, not a duty to tolerate hostility or ignore boundaries. Average results do not promise an enjoyable exchange.",
+        "take": "The topic starts the conversation; engagement can change the experience.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Simon_Gl%C3%BCcklich_Paar_im_Gespr%C3%A4ch.jpg/960px-Simon_Gl%C3%BCcklich_Paar_im_Gespr%C3%A4ch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Small talk",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Small_talk",
+          "auto": true
+        },
+        "photo": "Small talk",
+        "sources": [
+          {
+            "label": "Trinh, Thio and Klein · original 2026 paper",
+            "url": "https://www.apa.org/pubs/journals/releases/psp-pspi0000521.pdf"
+          },
+          {
+            "label": "Wikipedia · Small talk",
+            "url": "https://en.wikipedia.org/wiki/Small_talk"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-22-giving-context",
+        "rank": 5,
+        "label": "22 Dec 2026 · Psychology",
+        "headline": "Who needs help can matter more than who is familiar",
+        "concept": "Changing generosity towards crisis-related recipients over time",
+        "study": {
+          "authors": "Ethell-Marjorie Dubois, Yara J. Toenders, Sophie W. Sweijen and colleagues",
+          "year": 2026,
+          "published": "2026-04-28",
+          "sample": 898,
+          "era": "recent"
+        },
+        "summary": "During a crisis, people may help strangers they would usually overlook. Later, that urgency can fade while care for friends stays steady. Does this show that people simply become selfish, or that attention to different kinds of need changes with circumstances?",
+        "belief": "It is tempting to treat generosity as one fixed amount: a person is either helpful or unhelpful, whoever asks and whenever they ask.",
+        "experiment": "Researchers followed young people in the Rotterdam region through eight measurement waves during and after the pandemic. The larger analysis included 898 participants aged ten to twenty-five. In an online task, they divided ten coins between themselves and recipients such as friends, unfamiliar peers, doctors and patients.",
+        "finding": "Early giving was lowest to unfamiliar peers and highest to pandemic-related recipients. Over time, giving to crisis-related recipients declined, while giving to friends stayed relatively stable. The smaller repeated-measures analysis used 359 people; not all 898 completed every wave.",
+        "why": "Helping involves noticing a need as well as valuing a person. A crisis can make certain needs unusually visible, then that visibility changes. This interpretation fits the pattern, but the design cannot isolate every influence of changing restrictions, age and personal circumstances.",
+        "examples": [
+          "A housing society may quickly support emergency workers, then stop checking whether support is still needed.",
+          "A familiar friend can keep receiving help while a less visible neighbour struggles quietly."
+        ],
+        "soWhat": "When support falls away, examine whether the need changed or whether it merely became less noticeable.",
+        "useThisWeek": "Revisit one cause you helped during an emergency and check its current needs before deciding.",
+        "limits": "The task used hypothetical coin allocations and a largely Dutch youth sample. Attrition and changing circumstances limit direct claims about real donations elsewhere.",
+        "take": "Review the need, not just how loudly it is being announced.",
+        "terms": [],
+        "image": {
+          "url": "https://www.frontiersin.org/api/ipx/w=1200&f=png&v=14/https://www.frontiersin.org/files/Articles/1748280/fdpys-04-1748280-HTML/image_m/fdpys-04-1748280-g001.jpg",
+          "credit": "Photo: Frontiers",
+          "alt": "Frontiers | Longitudinal changes in adolescents",
+          "sourceUrl": "https://www.frontiersin.org/journals/developmental-psychology/articles/10.3389/fdpys.2026.1748280/full",
+          "auto": true
+        },
+        "photo": "Altruism",
+        "sources": [
+          {
+            "label": "Dubois and colleagues · original 2026 paper",
+            "url": "https://www.frontiersin.org/journals/developmental-psychology/articles/10.3389/fdpys.2026.1748280/full"
+          }
+        ]
+      }
+    ],
+    "marketing": [
+      {
+        "id": "2026-12-22-elite-sharing",
+        "rank": 1,
+        "label": "India · 22 Dec 2026",
+        "headline": "Elite puts a familiar Christmas ritual in an unfamiliar place",
+        "crux": "Elite’s film moves cake-sharing onto an overnight flight, then invites Indian customers to contribute their own stories; business results have not been published.",
+        "summary": "Elite Foods’ Taste of Christmas campaign, announced December 18, takes place on an overnight flight. At midnight, passengers share plum cake and turn strangers into a temporary gathering. TBWA\\Lintas created the film, running across television and digital channels in India. A pack-linked invitation asks people to submit their own Christmas stories, with a chosen story intended for a later advertisement. No campaign sales results are published.",
+        "why": "The product already belongs to a seasonal ritual. Moving that ritual away from home makes the emotional role easier to notice. Inviting real stories then gives people something specific to contribute, rather than a vague request to engage with the brand.",
+        "soWhat": "Marketers can borrow the structure: show a familiar product behaviour in a fresh setting, then ask for a concrete related story.",
+        "take": "The strongest participation prompt grows out of the film’s idea, not a separate gimmick.",
+        "watch": "Check the selected customer story and any disclosed participation or sales results.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bara_Brith_%283320696816%29.jpg/960px-Bara_Brith_%283320696816%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Fruitcake",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fruitcake",
+          "auto": true
+        },
+        "photo": "Fruitcake",
+        "sources": [
+          {
+            "label": "Passionate in Marketing · Elite / TBWA Lintas release",
+            "url": "https://www.passionateinmarketing.com/elite-foods-invites-india-to-welcome-christmas-at-midnight-with-a-slice-of-plum-cake/"
+          },
+          {
+            "label": "Wikipedia · Fruitcake",
+            "url": "https://en.wikipedia.org/wiki/Fruitcake"
+          }
+        ],
+        "region": "India",
+        "brand": "Elite Foods",
+        "agency": "TBWA\\Lintas",
+        "objective": "Strengthen plum cake’s connection with Christmas sharing.",
+        "insight": "A familiar food ritual can create belonging even away from home.",
+        "channels": "Television, digital film, pack QR code, WhatsApp and Instagram submissions.",
+        "results": "No campaign performance results published in the launch account."
+      },
+      {
+        "id": "2026-12-22-naturals-game",
+        "rank": 2,
+        "label": "India · 22 Dec 2026",
+        "headline": "Naturals turns an invoice into the start of a game",
+        "crux": "Naturals links a festive rewards game to the purchase invoice; it extends the visit beyond the counter, without yet publishing participation or sales results.",
+        "summary": "Naturals’ Ice Cream Santa campaign, described in a December 21 brand release, asks customers to find a QR code on their invoice. A game connects participation, loyalty points and possible prizes. The Indian rollout includes stores, creators, social media and digital promotion. The agency is not named. Announced prizes describe the offer; they are not evidence that the campaign has increased sales or loyalty.",
+        "why": "An invoice usually marks the end of a purchase. Turning it into an entry point creates a new moment of attention after checkout. The possibility of a surprise can encourage participation, but repeat visits and healthy customer value still need measurement.",
+        "soWhat": "A small retailer can borrow the timing: place a clear, optional next action where customers already look after paying.",
+        "take": "A game should make returning worthwhile, not merely make scanning irresistible.",
+        "watch": "Check entry terms, repeat participation and any later reported customer-retention results.",
+        "terms": [],
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Ice cream",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ice_cream",
+          "auto": true
+        },
+        "photo": "Ice cream",
+        "sources": [
+          {
+            "label": "Passionate in Marketing · Naturals release",
+            "url": "https://www.passionateinmarketing.com/this-december-naturals-is-playinaturals-launches-ice-cream-santa-festive-rewards-campaignng-ice-cream-santa-with-one-lucky-winner-getting-free-ice-cream-for-an-entire-year/"
+          },
+          {
+            "label": "Wikipedia · Ice cream",
+            "url": "https://en.wikipedia.org/wiki/Ice_cream"
+          }
+        ],
+        "region": "India",
+        "brand": "Naturals Ice Cream",
+        "agency": "Not disclosed",
+        "objective": "Extend festive store visits into loyalty participation.",
+        "insight": "A surprise reward can renew attention after a completed purchase.",
+        "channels": "Invoice QR codes, stores, creators, social media and digital promotion.",
+        "results": "Prize mechanics published; no measured participation, retention or sales results published."
+      },
+      {
+        "id": "2026-12-22-coke-local",
+        "rank": 3,
+        "label": "India · 22 Dec 2026",
+        "headline": "Coca-Cola makes local retailers the recognisable face of a global brand",
+        "crux": "An established Coca-Cola campaign uses retailer stories rather than surface-level localisation; its agency reports scale and awards, but not incremental sales.",
+        "summary": "Coca-Cola’s established Locally Yours campaign returned in a December 21 case-study report, not as a newly launched idea. Adtomica says it produced more than 300 films across 37 cities, twenty states and three countries. One Chennai film follows a neighbourhood cool-bar owner and his customers. The agency reports six awards in the year; the account provides no independent measure of incremental sales.",
+        "why": "A city name inserted into a generic advertisement can feel borrowed. A recognisable shopkeeper, routine and relationship provide richer local cues. That is a plausible reason the work feels relevant; awards and production volume do not prove that explanation or establish commercial effectiveness.",
+        "soWhat": "For Indian marketing, start local research with the people who connect the product to everyday life, then preserve details they recognise.",
+        "take": "Local relevance comes from observed relationships, not a translated headline alone.",
+        "watch": "Check market-level reach, brand measures and commercial tests beyond the awards account.",
+        "terms": [],
+        "image": {
+          "url": "https://sociapanews.com/uploads/images/202612/image_750x500_6b290eaa03067.jpg",
+          "credit": "Photo: Sociapa News",
+          "alt": "Adtomica Brings Coca-Cola Closer to Local Communities Through 300+ Films",
+          "sourceUrl": "https://sociapanews.com/adtomica-brings-coca-cola",
+          "auto": true
+        },
+        "photo": "Coca-Cola",
+        "sources": [
+          {
+            "label": "Sociapa News · Adtomica case study",
+            "url": "https://sociapanews.com/adtomica-brings-coca-cola"
+          }
+        ],
+        "region": "India",
+        "brand": "Coca-Cola",
+        "agency": "Adtomica",
+        "objective": "Make a global brand feel relevant through local retail communities.",
+        "insight": "People recognise the everyday relationships that make their own neighbourhood distinctive.",
+        "channels": "Short local films distributed through regional and digital storytelling.",
+        "results": "Agency reports 300-plus films and six awards; no incremental sales or causal brand-lift result published."
+      },
+      {
+        "id": "2026-12-22-aia-time",
+        "rank": 4,
+        "label": "Global · 22 Dec 2026",
+        "headline": "AIA connects festive sponsorships through one reason to show up",
+        "crux": "AIA’s Hong Kong film links festive experiences to time with loved ones, giving several sponsored venues one shared meaning; performance results remain unpublished.",
+        "summary": "AIA Hong Kong and BBDO Hong Kong presented Make Time for Those You Love on December 17. The film sits within the wider Season of Love campaign, connecting activities around Victoria Harbour, including sports, Christmas experiences and the AIA Carnival. The central invitation is to spend meaningful time together. The agency’s case study describes the experiences and creative idea, without publishing a measured lift in attendance or insurance sales.",
+        "why": "Several event sponsorships can otherwise feel like separate logo placements. A shared human purpose makes the connection easier to understand and gives families a reason to consider the experiences together. That is an interpretation of the design, not a measured psychological result.",
+        "soWhat": "Marketers managing multiple partnerships can define one audience need, then show how each experience serves it in a different way.",
+        "take": "A sponsorship portfolio becomes clearer when it has a purpose people can use.",
+        "watch": "Check disclosed attendance, audience overlap and brand effects across the connected events.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Shanghai_of_Today%2C_Plate_9_-_North_China_Daily_News_building.jpg/960px-Shanghai_of_Today%2C_Plate_9_-_North_China_Daily_News_building.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Shanghai of Today, Plate 9 - North China Daily News building",
+          "sourceUrl": "https://en.wikipedia.org/wiki/AIA_Group",
+          "auto": true
+        },
+        "photo": "AIA Group",
+        "sources": [
+          {
+            "label": "LBB · BBDO Hong Kong case study",
+            "url": "https://lbbonline.com/news/aia-make-time-for-those-you-love"
+          },
+          {
+            "label": "Wikipedia · AIA Group",
+            "url": "https://en.wikipedia.org/wiki/AIA_Group"
+          }
+        ],
+        "region": "Global",
+        "brand": "AIA Hong Kong",
+        "agency": "BBDO Hong Kong",
+        "objective": "Connect festive sponsorships around meaningful time with loved ones.",
+        "insight": "Valuing a relationship does not ensure people make time for it.",
+        "channels": "Thematic video and linked festive, sports and entertainment experiences across Hong Kong.",
+        "results": "No attendance, brand-lift or sales results published in the cited case study."
+      },
+      {
+        "id": "2026-12-22-cathay-excitement",
+        "rank": 5,
+        "label": "Global · 22 Dec 2026",
+        "headline": "Cathay uses exaggerated online excitement to sell a real experience",
+        "crux": "Cathay and Leo Hong Kong contrast performed enthusiasm with the Hong Kong Sevens, using humour to make the event’s promise tangible.",
+        "summary": "Cathay’s global campaign with Leo Hong Kong, reported December 18, gives exaggerated everyday enthusiasm a name: Artificial Exuberance. The film contrasts that performance with the genuine excitement it promises at the next Hong Kong Sevens. The campaign runs across key international markets through film, digital and social activity. This is a creative description of behaviour, not a diagnosed condition. No ticket-sales or brand-lift results are published.",
+        "why": "Humour lets the audience recognise an uncomfortable habit without being directly accused of it. The promised alternative is a specific live occasion, not an abstract demand to be authentic. Linking a familiar tension to a concrete experience makes the positioning easy to repeat.",
+        "soWhat": "Marketers can borrow the contrast between a recognisable frustration and a product experience that visibly answers it, while avoiding invented psychology.",
+        "take": "A joke works harder when the product supplies a believable resolution.",
+        "watch": "Check ticket demand and later campaign results before calling the idea commercially successful.",
+        "terms": [],
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Australia_v_tonga_hongkong_seven_1983.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Australia v tonga hongkong seven 1983",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Sevens",
+          "auto": true
+        },
+        "photo": "Hong Kong Sevens",
+        "sources": [
+          {
+            "label": "Branding in Asia · Cathay / Leo case study",
+            "url": "https://www.brandinginasia.com/cathay-prescribes-the-hong-kong-sevens-as-an-antidote-to-artificial-exuberance/"
+          },
+          {
+            "label": "Wikipedia · Hong Kong Sevens",
+            "url": "https://en.wikipedia.org/wiki/Hong_Kong_Sevens"
+          }
+        ],
+        "region": "Global",
+        "brand": "Cathay",
+        "agency": "Leo Hong Kong",
+        "objective": "Position the Hong Kong Sevens as a source of genuine excitement.",
+        "insight": "People recognise the strain of performing enthusiasm in everyday and online life.",
+        "channels": "Film, digital and social activations in Cathay’s key international markets.",
+        "results": "No ticket-sales, brand-lift or other measured performance results published."
+      }
+    ]
+  },
+  "coverage": {
+    "checkedAt": "2026-12-22T04:18:36.989Z",
+    "items": [
+      {
+        "title": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests",
+        "feed": "Top stories",
+        "rank": 1,
+        "answer": "2026-12-22-foreigners-order"
+      },
+      {
+        "title": "Desperate families clash with police as India mine rescue drags into ninth day",
+        "feed": "Top stories",
+        "rank": 2,
+        "answer": "2026-12-22-safety-accountability"
+      },
+      {
+        "title": "Pakistan Tries To Shift Blame Over Mine Attack. India Shreds Its Propaganda",
+        "feed": "Top stories",
+        "rank": 3,
+        "answer": "2026-12-22-neighbour-claims"
+      },
+      {
+        "title": "Parliament Winter Session LIVE Updates: Parliament adjourned for the day, RS will commence at 11 AM on Tuesday",
+        "feed": "Top stories",
+        "rank": 4,
+        "answer": "2026-12-22-gst-introduced"
+      },
+      {
+        "title": "‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi",
+        "feed": "Top stories",
+        "rank": 5,
+        "answer": "2026-12-22-safety-accountability"
+      },
+      {
+        "title": "'India has emerged as an anchor of growth and reliability': Piyush Goyal hails trade deals in Parliament",
+        "feed": "India",
+        "rank": 1,
+        "answer": "2026-12-22-gst-introduced"
+      },
+      {
+        "title": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+        "feed": "India",
+        "rank": 2,
+        "answer": "2026-12-22-gst-introduced"
+      },
+      {
+        "title": "Telangana CM Revanth Reddy orders re-opening of 2017 Tollywood drug case; EAGLE Force to probe",
+        "feed": "India",
+        "rank": 3,
+        "answer": "skip: Celebrity-focused reopening of an older drug investigation; no new adjudicated findings in the headline."
+      },
+      {
+        "title": "Sheikh Hasina Narrows Exacts Window Of Her Bangladesh Return. Dhaka Replies",
+        "feed": "India",
+        "rank": 4,
+        "answer": "2026-12-22-neighbour-claims"
+      },
+      {
+        "title": "Worker unions allege number of missing in Asansol coal mine disaster higher than official figures",
+        "feed": "India",
+        "rank": 5,
+        "answer": "2026-12-22-safety-accountability"
+      },
+      {
+        "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+        "feed": "World",
+        "rank": 1,
+        "answer": "2026-12-22-kuwait-threats"
+      },
+      {
+        "title": "UN Security Council recommends Catherine Pollard as interim chief",
+        "feed": "World",
+        "rank": 2,
+        "answer": "2026-12-22-un-caretaker"
+      },
+      {
+        "title": "Several Indians Among 12 Killed After Truck Collides With Bus In UAE",
+        "feed": "World",
+        "rank": 3,
+        "answer": "2026-12-22-sharjah-workers"
+      },
+      {
+        "title": "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan's home, assault Arab driver | World News",
+        "feed": "World",
+        "rank": 4,
+        "answer": "2026-12-22-kuwait-threats"
+      },
+      {
+        "title": "Chip Stocks NVDA, LRCX, and AMAT Are Trending Lower in Overnight Trading on Dec. 20. Here’s Why",
+        "feed": "World",
+        "rank": 5,
+        "answer": "2026-12-22-chip-export-bill"
+      },
+      {
+        "title": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+        "feed": "Business",
+        "rank": 1,
+        "answer": "2026-12-22-market-dashboard"
+      },
+      {
+        "title": "Anthropic latest launch hits Autodesk, Synopsys shares Monday",
+        "feed": "Business",
+        "rank": 2,
+        "answer": "2026-12-22-claude-spatial"
+      },
+      {
+        "title": "Markets News, Dec. 21, 2026: Major Indexes Rise to Extend Winning Streak to Four Days; Anthropic Drops as Stock Is Added to Nasdaq 100",
+        "feed": "Business",
+        "rank": 3,
+        "answer": "2026-12-22-sector-breadth"
+      },
+      {
+        "title": "Tata Sons, legal experts split over Chandra’s directorship",
+        "feed": "Business",
+        "rank": 4,
+        "answer": "2026-12-22-company-funding"
+      },
+      {
+        "title": "SpiceJet in talks with three investors, Ajay Singh assures employees airline won't shut down: Report",
+        "feed": "Business",
+        "rank": 5,
+        "answer": "2026-12-22-company-funding"
+      },
+      {
+        "title": "Japanese PC builder expands gaming PC lineup with refurbished DDR4 memory to reduce costs",
+        "feed": "Technology",
+        "rank": 1,
+        "answer": "2026-12-22-hardware-buying"
+      },
+      {
+        "title": "The Commodore Callback 8020 Lets Me Use a Flip Phone Without Giving Up Much",
+        "feed": "Technology",
+        "rank": 2,
+        "answer": "skip: Consumer flip-phone review, not a new consequential development."
+      },
+      {
+        "title": "Oppo Reno 17 and Reno 17c Will Launch in India on January 7",
+        "feed": "Technology",
+        "rank": 3,
+        "answer": "2026-12-22-hardware-buying"
+      },
+      {
+        "title": "Windows 11 26H1 now keeps Bluetooth LE Audio stereo during calls",
+        "feed": "Technology",
+        "rank": 4,
+        "answer": "skip: Repeat capability: Microsoft announced stereo Bluetooth LE Audio calling in August 2025; this is platform follow-up coverage."
+      },
+      {
+        "title": "NASA working to fix faulty cooling unit on the International Space Station",
+        "feed": "Technology",
+        "rank": 5,
+        "answer": "skip: Existing station cooling-repair story; a new dated failure or changed crew risk could not be substantiated from a primary update."
+      }
+    ]
+  }
+}
