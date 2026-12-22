@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-22",
+  "timestamp": "2026-12-22T09:48:46+05:30",
+  "retrievedAt": "2026-12-22T09:48:46+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE · indices, 09:46 IST",
+      "url": "https://www.nseindia.com/api/allIndices"
+    },
+    {
+      "label": "Yahoo Finance / BSE · delayed quote",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d"
+    },
+    {
+      "label": "NSE · institutional flows, 21 December",
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact"
+    },
+    {
+      "label": "IBJA · dated bullion benchmarks",
+      "url": "https://ibjarates.com/"
+    },
+    {
+      "label": "FBIL · benchmark page",
+      "url": "https://www.fbil.org.in/"
+    },
+    {
+      "label": "Reuters · Indian market opening",
+      "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+    },
+    {
+      "label": "Reuters / Moneycontrol · SpiceJet funding",
+      "url": "https://www.moneycontrol.com/news/business/companies/spicejet-in-talks-with-three-investors-ajay-singh-assures-employees-airline-won-t-shut-down-report-14108676.html"
+    },
+    {
+      "label": "Times of India · Tata Sons directorship",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-legal-experts-split-over-chandras-directorship/articleshow/136933612.cms"
+    },
+    {
+      "label": "ICICI Direct · current IPO calendar",
+      "url": "https://www.icicidirect.com/share-market-today"
+    },
+    {
+      "label": "Krishna Buildspace · red herring prospectus",
+      "url": "https://krishna.build/assets/docs/Red_Herring_Prospectus.pdf?v=1"
+    },
+    {
+      "label": "Carlsberg India · red herring prospectus",
+      "url": "https://secure.icicidirect.com/Trading/Ipo/StaticData/CRB-NEWIPO-IPO.pdf"
+    },
+    {
+      "label": "Reuters · completed US session, 21 December",
+      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+    },
+    {
+      "label": "VideoCardz · Unitcom product announcement",
+      "url": "https://videocardz.com/newz/japanese-pc-builder-expands-gaming-pc-lineup-with-refurbished-ddr4-memory-to-reduce-costs"
+    },
+    {
+      "label": "Reuters · US House vote",
+      "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25435.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "level": 25562.55
+        },
+        {
+          "date": "2026-12-15",
+          "level": 25900.6
+        }
+      ],
+      "observedAt": "2026-12-22T09:46:00+05:30",
+      "retrievedAt": "2026-12-22T09:48:32+05:30",
+      "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable."
+    },
+    "Bank Nifty": {
+      "level": 62496.05,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "level": 62906.95
+        },
+        {
+          "date": "2026-12-15",
+          "level": 64081.75
+        }
+      ],
+      "observedAt": "2026-12-22T09:46:00+05:30",
+      "retrievedAt": "2026-12-22T09:48:32+05:30",
+      "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable."
+    },
+    "Nifty Midcap 150": {
+      "level": 22367.15,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "level": 22563.3
+        },
+        {
+          "date": "2026-12-15",
+          "level": 22826.25
+        }
+      ],
+      "observedAt": "2026-12-22T09:46:00+05:30",
+      "retrievedAt": "2026-12-22T09:48:32+05:30",
+      "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable."
+    },
+    "Nifty Smallcap 250": {
+      "level": 17784.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "level": 18001.8
+        },
+        {
+          "date": "2026-12-15",
+          "level": 18037.55
+        }
+      ],
+      "observedAt": "2026-12-22T09:46:00+05:30",
+      "retrievedAt": "2026-12-22T09:48:32+05:30",
+      "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable."
+    },
+    "India VIX": {
+      "level": 13.51,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "level": 13.62
+        },
+        {
+          "date": "2026-12-15",
+          "level": 14.25
+        }
+      ],
+      "observedAt": "2026-12-22T09:46:00+05:30",
+      "retrievedAt": "2026-12-22T09:48:32+05:30",
+      "note": "NSE quote observed at 09:46 IST. Month comparison date and year-end baseline not obtained; those comparisons are unavailable."
+    },
+    "Sensex": {
+      "level": 82776.26,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "level": 83277.82
+        }
+      ],
+      "observedAt": "2026-12-22T09:33:35+05:30",
+      "retrievedAt": "2026-12-22T09:48:36+05:30",
+      "note": "Delayed BSE/Yahoo quote, observed 09:33:35 IST, collected 09:48:36. Earlier than NSE; longer historical comparisons unavailable."
+    },
+    "₹/US$": {
+      "url": "https://www.fbil.org.in/",
+      "unavailableReason": "FBIL page did not supply a readable dated quote at collection. No number from another session is substituted."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.fbil.org.in/",
+      "unavailableReason": "FBIL page did not supply a readable dated quote at collection. No number from another session is substituted."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://ibjarates.com/",
+      "unavailableReason": "Tuesday AM/PM benchmarks were not posted at collection. Monday PM is cited separately in the narrative, not labelled a Tuesday quote."
+    },
+    "Brent": {
+      "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+      "unavailableReason": "Morning Reuters coverage reports futures above USD 90 per barrel but supplies no exact level and observation time. An approximate threshold is not used as an exact quote."
+    }
+  },
+  "facts": [
+    {
+      "value": 25435.4,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": 25562.55,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -0.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -1.21,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -0.48,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -0.62,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -0.62,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -0.48,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -1.21,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": 82776.26,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": 83277.82,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": -0.602,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": 7654.64,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": -9429.67,
+      "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 90,
+      "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "value": 124890,
+      "url": "https://ibjarates.com/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "value": 124974,
+      "url": "https://ibjarates.com/",
+      "asOf": "2026-12-18"
+    }
+  ],
+  "flows": {
+    "fii": -9429.67,
+    "dii": 7654.64,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "asOf": "2026-12-21",
+    "unavailableReason": "Monday daily cash-market flows obtained. A complete dated month-to-date total was unavailable; no estimate substituted."
+  },
+  "niftyPE": {
+    "now": 20.82,
+    "median5y": null,
+    "url": "https://www.nseindia.com/api/allIndices",
+    "asOf": "2026-12-22",
+    "unavailableReason": "Current exchange P/E obtained; a matching five-year daily median was unavailable, so no historical valuation comparison is shown."
+  }
+}
