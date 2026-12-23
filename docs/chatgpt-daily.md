@@ -17,8 +17,11 @@ exactly where the last one stopped, so an edition always gets finished even if a
      don't rewrite or re-research it.
    - `problems` / `errors`: what to fix, naming the card and the field.
 3. If there is no `status.json` yet, you are the first run: do everything, from Step 1.
-4. **Save as you go.** Save each section the moment it's written (Step 4), not all at the end. If you run short of
-   time, save what you have: the next run finishes the rest.
+4. **Save as you go, and keep going.** Save each section the moment it's written (Step 4), then go straight on to
+   the next item in `need`. Don't stop, wait or check status between sections: waiting uses up the run's time.
+   If you run short of time, save what you have: the next run finishes the rest.
+5. Only when you've saved everything in `need` (or are about to run out of time), wait 3 minutes and read
+   `status.json` once to see whether it published or needs a fix.
 
 ## Who does what each morning (every day)
 
