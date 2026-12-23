@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-23",
+  "timestamp": "2026-12-23T09:45:30+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "NSE indices",
+      "url": "https://www.nseindia.com/api/allIndices"
+    },
+    {
+      "label": "Yahoo Finance / BSE",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25409.95,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "level": 25465.2
+        }
+      ],
+      "observedAt": "2026-12-23T09:44:00+05:30",
+      "retrievedAt": "2026-12-23T09:45:27+05:30"
+    },
+    "Bank Nifty": {
+      "level": 62645.1,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "level": 62739
+        }
+      ],
+      "observedAt": "2026-12-23T09:44:00+05:30",
+      "retrievedAt": "2026-12-23T09:45:27+05:30"
+    },
+    "Nifty Midcap 150": {
+      "level": 22458.3,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "level": 22422.35
+        }
+      ],
+      "observedAt": "2026-12-23T09:44:00+05:30",
+      "retrievedAt": "2026-12-23T09:45:27+05:30"
+    },
+    "Nifty Smallcap 250": {
+      "level": 17874.5,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "level": 17815.45
+        }
+      ],
+      "observedAt": "2026-12-23T09:44:00+05:30",
+      "retrievedAt": "2026-12-23T09:45:27+05:30"
+    },
+    "India VIX": {
+      "level": 13.42,
+      "url": "https://www.nseindia.com/api/allIndices",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "level": 13.38
+        }
+      ],
+      "observedAt": "2026-12-23T09:44:00+05:30",
+      "retrievedAt": "2026-12-23T09:45:27+05:30"
+    },
+    "Sensex": {
+      "level": 82798.58,
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "level": 82831.56
+        }
+      ],
+      "observedAt": "2026-12-23T09:30:29+05:30",
+      "retrievedAt": "2026-12-23T09:45:30+05:30",
+      "note": "Delayed quote; its observation time differs from collection time."
+    },
+    "₹/US$": {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "unavailableReason": "Not collected in this writer run; no value substituted."
+    },
+    "Brent": {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "unavailableReason": "Not collected in this writer run; no value substituted."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "unavailableReason": "Not collected in this writer run; no value substituted."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.nseindia.com/api/allIndices",
+      "unavailableReason": "Not collected in this writer run; no value substituted."
+    }
+  },
+  "flows": {
+    "fii": null,
+    "dii": null,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/api/allIndices",
+    "asOf": "2026-12-23",
+    "unavailableReason": "Institutional flow report not collected in this run."
+  },
+  "niftyPE": {
+    "now": null,
+    "median5y": null,
+    "url": "https://www.nseindia.com/api/allIndices",
+    "asOf": "2026-12-23",
+    "unavailableReason": "Valuation series not collected in this run."
+  }
+}
