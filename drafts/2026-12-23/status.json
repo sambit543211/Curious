@@ -4,7 +4,6 @@
   "next": "Write and save only what is listed under \"need\", one section at a time. Keep everything already saved.",
   "need": [
     "parts/meta.json",
-    "parts/india.json",
     "parts/world.json",
     "parts/markets.json",
     "parts/investing.json",
@@ -13,9 +12,10 @@
     "parts/marketing.json"
   ],
   "done": [
+    "parts/india.json",
     "prepared.json",
     "market.json"
   ],
   "problems": [],
-  "checkedAt": "2026-12-23T07:34:05.111Z"
+  "checkedAt": "2026-12-23T07:36:34.250Z"
 }
