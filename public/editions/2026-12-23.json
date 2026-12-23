@@ -1,0 +1,2742 @@
+{
+  "version": 2,
+  "stockLayout": "dip-quality",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-23T07:56:35.024Z",
+  "publicationMode": "late",
+  "top3": [
+    {
+      "cardId": "2026-12-23-world-shipping",
+      "line": "Fresh Gulf tanker attacks keep crews and energy deliveries exposed."
+    },
+    {
+      "cardId": "2026-12-23-india-spending",
+      "line": "Supplementary spending directs more money towards energy and fertiliser support."
+    },
+    {
+      "cardId": "2026-12-23-tech-oversight",
+      "line": "An independent review questions the strength of internal AI-agent oversight."
+    }
+  ],
+  "stockSelection": {
+    "session": "2026-12-22",
+    "fundamentalsDate": "2026-12-19",
+    "counts": {
+      "universe": 494,
+      "verified": 494,
+      "passed": 67,
+      "buyOrWait": 59,
+      "heldBack": 42,
+      "dipEligible": 2
+    }
+  },
+  "sections": {
+    "india": [
+      {
+        "id": "2026-12-23-india-spending",
+        "rank": 1,
+        "label": "23 Dec 2026",
+        "headline": "Lok Sabha approves extra spending, with cash costs below the headline",
+        "beat": "policy",
+        "crux": "Extra spending was approved, but gross authorisation exceeds the fresh cash requirement; implementation will determine the practical effect.",
+        "summary": "Lok Sabha approved supplementary spending on Tuesday. The gross amount is ₹1,57,702.19 crore, but net additional cash spending is ₹1,10,426.60 crore. The rest comes from savings or additional receipts within government accounts. Renewable energy and fertiliser subsidies receive major allocations. These are spending permissions, not proof that every rupee has already reached a project or beneficiary. Separately, Kharge’s remarks about the Rajya Sabha chair sparked protests during a demand for debate on tribal rights; Nadda condemned the remarks.",
+        "why": "Gross authorisation and new cash requirements answer different budget questions. Separately, parliamentary confrontation can crowd out scrutiny; the exchange did not itself change tribal-rights law.",
+        "soWhat": "For businesses and households, track actual subsidy payments and project awards rather than treating the gross approval as immediate demand.",
+        "take": "The cash requirement and delivery schedule matter more than the largest headline number.",
+        "watch": "Check subsidy releases and the scheduling of the tribal-rights discussion.",
+        "terms": [],
+        "image": {
+          "url": "https://images.moneycontrol.com/static-mcnews/2026/02/20260211121335_Nirmala-Sitharaman-in-Lok-Sabha.png",
+          "credit": "Photo: Moneycontrol",
+          "alt": "Lok Sabha passes Rs 1.57 lakh crore supplementary demands for FY27; renewable energy, fertiliser subsidies get major allocations- Moneycontrol.com",
+          "sourceUrl": "https://www.moneycontrol.com/news/business/economy/lok-sabha-passes-rs-1-57-lakh-crore-supplementary-demands-for-fy27-renewable-energy-fertiliser-subsidies-get-major-allocations-14109658.html",
+          "auto": true
+        },
+        "photo": "Parliament of India",
+        "sources": [
+          {
+            "label": "Moneycontrol · parliamentary proceedings",
+            "url": "https://www.moneycontrol.com/news/business/economy/lok-sabha-passes-rs-1-57-lakh-crore-supplementary-demands-for-fy27-renewable-energy-fertiliser-subsidies-get-major-allocations-14109658.html"
+          },
+          {
+            "label": "Moneycontrol · Rajya Sabha exchange",
+            "url": "https://www.moneycontrol.com/news/india/kharge-says-rajya-sabha-chairman-sometimes-acts-as-rss-volunteer-nadda-condemns-remarks-14109256.html"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-india-reservation",
+        "rank": 2,
+        "label": "23 Dec 2026",
+        "headline": "Madras court strikes down quota entries while protecting existing appointments",
+        "beat": "policy",
+        "crux": "The ruling affects specified State recruitment categories and protects existing appointments; applicants need corrected instructions and appeal updates.",
+        "summary": "The Madras High Court struck down ten challenged entries covering Christian communities in Tamil Nadu’s government-job reservation list. The bench said the State lacked the required evidence of backwardness and inadequate representation. It protected appointments already made and directed the recruiting commission to correct its notice. The decision concerns specified State-list entries; it should not be described as cancelling every reservation entitlement for Christians.",
+        "why": "State and Central lists can differ, and eligibility depends on the legal route involved. A judgment about a recruitment category therefore needs reading alongside the particular notification. Any appeal or stay can change implementation; a social-media summary cannot settle an applicant’s position.",
+        "soWhat": "Applicants should check the recruiting commission’s corrected instructions and official appeal updates before changing an application or abandoning a claim.",
+        "take": "A precise account of who is affected matters more than a sweeping religious headline.",
+        "watch": "Check the corrected recruitment notice and any appeal or stay order.",
+        "terms": [],
+        "image": {
+          "url": "https://media.assettype.com/barandbench%2F2021-10%2Fac88361e-99f1-4e1c-b1be-1e78bcba6972%2F13.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+          "credit": "Photo: Bar and Bench - Indian Legal news",
+          "alt": "Madras High Court strikes down backward class reservation for several Christian communities in Tamil Nadu",
+          "sourceUrl": "https://www.barandbench.com/news/litigation/madras-high-court-strikes-down-backward-class-reservation-for-several-christian-communities-in-tamil-nadu",
+          "auto": true
+        },
+        "photo": "Madras High Court",
+        "sources": [
+          {
+            "label": "Bar and Bench · judgment reporting",
+            "url": "https://www.barandbench.com/news/litigation/madras-high-court-strikes-down-backward-class-reservation-for-several-christian-communities-in-tamil-nadu"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-india-hcl-hub",
+        "rank": 3,
+        "label": "23 Dec 2026",
+        "headline": "HCLTech opens a Chennai hub to test enterprise AI",
+        "beat": "business",
+        "crux": "HCLTech’s Chennai testing hub lets businesses assess AMD-based AI systems before deployment; customer outcomes still need measurement.",
+        "summary": "HCLTech announced an AMD AI Factory Hub in Chennai on Tuesday. Customers can test jointly developed computing systems before deploying them more widely. The hub combines AMD processors, graphics chips and software with HCLTech’s implementation frameworks. It will also demonstrate computers that run some AI tasks locally. Opening a testing facility is a concrete step; it is not a published customer-productivity result.",
+        "why": "An enterprise has to choose where its data goes, how quickly a task responds and what the whole system costs. A controlled trial can expose those trade-offs before a large commitment. Local processing can help some workloads, while others still require shared computing resources.",
+        "soWhat": "Indian businesses considering AI infrastructure can ask for trials using their own permitted workload and an agreed cost and quality baseline.",
+        "take": "A useful demonstration answers a customer’s operating question rather than displaying hardware alone.",
+        "watch": "Check customer deployments and measured workload results following the hub’s opening.",
+        "terms": [],
+        "image": {
+          "url": "https://images.financialexpressdigital.com/2026/12/hcltech_6b4012_20261222150455.jpg",
+          "credit": "Photo: The Financial Express",
+          "alt": "HCLTech launches AMD AI Factory Hub in Chennai",
+          "sourceUrl": "https://www.financialexpress.com/business/industry-hcltech-launches-amd-ai-factory-hub-in-chennai-4417148/",
+          "auto": true
+        },
+        "photo": "HCLTech",
+        "sources": [
+          {
+            "label": "Financial Express · company announcement",
+            "url": "https://www.financialexpress.com/business/industry-hcltech-launches-amd-ai-factory-hub-in-chennai-4417148/"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-india-mine-recovery",
+        "rank": 4,
+        "label": "23 Dec 2026",
+        "headline": "Flooded tunnels force a retreat in the Chinakuri recovery",
+        "beat": "society",
+        "crux": "A fresh underwater obstacle has slowed recovery; families need clear information and written support while teams manage the hazards.",
+        "summary": "Divers had to retreat from flooded tunnels at the Chinakuri mine in West Bengal because of unpredictable underwater conditions, Reuters reports Wednesday. The government said Tuesday that 58 people had been missing since the explosion and 36 bodies had been recovered. Those figures describe the original missing group and recoveries, not separate groups to add together. Families continue to demand information and support.",
+        "why": "Recovery teams must manage hazards to avoid creating further casualties. Families also need reliable identification and written assistance arrangements. These duties proceed together: operational difficulty cannot replace communication, and promises of compensation do not establish the cause of the disaster.",
+        "soWhat": "For affected families, named contacts and dated written commitments make it easier to follow identification, employment support and payment progress.",
+        "take": "Safety and clear communication remain obligations even when recovery becomes technically difficult.",
+        "watch": "Check the next recovery bulletin, identification updates and written assistance orders.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Interactive_mine_rescue_setting_%288869207692%29.jpg/960px-Interactive_mine_rescue_setting_%288869207692%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Mine rescue",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mine_rescue",
+          "auto": true
+        },
+        "photo": "Mine rescue",
+        "sources": [
+          {
+            "label": "Reuters · recovery update, 23 December",
+            "url": "https://www.reuters.com/world/india/india-coal-mine-recovery-stalls-flooded-tunnels-pose-fresh-challenge-2026-12-23/"
+          },
+          {
+            "label": "Wikipedia · Mine rescue",
+            "url": "https://en.wikipedia.org/wiki/Mine_rescue"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-india-voter-probe",
+        "rank": 5,
+        "label": "23 Dec 2026",
+        "headline": "Police report an investigation in Sonia Gandhi’s voter-roll case",
+        "beat": "wildcard",
+        "crux": "Police have begun investigating voter-enrolment allegations; this procedural step does not establish guilt.",
+        "summary": "Delhi Police told a court Tuesday that they had registered a case and begun investigating allegations about Sonia Gandhi’s voter enrolment before she became an Indian citizen. The compliance report follows the court’s direction to register the case. Registration records allegations for investigation; it is not a finding that the alleged conduct occurred, nor a conviction.",
+        "why": "Different stages of a criminal process answer different questions. Opening a case allows evidence to be examined. Later decisions determine whether charges are supported and whether an offence is proved. Confusing those stages can turn an unresolved allegation into a false statement of guilt.",
+        "soWhat": "Readers should distinguish the complaint, police evidence and court findings when assessing claims circulating through political messages.",
+        "take": "A serious allegation deserves examination without pretending that examination has already settled it.",
+        "watch": "Check the next court order and any substantive investigation findings.",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/REPUBLIQUE_FRANCAISE_LIBERTE.-_EGALITE.-_FRATERNITE._MAIRIE_DU_2me_ARRONDISSEMENT_LISTE_ELECTORALE_REVISION_ANNUELLE%2C_AFF3634.jpg/960px-REPUBLIQUE_FRANCAISE_LIBERTE.-_EGALITE.-_FRATERNITE._MAIRIE_DU_2me_ARRONDISSEMENT_LISTE_ELECTORALE_REVISION_ANNUELLE%2C_AFF3634.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "REPUBLIQUE FRANCAISE LIBERTE.- EGALITE.- FRATERNITE. MAIRIE DU 2me ARRONDISSEMENT LISTE ELECTORALE REVISION ANNUELLE, AFF3634",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Electoral_roll",
+          "auto": true
+        },
+        "photo": "Electoral roll",
+        "sources": [
+          {
+            "label": "Times of India · court compliance report",
+            "url": "https://timesofindia.indiatimes.com/india/sonia-gandhi-poll-roll-probe-on-police-inform-court/articleshow/136967070.cms"
+          },
+          {
+            "label": "Wikipedia · Electoral roll",
+            "url": "https://en.wikipedia.org/wiki/Electoral_roll"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "2026-12-23-world-iran",
+        "rank": 1,
+        "label": "23 Dec 2026 · World",
+        "beat": "geopolitics",
+        "headline": "Trump rules out immediate Iran action after meeting Eisenkot",
+        "crux": "Trump’s comments ease one immediate fear, but military pressure and threats to civilians remain on two fronts.",
+        "summary": "On Tuesday, Donald Trump said he and Israel’s new prime minister, Gadi Eisenkot, had no immediate plan for fresh military action against Iran. Separately, US forces conducted exercises near Guantanamo Bay as tension with Cuba grew.",
+        "why": "The statement narrows the immediate threat; it does not settle the underlying conflicts. Cuba’s exercises are a separate pressure campaign, not evidence that an invasion has started.",
+        "soWhat": "Indian families and businesses with Gulf exposure should distinguish an announced decision from speculation about the next operation.",
+        "take": "A reassuring sentence matters less than sustained restraint on the ground.",
+        "watch": "Look for an official change in operational orders or a diplomatic agreement.",
+        "indiaLink": "Energy security and overseas citizens make Gulf escalation directly relevant to India.",
+        "photo": "Iran",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Portrait_of_Mojtaba_Khamenei.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Portrait of Mojtaba Khamenei",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Iran",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "AP · Trump–Eisenkot meeting",
+            "url": "https://apnews.com/article/661aee895953eaab69243c6b619f54e3"
+          },
+          {
+            "label": "WLRN · Guantanamo deployment plans",
+            "url": "https://www.wlrn.org/americas/2026-12-22/us-plans-to-send-more-military-personnel-to-guantanamo-bay-as-questions-swirl-about-cuba"
+          },
+          {
+            "label": "Wikipedia · Iran",
+            "url": "https://en.wikipedia.org/wiki/Iran"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-world-bangladesh",
+        "rank": 2,
+        "label": "23 Dec 2026 · World",
+        "beat": "geopolitics",
+        "headline": "Hasina announces return, but travel remains uncertain",
+        "crux": "Hasina’s proposed return raises security concerns next door; an announcement and ticket bookings do not establish that she will arrive.",
+        "summary": "Sheikh Hasina announced a proposed return to Bangladesh between December 25 and 27. Awami League leaders booked Kolkata–Dhaka flights, according to PTI. Bangladesh’s High Commission disputed reporting, and sources said her own travel was not decided. In a separate neighbourhood appointment, India named Arindam Bagchi its next high commissioner to Sri Lanka; he is expected to take up the post soon.",
+        "why": "Her removal and the prosecution of former leaders make a return politically explosive. Supporters’ preparations show intent, not permission to enter or an agreed security arrangement.",
+        "soWhat": "Families travelling across the border should follow official advisories rather than party messages or circulating booking lists.",
+        "take": "Treat the return as a contested plan until the authorities confirm arrangements.",
+        "watch": "Check for a confirmed itinerary and Bangladesh’s formal entry and security decisions.",
+        "indiaLink": "Unrest affects a close neighbour, cross-border travel and trade.",
+        "photo": "Sheikh Hasina",
+        "image": {
+          "url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTMwZTE3ZjkwLWZlNDEtMTFmMS1iN2EyLTFkODBiNWVkMDQxMy5qcGc=",
+          "credit": "Photo: The Tribune",
+          "alt": "Ex-Bangladesh PM Sheikh Hasina plans Dec 25-27 return; Dhaka terms it ‘bluff’, India urges calm - The Tribune",
+          "sourceUrl": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "The Tribune · announcement and official responses",
+            "url": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/"
+          },
+          {
+            "label": "PTI · ticket reporting",
+            "url": "https://theprint.in/india/several-awami-league-leaders-book-kolkata-dhaka-flights-amid-hasinas-return-announcement/3133673/"
+          },
+          {
+            "label": "PTI · MEA appointment announcement",
+            "url": "https://theprint.in/india/arindam-bagchi-appointed-indias-next-high-commissioner-to-sri-lanka/3133969/"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-world-shipping",
+        "rank": 3,
+        "label": "23 Dec 2026 · World",
+        "beat": "economy",
+        "headline": "Fresh tanker attacks keep Gulf trade exposed",
+        "crux": "New attacks near Iraq and the UAE threaten crews and complicate energy deliveries even without an announced wider war.",
+        "summary": "Reuters reported fresh attacks on tankers off Iraq and the UAE on Tuesday. Iraq’s military described a drone striking MT TRIDENT 9. Reports of separate incidents involve different vessels and locations; the attackers were not established in every case.",
+        "why": "Energy cargoes depend on ships, safe ports and insurers willing to cover voyages. Damage or uncertainty can delay deliveries before any shortage appears at petrol pumps.",
+        "soWhat": "Indian refiners, airlines and importers face possible freight and fuel-cost pressure. These are exposure channels, not proof that every company’s costs have already risen.",
+        "take": "Track actual cargo movement alongside the alarming headlines.",
+        "watch": "Check UK maritime alerts, crew safety reports and subsequent port-operation notices.",
+        "indiaLink": "India imports energy through a region where shipping risk can reach domestic costs.",
+        "photo": "Strait of Hormuz",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Strait of Hormuz",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Strait_of_Hormuz",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Reuters · attacks and military statements",
+            "url": "https://www.reuters.com/world/middle-east/ukmto-says-tanker-hit-off-iraq-monday-iraq-says-oil-tanker-struck-by-projectile-2026-12-22/"
+          },
+          {
+            "label": "Reuters via Business Recorder · incident details",
+            "url": "https://www.brecorder.com/news/amp/40454818"
+          },
+          {
+            "label": "Wikipedia · Strait of Hormuz",
+            "url": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-world-immigration",
+        "rank": 4,
+        "label": "23 Dec 2026 · World",
+        "beat": "us-china",
+        "headline": "US policy decisions test access to computing and immigrant travel",
+        "crux": "Trump has not committed to tighter chip-export legislation; separately, some green-card applicants face travel risks under new guidance.",
+        "summary": "Trump declined Tuesday to commit to signing Congress’s tighter AI-chip export bill. It seeks to restrict advanced-chip access for China and add tracking requirements; chip shares faced pressure in market reporting. Separately, USCIS guidance reported Tuesday raises travel-related risks for some green-card applicants with past unlawful presence.",
+        "why": "Chip restrictions can affect suppliers and overseas computing projects before new capacity exists elsewhere. Immigration guidance is a separate issue: permission to travel and eligibility for permanent residence are different legal questions.",
+        "soWhat": "Indian technology businesses should check supplier access terms. Applicants with a complicated immigration history need case-specific advice before overseas travel.",
+        "take": "Read the actual rule and its status before treating a headline as a universal ban.",
+        "watch": "Check the president’s decision on the bill and the written immigration guidance.",
+        "indiaLink": "Computing supply chains and employment-based immigration both affect Indian households and businesses.",
+        "photo": "United States Citizenship and Immigration Services",
+        "image": {
+          "url": "https://s.abcnews.com/images/GMA/261222_gma_scott_chips1_714_hpMain_16x9_992.jpg",
+          "credit": "Photo: ABC News",
+          "alt": "&#x27;We&#x27;ll see&#x27;: Trump noncommittal on signing chip export control bill that Congress passed unanimously",
+          "sourceUrl": "https://abcnews.com/amp/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Times of India · scope and legal background",
+            "url": "https://timesofindia.indiatimes.com/world/us/green-card-uscis-hb1/articleshow/136958614.cms"
+          },
+          {
+            "label": "ABC · bill status and scope",
+            "url": "https://abcnews.com/amp/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+          },
+          {
+            "label": "Reuters · wider chip-industry effects",
+            "url": "https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-world-serbia",
+        "rank": 5,
+        "label": "23 Dec 2026 · World",
+        "beat": "wildcard",
+        "headline": "Serbia blast toll rises as investigators examine competing claims",
+        "crux": "The confirmed human toll has risen; allegations about responsibility remain disputed and need separate evidence.",
+        "summary": "Serbia’s acting interior minister said the death toll from the explosives-factory disaster had risen to 20, from 16 previously reported. The December 12 blast damaged homes near Belgrade. Investigators are examining the cause, while Russia denies allegations of involvement.",
+        "why": "A munitions-site disaster has both civilian-safety and international-security consequences. Reporting about an intelligence assessment is different from a public forensic finding that establishes who caused the explosion.",
+        "soWhat": "The immediate needs are safe housing, medical care and a credible investigation. Assigning blame too quickly risks obscuring those practical tasks.",
+        "take": "Keep the casualty count and the responsibility claim in separate mental boxes.",
+        "watch": "Look for the investigators’ published findings and updated support for displaced residents.",
+        "indiaLink": "Industrial safety and the wider European security climate matter beyond Serbia.",
+        "photo": "Barič",
+        "image": {
+          "url": "https://live-production.wcms.abc-cdn.net.au/dca587ac8ff0fde42924bff86ed419de?impolicy=wcms_watermark_news&cropH=1956&cropW=3478&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+          "credit": "Photo: abc.net.au",
+          "alt": "drone shot of ruined buildings next to a river",
+          "sourceUrl": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "ABC · official toll and disputed allegations",
+            "url": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+          }
+        ]
+      }
+    ],
+    "markets": {
+      "dashboard": {
+        "id": "2026-12-23-markets-dashboard",
+        "rank": 1,
+        "label": "23 Dec 2026 · Indian Markets",
+        "headline": "Nifty and Sensex soften as oil concerns return",
+        "crux": "The morning snapshot shows softer benchmarks, with oil-related concerns in the news and delayed Sensex data clearly separated.",
+        "summary": "Nifty stood at 25,409.95 against Tuesday’s close of 25,465.20 in the saved morning observation. Sensex stood at 82,798.58 against 82,831.56, using an earlier delayed observation. Reuters linked the cautious start to renewed Gulf shipping attacks and higher crude.",
+        "why": "India’s dependence on imported fuel makes energy disruption a broad economic concern. The snapshot records index direction; it does not establish that oil explains every transaction or that all shares moved together.",
+        "soWhat": "Use the observation times shown in the dashboard. Currency, gold, bond yields and a matching crude quote are unavailable in this snapshot, so no complete cross-asset conclusion follows.",
+        "take": "A small early move is a starting point, not a finished market verdict.",
+        "watch": "Compare the closing breadth and energy news with this morning’s position.",
+        "photo": "NIFTY 50",
+        "image": null,
+        "terms": [],
+        "sources": [
+          {
+            "label": "NSE · exchange data",
+            "url": "https://www.nseindia.com/api/allIndices"
+          },
+          {
+            "label": "Yahoo Finance · delayed BSE quote",
+            "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d"
+          },
+          {
+            "label": "Dated market reporting and calendar",
+            "url": "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 25409.95,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-23"
+          },
+          {
+            "value": 25465.2,
+            "url": "https://www.nseindia.com/api/allIndices",
+            "asOf": "2026-12-23"
+          },
+          {
+            "value": 82798.58,
+            "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "asOf": "2026-12-23"
+          },
+          {
+            "value": 82831.56,
+            "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+            "asOf": "2026-12-23"
+          }
+        ],
+        "asOf": "09:45 IST",
+        "timestamp": "2026-12-23T09:45:30+05:30",
+        "mode": "latest",
+        "session": "open",
+        "rows": [
+          {
+            "name": "Nifty 50",
+            "level": 25409.95,
+            "previousClose": 25465.2,
+            "d1": -0.22,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            },
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Sensex",
+            "level": 82798.58,
+            "previousClose": 82831.56,
+            "d1": -0.04,
+            "source": {
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+              "asOf": "2026-12-23"
+            },
+            "note": "Delayed quote; its observation time differs from collection time.",
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Bank Nifty",
+            "level": 62645.1,
+            "previousClose": 62739,
+            "d1": -0.15,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            },
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Nifty Midcap 150",
+            "level": 22458.3,
+            "previousClose": 22422.35,
+            "d1": 0.16,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            },
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "Nifty Smallcap 250",
+            "level": 17874.5,
+            "previousClose": 17815.45,
+            "d1": 0.33,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            },
+            "w1": null,
+            "m1": null,
+            "ytd": null
+          },
+          {
+            "name": "₹/US$",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "Not collected in this writer run; no value substituted.",
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            }
+          },
+          {
+            "name": "Brent",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "Not collected in this writer run; no value substituted.",
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            }
+          },
+          {
+            "name": "Gold (₹/10 g)",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "Not collected in this writer run; no value substituted.",
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            }
+          },
+          {
+            "name": "India 10-year G-sec yield",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "Not collected in this writer run; no value substituted.",
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            }
+          },
+          {
+            "name": "India VIX",
+            "level": 13.42,
+            "previousClose": 13.38,
+            "d1": 0.3,
+            "source": {
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            }
+          }
+        ],
+        "flows": {
+          "fii": null,
+          "dii": null,
+          "fiiMtd": null,
+          "diiMtd": null,
+          "url": "https://www.nseindia.com/api/allIndices",
+          "asOf": "2026-12-23",
+          "unavailableReason": "Institutional flow report not collected in this run."
+        },
+        "niftyPE": {
+          "now": null,
+          "median5y": null,
+          "url": "https://www.nseindia.com/api/allIndices",
+          "asOf": "2026-12-23",
+          "unavailableReason": "Valuation series not collected in this run."
+        },
+        "dataQualityNotes": [
+          "Nifty 50: unverified historical comparisons are omitted.",
+          "Sensex: unverified historical comparisons are omitted.",
+          "Bank Nifty: unverified historical comparisons are omitted.",
+          "Nifty Midcap 150: unverified historical comparisons are omitted.",
+          "Nifty Smallcap 250: unverified historical comparisons are omitted.",
+          "₹/US$: Not collected in this writer run; no value substituted.",
+          "Brent: Not collected in this writer run; no value substituted.",
+          "Gold (₹/10 g): Not collected in this writer run; no value substituted.",
+          "India 10-year G-sec yield: Not collected in this writer run; no value substituted.",
+          "Flows: Institutional flow report not collected in this run.",
+          "Nifty valuation: Valuation series not collected in this run."
+        ]
+      },
+      "cards": [
+        {
+          "id": "2026-12-23-markets-sectors",
+          "rank": 2,
+          "label": "23 Dec 2026 · Indian Markets",
+          "headline": "Banks lag while smaller-company indices hold up better",
+          "crux": "The saved index mix is uneven; banking weakness and firmer smaller-company benchmarks do not imply the same outcome for every constituent.",
+          "summary": "Bank Nifty stood at 62,645.10 against 62,739.00 previously. The saved midcap and smallcap benchmarks were above their previous closes even as the headline Nifty weakened. These are index observations, not individual stock-price readings.",
+          "why": "Large banks can pull a benchmark in a different direction from the wider market. Reporting also flagged energy concerns, which can affect fuel users such as IndiGo differently from upstream producers such as ONGC.",
+          "soWhat": "For HDFC Bank and ICICI Bank, inspect their own disclosures and closing contribution before assigning a company-specific cause. The banking index alone cannot supply that answer.",
+          "take": "Read the market’s composition before calling the whole market weak.",
+          "watch": "Check closing bank performance and the exchange’s advance–decline data.",
+          "photo": "National Stock Exchange of India",
+          "image": null,
+          "terms": [],
+          "sources": [
+            {
+              "label": "NSE · exchange data",
+              "url": "https://www.nseindia.com/api/allIndices"
+            },
+            {
+              "label": "Dated market reporting and calendar",
+              "url": "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+            },
+            {
+              "label": "Wikipedia · National Stock Exchange of India",
+              "url": "https://en.wikipedia.org/wiki/National_Stock_Exchange_of_India"
+            }
+          ],
+          "evidence": [
+            {
+              "value": 62645.1,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            },
+            {
+              "value": 62739,
+              "url": "https://www.nseindia.com/api/allIndices",
+              "asOf": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-markets-company",
+          "rank": 3,
+          "label": "23 Dec 2026 · Indian Markets",
+          "headline": "Shalimar’s export orders need delivery and cash conversion",
+          "crux": "Shalimar Paints has a fresh order catalyst; Wipro’s reported subsidiary clean-up is a different, administrative kind of announcement.",
+          "summary": "Company coverage highlighted export orders for Shalimar Paints’ subsidiaries and Wipro’s dissolution of a small UK subsidiary. The former concerns future business execution; the latter was described as simplifying the group structure. Neither announcement by itself is a new quarterly earnings result.",
+          "why": "An order can support revenue only when it is executed, and profit depends on costs and collection. Closing a subsidiary can remove complexity without creating a new source of sales.",
+          "soWhat": "For Shalimar, track delivery and payment rather than extrapolating an order headline into earnings. For Wipro, assess the stated operational effect separately from customer demand.",
+          "take": "Ask how a filing reaches revenue, profit or cash.",
+          "watch": "Check the next company filing for execution progress and any material operational impact.",
+          "photo": "Shalimar Paints",
+          "image": {
+            "url": "https://c.ndtvimg.com/2026-12/tue7kf9zi_bb_625x300_22_December_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+            "credit": "Photo: www.ndtvprofit.com",
+            "alt": "Stock To Watch Today: Maruti Suzuki, Wipro, L&T, Cupid, Paytm, Dr Reddy&#039;s, Jubilant Foodworks & More",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/stock-to-watch-today-maruti-suzuki-wipro-l-t-cupid-paytm-shalimar-paints-jubilant-foodworks-more-12501116",
+            "auto": true
+          },
+          "terms": [],
+          "sources": [
+            {
+              "label": "Dated market reporting and calendar",
+              "url": "https://www.ndtvprofit.com/markets/stock-to-watch-today-maruti-suzuki-wipro-l-t-cupid-paytm-shalimar-paints-jubilant-foodworks-more-12501116"
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "id": "2026-12-23-markets-ipo",
+          "rank": 4,
+          "label": "23 Dec 2026 · Indian Markets",
+          "headline": "New listings and closing bids need separate decisions",
+          "crux": "Sillverton’s scheduled listing and closing SME bids create different risks; a busy calendar is not evidence that an issue is attractive.",
+          "summary": "The broker calendar lists Sillverton Industries for listing today, while Eco Fuel Systems and Neptune Holidays reach their bidding deadline. The live exchange table did not expose subscription figures in the retrieved page, so none are supplied here.",
+          "why": "A listing concerns trading in an allotted security; bidding concerns applying before price discovery is complete. Small-company issues may also have different liquidity and lot-size constraints from familiar large-cap shares.",
+          "soWhat": "Check the issuer’s offer document, final exchange notice and application cut-off through your broker. Treat unofficial premium chatter as distinct from an executed exchange price.",
+          "take": "Separate the calendar event from the investment case.",
+          "watch": "Check the official listing notice and final subscription update before relying on a calendar entry.",
+          "photo": "Initial public offering",
+          "image": null,
+          "terms": [],
+          "sources": [
+            {
+              "label": "Dated market reporting and calendar",
+              "url": "https://zerodha.com/ipo/"
+            },
+            {
+              "label": "NSE · exchange data",
+              "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "id": "2026-12-23-markets-flows",
+          "rank": 5,
+          "label": "23 Dec 2026 · Indian Markets",
+          "headline": "Missing flow totals limit explanations of today’s selling",
+          "crux": "Institutional flow totals and valuation comparisons are unavailable here; that gap should constrain the explanation rather than invite a guess.",
+          "summary": "The snapshot has no usable foreign or domestic institutional flow totals, no monthly totals and no historical Nifty earnings-multiple comparison. Those fields remain explicitly unavailable. The NSE report page retrieved during research did not provide the table values.",
+          "why": "An index falling does not identify who sold. Institutional totals also describe an aggregate and usually arrive after trading; they cannot prove why a particular morning order in Reliance Industries or Infosys occurred.",
+          "soWhat": "Avoid interpreting an absent total as zero or assuming local institutions offset foreign selling. Use official post-session reports before making that claim.",
+          "take": "An honest gap is more useful than a confident invented explanation.",
+          "watch": "Check the exchange’s next dated institutional-flow report and its revision status.",
+          "photo": "National Stock Exchange of India",
+          "image": null,
+          "terms": [],
+          "sources": [
+            {
+              "label": "NSE · exchange data",
+              "url": "https://www.nseindia.com/reports/fii-dii"
+            },
+            {
+              "label": "NSE · exchange data",
+              "url": "https://www.nseindia.com/api/allIndices"
+            },
+            {
+              "label": "Wikipedia · National Stock Exchange of India",
+              "url": "https://en.wikipedia.org/wiki/National_Stock_Exchange_of_India"
+            }
+          ],
+          "evidence": []
+        }
+      ]
+    },
+    "investing": [
+      {
+        "id": "2026-12-23-investing-tiindia",
+        "rank": 1,
+        "label": "23 Dec 2026 · Stock research",
+        "headline": "Tube Investments needs new ventures to earn their funding",
+        "crux": "TIINDIA combines historic growth with a lower earnings multiple; operating performance and the stated failure conditions matter more than the screen alone.",
+        "slot": "dip",
+        "symbol": "TIINDIA",
+        "summary": "Tube Investments makes engineering products used by vehicle and industrial customers, and has expanded into electric mobility. Over five years, sales grew about 30% annually and profit about 17%. Average return on capital was 24.6%, with low debt. Operating cash was positive in all five years. Histories were collected Saturday; valuation uses Tuesday’s close.",
+        "why": "Commodity costs and delayed customer price adjustments have pressured the engineering businesses. Management also described battery costs and currency movements affecting electric mobility. These disclosures give a business explanation for investor concern, without proving that one factor caused the entire share-price decline.",
+        "soWhat": "The P/E is about 56.6, against a five-year median of 73.2. A lower multiple helps only if the earnings remain dependable.",
+        "take": "Judge the business conditions behind the discount before treating it as an opportunity.",
+        "watch": "Check electric-mobility losses, funding commitments and cost recovery in the next results.",
+        "thesis": [
+          "Existing manufacturing relationships support repeat business.",
+          "Cash generation can help fund expansion.",
+          "Several end markets reduce reliance on one product."
+        ],
+        "breakers": [
+          "Electric-mobility losses could consume more funding than expected.",
+          "Cost recovery or customer demand could disappoint."
+        ],
+        "moat": "Brand",
+        "moatWhy": "Manufacturing know-how and established customer qualifications provide an advantage, although customers can use competing suppliers.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": null,
+        "photo": "Tube Investments of India",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: Tube Investments of India Ltd.",
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv"
+          },
+          {
+            "label": "Company · management transcript",
+            "url": "https://nsearchives.nseindia.com/corporate/TIINDIA_11112026112907_TIINSEBSEDisclosureTranscriptEarningsCall.pdf"
+          }
+        ],
+        "whyFell": "Commodity costs and delayed customer price adjustments have pressured the engineering businesses. Management also described battery costs and currency movements affecting electric mobility. These disclosures give a business explanation for investor concern, without proving that one factor caused the entire share-price decline. This is the reported operating context, not a claim of one cause for each daily price move.",
+        "evidence": [
+          {
+            "value": 2014.9,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 40786,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.17,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 24.6,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.11,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 30,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 17,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 39.4,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 44.1,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -0.01,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 35.6,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 73.2,
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 45.41,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 3335.2,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 2005.2,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 56.6,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          }
+        ],
+        "sector": "Automobile and Auto Components",
+        "kind": "non-financial",
+        "price": 2014.9,
+        "quoteDate": "2026-12-22",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 40786,
+          "divYield": 0.17,
+          "roce5y": 24.6,
+          "de": 0.11,
+          "salesCagr5y": 30,
+          "profitCagr5y": 17,
+          "ocfPositiveYears": 5,
+          "profitYoY": 39.4,
+          "promoterHolding": 44.1,
+          "promoterChange": -0.01,
+          "eps": 35.6,
+          "peMedian5y": 73.2,
+          "avgDailyValue": 45.41,
+          "high52": 3335.2,
+          "low52": 2005.2,
+          "pe": 56.6
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/TIINDIA/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 2605.92,
+        "buyBelow": 2084.74,
+        "verdict": "Buy",
+        "dip": {
+          "fromHigh": -39.6,
+          "fromLow": 0.5,
+          "peers": 39,
+          "sectorFromHigh": -15.8,
+          "fall": "sector-wide"
+        },
+        "repeat": {
+          "lastDate": "2026-12-17",
+          "reason": "Verdict changed from Wait to Buy"
+        }
+      },
+      {
+        "id": "2026-12-23-investing-ksb",
+        "rank": 2,
+        "label": "23 Dec 2026 · Stock research",
+        "headline": "KSB’s pump orders need to translate into stronger margins",
+        "crux": "KSB combines historic growth with a lower earnings multiple; operating performance and the stated failure conditions matter more than the screen alone.",
+        "slot": "dip",
+        "symbol": "KSB",
+        "summary": "KSB makes pumps and valves for industry, water systems and energy projects, including specialised equipment requiring customer testing. Over five years, sales grew about 17% annually and profit about 25%. Average return on capital was 23.2%, with no debt. Operating cash was positive in all five years. Histories were collected Saturday; valuation uses Tuesday’s close.",
+        "why": "Management described commodity inflation, fixed-price orders and a less favourable product mix. Those issues can depress profit while sales rise. Nuclear-equipment testing also affects delivery timing. They provide sourced risks behind the weaker valuation, rather than proof that all announced orders will convert promptly.",
+        "soWhat": "The P/E is about 41.22, against a five-year median of 50.8. A lower multiple helps only if the earnings remain dependable.",
+        "take": "Judge the business conditions behind the discount before treating it as an opportunity.",
+        "watch": "Check valve profitability, pump margins and customer-testing milestones in the next filing.",
+        "thesis": [
+          "Specialised equipment requires technical qualification.",
+          "Installed pumps create opportunities for servicing.",
+          "Historic cash generation supports operations without debt."
+        ],
+        "breakers": [
+          "Fixed-price contracts could leave input inflation unrecovered.",
+          "Testing delays could postpone deliveries and cash receipts."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "Qualified equipment, testing requirements and service support make changing suppliers costly for some industrial applications.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": null,
+        "photo": "KSB SE",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: KSB Ltd.",
+            "url": "https://www.screener.in/company/KSB/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv"
+          },
+          {
+            "label": "Company · management transcript",
+            "url": "https://nsearchives.nseindia.com/corporate/KSB_20112026155526_KSB_Investor_transcript_cover_letter_20112026_signed.pdf"
+          }
+        ],
+        "whyFell": "Management described commodity inflation, fixed-price orders and a less favourable product mix. Those issues can depress profit while sales rise. Nuclear-equipment testing also affects delivery timing. They provide sourced risks behind the weaker valuation, rather than proof that all announced orders will convert promptly. This is the reported operating context, not a claim of one cause for each daily price move.",
+        "evidence": [
+          {
+            "value": 604.35,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 10816,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.71,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 23.2,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 17,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 25,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -10.29,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 69.8,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 14.66,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 50.8,
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5.86,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 1028.3,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 609,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 41.22,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          }
+        ],
+        "sector": "Capital Goods",
+        "kind": "non-financial",
+        "price": 604.35,
+        "quoteDate": "2026-12-22",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 10816,
+          "divYield": 0.71,
+          "roce5y": 23.2,
+          "de": 0,
+          "salesCagr5y": 17,
+          "profitCagr5y": 25,
+          "ocfPositiveYears": 5,
+          "profitYoY": -10.29,
+          "promoterHolding": 69.8,
+          "promoterChange": 0,
+          "eps": 14.66,
+          "peMedian5y": 50.8,
+          "avgDailyValue": 5.86,
+          "high52": 1028.3,
+          "low52": 609,
+          "pe": 41.22
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/KSB/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 744.73,
+        "buyBelow": 595.78,
+        "verdict": "Wait",
+        "dip": {
+          "fromHigh": -41.2,
+          "fromLow": -0.8,
+          "peers": 68,
+          "sectorFromHigh": -27.8,
+          "fall": "sector-wide"
+        }
+      },
+      {
+        "id": "2026-12-23-investing-hindcopper",
+        "rank": 3,
+        "label": "23 Dec 2026 · Stock research",
+        "headline": "Hindustan Copper’s resource advantage still faces the commodity cycle",
+        "crux": "HINDCOPPER combines historic growth with a lower earnings multiple; operating performance and the stated failure conditions matter more than the screen alone.",
+        "slot": "pick",
+        "symbol": "HINDCOPPER",
+        "summary": "Hindustan Copper mines copper and processes it into saleable products, giving it exposure to a material used in electrical systems. Over five years, sales grew about 11% annually and profit about 55%. Average return on capital was 24%, with no debt. Operating cash was positive in all five years. Histories were collected Saturday; valuation uses Tuesday’s close.",
+        "why": "Owning a mineral resource does not mean controlling the international selling price. Output, ore quality, recovery and operating costs all influence earnings. A period of unusually favourable prices can also make a historical earnings comparison look cheaper than its through-cycle economics.",
+        "soWhat": "The P/E is about 23.54, against a five-year median of 52. A lower multiple helps only if the earnings remain dependable.",
+        "take": "Judge the business conditions behind the discount before treating it as an opportunity.",
+        "watch": "Check mine output, realised copper prices and expansion execution in the next report.",
+        "thesis": [
+          "A domestic mining asset base supports access to copper resources.",
+          "Electrical and industrial uses underpin demand for the metal.",
+          "Historic cash generation supports the operating case."
+        ],
+        "breakers": [
+          "A prolonged copper-price fall would weaken earnings.",
+          "Mining delays or disappointing recovery could reduce saleable output."
+        ],
+        "moat": "Regulated asset",
+        "moatWhy": "Access to mineral resources and mining permissions creates entry barriers; it does not remove commodity-price competition.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": null,
+        "photo": "Hindustan Copper",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: Hindustan Copper Ltd.",
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 375.2,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 37129,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.74,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 24,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 11,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 55,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 181.52,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 60.14,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -6,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 15.94,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 52,
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 128.3,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 760.05,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 374.85,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 23.54,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          }
+        ],
+        "sector": "Metals & Mining",
+        "kind": "non-financial",
+        "price": 375.2,
+        "quoteDate": "2026-12-22",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 37129,
+          "divYield": 0.74,
+          "roce5y": 24,
+          "de": 0,
+          "salesCagr5y": 11,
+          "profitCagr5y": 55,
+          "ocfPositiveYears": 5,
+          "profitYoY": 181.52,
+          "promoterHolding": 60.14,
+          "promoterChange": -6,
+          "eps": 15.94,
+          "peMedian5y": 52,
+          "avgDailyValue": 128.3,
+          "high52": 760.05,
+          "low52": 374.85,
+          "pe": 23.54
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/HINDCOPPER/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 828.88,
+        "buyBelow": 663.1,
+        "verdict": "Buy",
+        "score": 0.881
+      },
+      {
+        "id": "2026-12-23-investing-trent",
+        "rank": 4,
+        "label": "23 Dec 2026 · Stock research",
+        "headline": "Trent’s fast retail growth still needs productive new stores",
+        "crux": "TRENT combines historic growth with a lower earnings multiple; operating performance and the stated failure conditions matter more than the screen alone.",
+        "slot": "pick",
+        "symbol": "TRENT",
+        "summary": "Trent operates retail formats selling clothing and other consumer products, making store economics and repeat visits central to the business. Over five years, sales grew about 51% annually and profit about 69%. Average return on capital was 20.4%, with low debt. Operating cash was positive in all five years. Histories were collected Saturday; valuation uses Tuesday’s close.",
+        "why": "Opening outlets adds selling space, but rent, staff and inventory arrive before every new location reaches maturity. Fashion also requires matching what customers want without leaving too much unsold stock. The important test is profitable expansion rather than store count alone.",
+        "soWhat": "The P/E is about 89.79, against a five-year median of 137.2. A lower multiple helps only if the earnings remain dependable.",
+        "take": "Judge the business conditions behind the discount before treating it as an opportunity.",
+        "watch": "Check comparable-store sales, inventory and new-store profitability in the next results.",
+        "thesis": [
+          "Established formats can support repeat shopping.",
+          "Expansion gives successful merchandising a larger audience.",
+          "Historic operating cash supports the growth story."
+        ],
+        "breakers": [
+          "Weak new-store productivity could dilute returns.",
+          "Discounting or unsold inventory could erode margins."
+        ],
+        "moat": "Brand",
+        "moatWhy": "Recognisable retail formats and merchandising build customer familiarity, while rival brands and local shops keep competition active.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Westside_Store_-_Mani_Square_Mall_-_Kolkata_20180223154855.jpg/960px-Westside_Store_-_Mani_Square_Mall_-_Kolkata_20180223154855.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Westside Store - Mani Square Mall - Kolkata 20180223154855",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Trent_Limited",
+          "auto": true
+        },
+        "photo": "Trent Limited",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: Trent Ltd.",
+            "url": "https://www.screener.in/company/TRENT/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv"
+          },
+          {
+            "label": "Wikipedia · Trent Limited",
+            "url": "https://en.wikipedia.org/wiki/Trent_Limited"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 3225.2,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 170416,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.13,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 20.4,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.3,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 51,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 69,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 25.47,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 37.01,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 35.92,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 137.2,
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 571.62,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 3465,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 2183.67,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 89.79,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          }
+        ],
+        "sector": "Consumer Services",
+        "kind": "non-financial",
+        "price": 3225.2,
+        "quoteDate": "2026-12-22",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 170416,
+          "divYield": 0.13,
+          "roce5y": 20.4,
+          "de": 0.3,
+          "salesCagr5y": 51,
+          "profitCagr5y": 69,
+          "ocfPositiveYears": 5,
+          "profitYoY": 25.47,
+          "promoterHolding": 37.01,
+          "promoterChange": 0,
+          "eps": 35.92,
+          "peMedian5y": 137.2,
+          "avgDailyValue": 571.62,
+          "high52": 3465,
+          "low52": 2183.67,
+          "pe": 89.79
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/TRENT/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 4928.22,
+        "buyBelow": 3942.58,
+        "verdict": "Buy",
+        "score": 0.81
+      },
+      {
+        "id": "2026-12-23-investing-ltm",
+        "rank": 5,
+        "label": "23 Dec 2026 · Stock research",
+        "headline": "LTM’s customer relationships must support profitable technology change",
+        "crux": "LTM combines historic growth with a lower earnings multiple; operating performance and the stated failure conditions matter more than the screen alone.",
+        "slot": "pick",
+        "symbol": "LTM",
+        "summary": "LTM provides technology services such as developing and maintaining applications, managing systems and helping clients implement digital projects. Over five years, sales grew about 28% annually and profit about 23%. Average return on capital was 35.2%, with low debt. Operating cash was positive in all five years. Histories were collected Saturday; valuation uses Tuesday’s close.",
+        "why": "Customers want dependable systems and measurable business outcomes, not simply more billed hours. Automation can lower delivery effort while also changing what clients pay for. Existing relationships help, but renewal pricing and the mix of new work determine how much value the provider keeps.",
+        "soWhat": "The P/E is about 22.18, against a five-year median of 33.8. A lower multiple helps only if the earnings remain dependable.",
+        "take": "Judge the business conditions behind the discount before treating it as an opportunity.",
+        "watch": "Check new contracts, renewal pricing and profit conversion in the next results.",
+        "thesis": [
+          "Embedded client relationships can support recurring work.",
+          "Technical delivery knowledge can be reused across projects.",
+          "Historic cash generation supports financial flexibility."
+        ],
+        "breakers": [
+          "Client spending cuts or contract losses could weaken growth.",
+          "Automation benefits passed entirely to clients could compress margins."
+        ],
+        "moat": "Switching cost",
+        "moatWhy": "Knowledge of customer systems and embedded delivery processes creates migration effort, but does not prevent competitive repricing.",
+        "terms": [
+          {
+            "term": "P/E",
+            "meaning": "Share price divided by yearly earnings per share."
+          },
+          {
+            "term": "return on capital",
+            "meaning": "Profit relative to money invested in the business."
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mt_Front%2C_Mindtree_Chennai_%282014%29.jpg/960px-Mt_Front%2C_Mindtree_Chennai_%282014%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "LTIMindtree",
+          "sourceUrl": "https://en.wikipedia.org/wiki/LTIMindtree",
+          "auto": true
+        },
+        "photo": "LTIMindtree",
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-19",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener.in: LTM Ltd.",
+            "url": "https://www.screener.in/company/LTM/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2026-12-22",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv"
+          },
+          {
+            "label": "Wikipedia · LTIMindtree",
+            "url": "https://en.wikipedia.org/wiki/LTIMindtree"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 4193.1,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 123438,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 1.8,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 35.2,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.09,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 28,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 23,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 5,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": -0.07,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 69.01,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 0.52,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 189.06,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 33.8,
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          {
+            "value": 251.32,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          {
+            "value": 6429.5,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 3528,
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          {
+            "value": 22.18,
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          }
+        ],
+        "sector": "Information Technology",
+        "kind": "non-financial",
+        "price": 4193.1,
+        "quoteDate": "2026-12-22",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 123438,
+          "divYield": 1.8,
+          "roce5y": 35.2,
+          "de": 0.09,
+          "salesCagr5y": 28,
+          "profitCagr5y": 23,
+          "ocfPositiveYears": 5,
+          "profitYoY": -0.07,
+          "promoterHolding": 69.01,
+          "promoterChange": 0.52,
+          "eps": 189.06,
+          "peMedian5y": 33.8,
+          "avgDailyValue": 251.32,
+          "high52": 6429.5,
+          "low52": 3528,
+          "pe": 22.18
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/LTM/consolidated/",
+            "asOf": "2026-12-19"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "asOf": "2026-12-18"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "asOf": "2026-12-22"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_22122026.csv",
+            "asOf": "2026-12-22"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 6390.23,
+        "buyBelow": 5112.18,
+        "verdict": "Buy",
+        "score": 0.81
+      }
+    ],
+    "tech": [
+      {
+        "id": "2026-12-23-tech-apple",
+        "rank": 1,
+        "label": "23 Dec 2026 · AI & Tech",
+        "beat": "launch",
+        "headline": "Apple’s security update deserves attention even after last week’s upgrade",
+        "crux": "Apple’s fresh patch addresses a flaw reportedly used against selected targets; checking your installed version is a useful action today.",
+        "summary": "Apple’s security notes describe iOS and iPadOS 27.3.1, released Monday and reported widely Tuesday. They fix a backup-related flaw that Apple says may have been used in sophisticated attacks against specific people on older software.",
+        "why": "A recent major update does not mean every later security fix is already installed. Targeted attacks also do not mean every iPhone was compromised; the sensible response is maintenance rather than panic.",
+        "soWhat": "If you use an eligible iPhone or iPad, check Software Update and complete any offered installation. Organisations should confirm managed devices receive the fixes.",
+        "take": "This is a practical update task, not a reason to replace a phone.",
+        "watch": "Check the installed software version after the device restarts.",
+        "tryThis": "Open Settings, General, Software Update and review the available release.",
+        "photo": "IPhone",
+        "image": {
+          "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/iphone-17-pro-pro-max-orange-blue.jpg?quality=82&strip=all&resize=1200,628",
+          "credit": "Photo: 9to5Mac",
+          "alt": "iPhone backup flaw patched in iOS 27.3.1 and iPadOS 27.3.1",
+          "sourceUrl": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Apple · security release notes",
+            "url": "https://support.apple.com/en-us/150281"
+          },
+          {
+            "label": "9to5Mac · current reporting",
+            "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-tech-redmi",
+        "rank": 2,
+        "label": "23 Dec 2026 · AI & Tech",
+        "beat": "launch",
+        "headline": "Redmi’s new generation needs a closer specification check",
+        "crux": "A new Redmi launch emphasises endurance, but a later model name alone does not establish an all-round improvement.",
+        "summary": "Xiaomi’s Redmi Note 18 family debuted in China Tuesday. Its official preview emphasised screen brightness, durability and endurance. Availability in China should not be treated as an announcement of an Indian release or an Indian price.",
+        "why": "Phone generations often change several trade-offs at once. Bigger battery claims, processor changes and charging capabilities need separate comparisons; a higher model number is not a measurement of usefulness.",
+        "soWhat": "Indian buyers can wait for local specifications, warranty terms and independent battery testing before comparing this family with phones already sold here.",
+        "take": "Ask what improves your daily use, rather than assuming every new generation wins.",
+        "watch": "Look for Xiaomi’s India announcement and independent endurance testing.",
+        "tryThis": "Make a checklist of battery life, weight, support years and local warranty.",
+        "photo": "Redmi",
+        "image": {
+          "url": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-18-pro/-952x498w6/gsmarena_000.jpg",
+          "credit": "Photo: GSMArena.com",
+          "alt": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek",
+          "sourceUrl": "https://www.gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Xiaomi Community · official launch preview",
+            "url": "https://c.mi.com/global/post/2472644"
+          },
+          {
+            "label": "GSMArena · launch reporting",
+            "url": "https://www.gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-tech-oversight",
+        "rank": 3,
+        "label": "23 Dec 2026 · AI & Tech",
+        "beat": "policy",
+        "headline": "An independent agent review challenges confidence in AI oversight",
+        "crux": "METR’s assessment concerns Anthropic’s internal agents and controls, not proof that every public chatbot behaves the same way.",
+        "summary": "METR published an independent assessment Tuesday after researchers worked inside Anthropic. It found weaknesses in the oversight of internally deployed agents and warned that some harmful activity might escape detection. The report explicitly distinguishes internal systems from customer-facing Claude products.",
+        "why": "Giving software permission to act changes the safety question: a convincing answer is no longer the only thing that matters. Organisations also need permissions, records and checks that remain effective when the agent behaves unexpectedly.",
+        "soWhat": "For workplace automation, limit access and require human approval for consequential actions. A vendor’s capability demonstration is not enough evidence of dependable oversight.",
+        "take": "Measure what the controls stop, not just how impressive the agent looks.",
+        "watch": "Check published remediation and repeat assessments of the affected control systems.",
+        "tryThis": "List one workflow’s permissions and remove anything unnecessary before enabling automation.",
+        "photo": "Artificial intelligence",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kismet-IMG_6007-gradient.jpg/960px-Kismet-IMG_6007-gradient.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Kismet-IMG 6007-gradient",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "METR · independent assessment",
+            "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf"
+          },
+          {
+            "label": "Reuters · assessment reporting",
+            "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+          },
+          {
+            "label": "Wikipedia · Artificial intelligence",
+            "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-tech-whatsapp",
+        "rank": 4,
+        "label": "23 Dec 2026 · AI & Tech",
+        "beat": "india",
+        "headline": "WhatsApp’s rival-agent restrictions face an Indian competition complaint",
+        "crux": "A complaint challenges Meta’s control of AI distribution; allegations and a possible examination are not a final finding of wrongdoing.",
+        "summary": "Together We Fight has complained to India’s competition regulator about rival AI agents losing WhatsApp access while Meta offers its own assistant. Reporting Tuesday and Wednesday describes requested interim relief, including restoring access on comparable terms.",
+        "why": "An assistant needs a route to customers as well as a capable model. A widely used messaging app can lower that access cost, so exclusion may matter especially to smaller providers. These are the complainant’s concerns, awaiting the regulator’s assessment.",
+        "soWhat": "Users should keep essential information portable; Indian AI businesses need a second distribution route rather than depending entirely on one platform.",
+        "take": "Control of the doorway can matter as much as the tool behind it.",
+        "watch": "Look for a public CCI order on the complaint or interim relief.",
+        "tryThis": "Check whether your assistant lets you export data or use another channel.",
+        "photo": "WhatsApp",
+        "image": {
+          "url": "https://images.financialexpressdigital.com/2026/12/whatsapp.express.jpg",
+          "credit": "Photo: FE Tech Bytes",
+          "alt": "CCI likely to examine Meta’s WhatsApp AI curbs",
+          "sourceUrl": "https://www.financialexpress.com/life/technology-cci-likely-to-examine-metas-whatsapp-ai-curbs-4417011/",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Financial Express · complaint and requested relief",
+            "url": "https://www.financialexpress.com/life/technology-cci-likely-to-examine-metas-whatsapp-ai-curbs-4417011/"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-tech-nebius",
+        "rank": 5,
+        "label": "23 Dec 2026 · AI & Tech",
+        "beat": "deal",
+        "headline": "Israel reserves AI computing access through a multiyear Nebius agreement",
+        "crux": "A government computing agreement shows that access to infrastructure, not only model releases, shapes who can build AI.",
+        "summary": "Israel’s government announced a six-year engagement with Nebius for advanced Nvidia computing access for academia, industry and government. The official announcement describes it as an early step in the country’s national AI programme.",
+        "why": "Training and operating AI requires computing infrastructure that many research groups and businesses cannot buy individually. A shared programme can widen access, but signing an agreement is different from delivering usable capacity.",
+        "soWhat": "Indian readers can compare the model with domestic shared-compute programmes: eligibility, availability and actual usable hours matter alongside headline capacity.",
+        "take": "The revealing question is who gets reliable access, at what cost.",
+        "watch": "Check the programme’s service-start date, user allocation rules and delivered availability.",
+        "tryThis": "For one AI project, estimate the compute access and support it actually needs.",
+        "photo": "Graphics processing unit",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AMD_HD5470_GPU.JPG/960px-AMD_HD5470_GPU.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "AMD HD5470 GPU",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Graphics_processing_unit",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Israel government · programme announcement",
+            "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
+          },
+          {
+            "label": "Reuters · deal reporting",
+            "url": "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/"
+          },
+          {
+            "label": "Wikipedia · Graphics processing unit",
+            "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+          }
+        ]
+      }
+    ],
+    "psychology": [
+      {
+        "id": "2026-12-23-psychology-hypercorrection",
+        "rank": 1,
+        "label": "23 Dec 2026 · Psychology",
+        "headline": "Being confidently wrong can make a correction stick",
+        "concept": "Hypercorrection after confident factual errors",
+        "study": {
+          "authors": "Janet Metcalfe, Brady Butterfield, Christian Habeck and Yaakov Stern",
+          "year": 2012,
+          "published": "2012-03-27",
+          "sample": 15,
+          "era": "classic"
+        },
+        "summary": "You answer a quiz question immediately, then discover that the answer you were certain about is wrong. That small shock can feel embarrassing. Yet it may also make the correct answer more memorable than feedback on something you only guessed.",
+        "belief": "We often assume a strongly held wrong answer must be harder to replace because it already comes to mind so easily.",
+        "experiment": "Metcalfe and colleagues recruited fifteen people for a general-knowledge task; one person’s imaging data was excluded. Participants answered questions and rated confidence, received correct answers during a brain scan, then faced a later test without feedback.",
+        "finding": "Initial answers were correct about 34% of the time. Retest accuracy averaged 69% on the selected material. Among errors, greater initial confidence was associated with better correction, rather than worse correction.",
+        "why": "A confident prediction creates a clear expectation. When the answer sharply contradicts it, the mismatch draws attention. The researchers interpreted their findings as consistent with extra processing of the correction and managing competition from the old answer.",
+        "examples": [
+          "In exam revision, discovering that your confidently stated definition is wrong gives you a specific correction to practise.",
+          "At work, write down your forecast before checking the actual result, so a surprise becomes visible."
+        ],
+        "soWhat": "Keep a record of confident mistakes instead of hiding them. The useful ingredient is accurate corrective information, not embarrassment by itself.",
+        "useThisWeek": "Answer five revision questions, mark confidence, then review the explanations for the mistakes you felt sure about.",
+        "limits": "This was a small, selected factual-learning sample with a short retest. It does not show that deeply personal or political beliefs change as easily.",
+        "take": "A surprising correction can become a useful memory cue.",
+        "photo": "Janet Metcalfe",
+        "image": null,
+        "terms": [],
+        "sources": [
+          {
+            "label": "Original research · methods and findings",
+            "url": "https://www.columbia.edu/cu/psychology/metcalfe/PDFs/Metcalfe.Butterfield.Habeck.Stern.pdf"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-psychology-benign-violation",
+        "rank": 2,
+        "label": "23 Dec 2026 · Psychology",
+        "headline": "A joke needs surprise and a sense of safety",
+        "concept": "Benign violations and the boundary of humour",
+        "study": {
+          "authors": "A. Peter McGraw and Caleb Warren",
+          "year": 2010,
+          "published": "2010-06-29",
+          "sample": 66,
+          "era": "classic"
+        },
+        "summary": "A friend teases you about arriving late and everyone laughs. The same words from a hostile colleague can sting. What changed was not just the sentence. Your interpretation of the relationship and the threat changed too.",
+        "belief": "We often describe humour as something unexpected, forgetting that an unexpected event can also be frightening or upsetting.",
+        "experiment": "In the first of five studies, McGraw and Warren asked sixty-six campus volunteers to read four pairs of scenarios. Each pair contained an ordinary version and a version breaking a moral expectation. People reported whether the behaviour was wrong and whether it made them laugh.",
+        "finding": "Across the scenarios, violation versions drew reported laughter in 44% of responses, compared with 5% for controls. They were also much more likely to be judged wrong: 69% compared with 2%.",
+        "why": "The proposed explanation is that something can break an expectation while still feeling acceptable or distant enough to be safe. Remove the break and there may be no joke; remove the safety and amusement can become offence. Safety is judged by the audience, not declared by the speaker.",
+        "examples": [
+          "A self-directed joke in a presentation can feel safer than mocking an unfamiliar teammate.",
+          "A family WhatsApp joke about a shared inconvenience may fail when forwarded to someone directly harmed by it."
+        ],
+        "soWhat": "When humour fails, ask what the listener experienced as threatening rather than insisting that the intention was harmless.",
+        "useThisWeek": "Before using a joke at work, identify the target and ask how it sounds to someone with less power.",
+        "limits": "The scenarios and campus sample cannot define acceptable humour in every culture. The theory explains a pattern, not permission to offend.",
+        "take": "Surprise starts a joke; felt safety helps it land.",
+        "photo": "Humour",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Volunteer_Community_Relations_DVIDS190255.jpg/960px-Volunteer_Community_Relations_DVIDS190255.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Humour",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Humour",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Original research · methods and findings",
+            "url": "https://leeds-faculty.colorado.edu/mcgrawp/pdf/mcgraw.warren.2010.pdf"
+          },
+          {
+            "label": "Wikipedia · Humour",
+            "url": "https://en.wikipedia.org/wiki/Humour"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-psychology-feedback-identity",
+        "rank": 3,
+        "label": "23 Dec 2026 · Psychology",
+        "headline": "Feedback can describe a strength instead of issuing another demand",
+        "concept": "Attributing constructive behaviour rather than demanding it",
+        "study": {
+          "authors": "Richard L. Miller, Philip Brickman and Diana Bolen",
+          "year": 1975,
+          "published": "1975-03-01",
+          "sample": 96,
+          "era": "classic"
+        },
+        "summary": "A child hears that they should work harder at maths. Another hears that they have been approaching maths carefully. Both messages sound encouraging, but one highlights a shortfall while the other offers a picture of a capable learner.",
+        "belief": "The common assumption is that telling someone what they should do is the clearest way to improve their behaviour.",
+        "experiment": "Miller and colleagues studied ninety-six second-grade children across four Chicago classrooms. Over eight days, groups received messages about their ability or motivation, demands to improve, reinforcement, or no message. Researchers measured maths and self-esteem before and after, including a delayed test.",
+        "finding": "Maths-related self-esteem in the descriptive-feedback groups rose from 2.66 to 3.50, compared with 2.84 to 3.13 in persuasion groups. Maths gains in the descriptive-feedback conditions also persisted better over the two-week delay.",
+        "why": "Repeated feedback can become evidence people use to understand themselves. A demand may imply that the desired quality is missing. A believable description of constructive behaviour can make repeating it feel consistent with who someone is. That is a possible mechanism, not a reason to invent flattering claims.",
+        "examples": [
+          "Tell a teammate which careful checking step improved the report instead of only saying to be more diligent.",
+          "At home, notice a child’s completed working before asking for the next practice exercise."
+        ],
+        "soWhat": "Base encouragement on something observable. Empty identity labels can create pressure and may be hard to believe.",
+        "useThisWeek": "Replace one vague demand with a specific observation of useful behaviour and a clear next step.",
+        "limits": "This is an old, single-school study, and some messages involved deception. It does not establish that broad ability praise is always helpful.",
+        "take": "Useful feedback gives people credible evidence of progress.",
+        "photo": "Feedback",
+        "image": null,
+        "terms": [],
+        "sources": [
+          {
+            "label": "Original research · methods and findings",
+            "url": "https://uploads-ssl.webflow.com/59faaf5b01b9500001e95457/5bc3d39e9f9d5c0d696eff53_Miller%2C%20Brickman%2C%20%26%20Bolen%2C%201975.pdf"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-psychology-art-memory",
+        "rank": 4,
+        "label": "23 Dec 2026 · Psychology",
+        "headline": "A memorable image is not always the one you predict",
+        "concept": "Designing visual memorability versus predicting it",
+        "study": {
+          "authors": "Trent M. Davis, Yifei E. Chen and Wilma A. Bainbridge",
+          "year": 2026,
+          "published": "2026-10-13",
+          "sample": 1073,
+          "era": "recent"
+        },
+        "summary": "You spend time choosing a striking presentation image, assuming everyone will remember it. Later, people recall an ordinary object from another slide instead. What feels visually impressive to the designer and what stays in someone’s memory can differ.",
+        "belief": "We tend to assume that liking an image, finding it unusual and remembering it later are roughly the same judgement.",
+        "experiment": "Davis, Chen and Bainbridge organised an art contest asking artists to create memorable or forgettable works. Across three experiments, recognition tasks involved 119 Mechanical Turk adults, 892 Prolific adults and 62 Chicago gallery visitors. They also compared human predictions with an image-memory model.",
+        "finding": "Artists could influence later recognition, but increasing memorability was easier than reducing it. The ResMem model predicted which artworks would be remembered more accurately than the human observers and artists in these tasks.",
+        "why": "A prediction made while looking at an image is not the same as retrieving it later. Your current reaction includes beauty, novelty and personal taste. Recognition depends on features that survive the delay and distinguish that image from others. The model captured useful patterns without sharing a viewer’s personal aesthetic judgement.",
+        "examples": [
+          "For a marketing deck, test later recognition rather than asking only which cover people like.",
+          "For learning notes, connect the image to the idea instead of adding a decorative picture with no explanatory role."
+        ],
+        "soWhat": "Use memory testing when recall is the goal, and preference testing when preference is the goal. Neither measure substitutes for the other.",
+        "useThisWeek": "Show two draft visuals to a few colleagues, then ask what they remember later without displaying the originals.",
+        "limits": "The work concerns recognition of artworks in US samples. It does not establish effects on product sales, understanding or long-term brand memory.",
+        "take": "Test the outcome you want, not the reaction that feels similar.",
+        "photo": "Visual memory",
+        "image": null,
+        "terms": [],
+        "sources": [
+          {
+            "label": "Original research · methods and findings",
+            "url": "https://journals.sagepub.com/doi/10.1177/09567976261483544"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-23-psychology-daily-feelings",
+        "rank": 5,
+        "label": "23 Dec 2026 · Psychology",
+        "headline": "A difficult moment need not describe your whole day",
+        "concept": "Sampling everyday feelings instead of summarising from memory",
+        "study": {
+          "authors": "Anne I. Weitzel and Christian Unkelbach",
+          "year": 2026,
+          "published": "2026-03-20",
+          "sample": 453,
+          "era": "recent"
+        },
+        "summary": "A difficult conversation happens before dinner, and you describe the whole day as bad. But what about the quiet lunch, a useful meeting or a pleasant walk? Taking brief notes during the day gives you something more concrete than one broad evening label.",
+        "belief": "We usually assume that a quick overall judgement is a fair summary of how we felt across many separate moments.",
+        "experiment": "Weitzel and Unkelbach studied 453 German participants using smartphone prompts five times daily over five to six days. People reported feeling good or bad and then described their state in their own words, producing 9,413 observations.",
+        "finding": "Participants chose feeling good in 7,391 observations and feeling bad in 2,022. Averaging each participant equally, positive reports accounted for about 80% of prompts. Evidence that negative feeling words were more diverse depended on the analysis used.",
+        "why": "Repeated sampling separates how often a feeling occurs from how many words people use for it. A detailed vocabulary for distress does not, by itself, show that distress fills most hours. The study measured momentary reports; it did not directly test whether evening memories were biased.",
+        "examples": [
+          "A commuter can record irritation during a delay and still notice that later work felt satisfying.",
+          "A manager can distinguish repeated stressful periods from a single difficult meeting before changing the whole routine."
+        ],
+        "soWhat": "A short diary can help you identify patterns in your own life. The group average is not a target or a reason to dismiss persistent distress.",
+        "useThisWeek": "For three days, record a brief feeling and its context at a few ordinary moments, then compare with your evening impression.",
+        "limits": "This German sample and short observation period cannot represent every culture or people living through severe adversity.",
+        "take": "Count the moments before giving the whole day one label.",
+        "photo": "Emotion",
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sixteen_faces_expressing_the_human_passions._Wellcome_L0068375_%28cropped%29.jpg/960px-Sixteen_faces_expressing_the_human_passions._Wellcome_L0068375_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Emotion",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Emotion",
+          "auto": true
+        },
+        "terms": [],
+        "sources": [
+          {
+            "label": "Original research · methods and findings",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejsp.70070"
+          },
+          {
+            "label": "Wikipedia · Emotion",
+            "url": "https://en.wikipedia.org/wiki/Emotion"
+          }
+        ]
+      }
+    ],
+    "marketing": [
+      {
+        "id": "2026-12-23-marketing-gemini",
+        "rank": 1,
+        "label": "India · 23 Dec 2026",
+        "region": "India",
+        "brand": "Google Gemini",
+        "agency": "AUDACIOUS",
+        "headline": "Gemini makes a local Christmas ritual its product demonstration",
+        "crux": "Google uses a familiar Kerala celebration and an unexpected dancing action star to make AI assistance understandable.",
+        "summary": "Reported December 22, Google Gemini’s Kerala Christmas film casts Babu Antony as a dancing Santa. AUDACIOUS built the story around local festive traditions and the actor’s familiar martial-arts persona, showing Gemini helping turn karate moves into dance.",
+        "why": "The contrast supplies the joke; the regional setting supplies recognition. That gives the technology a role inside a story people already understand, rather than asking them to admire a feature list.",
+        "soWhat": "Borrow the structure: start with a local task, show a surprising transformation, then make the product’s contribution visible.",
+        "take": "Local knowledge earns attention more convincingly than a translated global slogan.",
+        "watch": "Look for published completion rates or product-use lift, beyond reported views.",
+        "objective": "Demonstrate creative assistance through a recognisable local celebration.",
+        "insight": "Familiar culture makes an unfamiliar tool easier to approach.",
+        "channels": "Long-form film and Instagram/social distribution.",
+        "results": "The report claims more than two million organic views; no independently audited usage or sales lift was supplied.",
+        "photo": "Babu Antony",
+        "sources": [
+          {
+            "label": "Campaign account · creative and distribution",
+            "url": "https://www.medianews4u.com/google-gemini-collaborates-with-audacious-for-babu-antony-led-christmas-campaign-in-kerala/"
+          }
+        ],
+        "image": null,
+        "terms": []
+      },
+      {
+        "id": "2026-12-23-marketing-oppo",
+        "rank": 2,
+        "label": "India · 23 Dec 2026",
+        "region": "India",
+        "brand": "OPPO Reno17",
+        "agency": "Whisper World for in-content integration; other agency credits not stated",
+        "headline": "OPPO connects a film appearance to tickets and outdoor advertising",
+        "crux": "OPPO turns a cinema partnership into several linked encounters, rather than relying on a logo beside a film poster.",
+        "summary": "Announced December 22, OPPO’s Reno17 collaboration with Red Chillies Entertainment’s King combines post-production product integration through Whisper World, a digital movie-ticket contest and outdoor advertising in Indian markets. The activity is a promotion for the phone, not evidence of its sales performance.",
+        "why": "Cinema supplies an audience already interested in the story. The contest offers participation, while outdoor placements repeat the connection away from the screen. Those touchpoints can reinforce recognition, although the announcement supplies no causal test.",
+        "soWhat": "Borrow the connected journey: make the partnership visible, give fans a relevant action and measure what happens after participation.",
+        "take": "A celebrity association needs a clear path back to the product.",
+        "watch": "Check contest rules, participation and subsequent brand-lift reporting.",
+        "objective": "Build awareness for the upcoming Reno17 series.",
+        "insight": "Film fandom offers a shared cultural reason to participate.",
+        "channels": "In-film integration, digital ticket contest and outdoor advertising.",
+        "results": "No campaign conversion, brand-lift or sales results were published in the announcement.",
+        "photo": "Oppo",
+        "sources": [
+          {
+            "label": "Campaign account · creative and distribution",
+            "url": "https://tomorrowsindia.com/pr-and-media/6b2a5f42527e0f6e839890c5"
+          }
+        ],
+        "image": {
+          "url": "https://tomindia.s3.ap-south-1.amazonaws.com/uat/post/gallery/1797939007990_db80abfdb2584c7eb4be43f8ea9d62c8_10%20%282%29.jpg",
+          "credit": "Photo: Tomorrow’s India",
+          "alt": "OPPO Reno17 Series Partners With Red Chillies Entertainment For The Upcoming Blockbuster ‘King’",
+          "sourceUrl": "https://tomorrowsindia.com/pr-and-media/6b2a5f42527e0f6e839890c5",
+          "auto": true
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-23-marketing-real",
+        "rank": 3,
+        "label": "India · 23 Dec 2026",
+        "region": "India",
+        "brand": "Dabur Réal",
+        "agency": "Not identified in the published announcement",
+        "headline": "Réal gives familiar juice a new party-season occasion",
+        "crux": "Réal’s winter campaign sells ways to serve existing flavours, linking the product to a repeatable social occasion.",
+        "summary": "Dabur announced Réal Trio – The Réal Party Starter on December 22. The film and recipe-led digital content put orange, cranberry and pineapple juices into house parties, family gatherings and New Year celebrations, including serving ideas and mocktails.",
+        "why": "The creative expands the occasion for use rather than claiming a new ingredient. Showing a host what to make reduces planning effort and gives the product a practical job during a busy celebration.",
+        "soWhat": "Borrow the recipe approach when the purchase barrier is uncertainty about how to use the product. Test whether people actually try the suggested occasion.",
+        "take": "Useful instructions can carry a brand message without a complicated spectacle.",
+        "watch": "Look for recipe engagement, repeat use and later campaign sales reporting.",
+        "objective": "Increase relevance during winter celebrations.",
+        "insight": "Hosts want simple ways to make gatherings feel special.",
+        "channels": "Digital film, social media and recipe-led content.",
+        "results": "No measured campaign lift or incremental sales were published.",
+        "photo": "Dabur",
+        "sources": [
+          {
+            "label": "Campaign account · creative and distribution",
+            "url": "https://www.theseafoodintelligence.com/en/news/daburreal-trio-7cd96e"
+          },
+          {
+            "label": "Wikipedia · Dabur",
+            "url": "https://en.wikipedia.org/wiki/Dabur"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Pudin_Hara_tablets_%28India%2C_2026%29_01.jpg/960px-Pudin_Hara_tablets_%28India%2C_2026%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Pudin Hara tablets (India, 2026) 01",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dabur",
+          "auto": true
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-23-marketing-mcd",
+        "rank": 4,
+        "label": "Global · 23 Dec 2026",
+        "region": "Global",
+        "brand": "McDonald’s",
+        "agency": "Wieden+Kennedy Toronto; Leo UK for UK adaptation",
+        "headline": "McDonald’s turns Home Alone nostalgia into something fans can enter",
+        "crux": "A November campaign carries a familiar film into food, collectibles and physical experiences, giving nostalgia a participation route.",
+        "summary": "McDonald’s November holiday campaign brings Macaulay Culkin back as Kevin McCallister in an empty restaurant. The wider rollout connects the film to themed meals, merchandise, creator content and experiences in markets including Canada and Australia.",
+        "why": "Recognition does the initial work: viewers know the character and its holiday associations. The useful extension is physical participation, letting fans act out that familiarity rather than simply watch another nostalgic advert.",
+        "soWhat": "Borrow a recognisable cultural world only when it can shape the actual experience. Check licensing costs and the fit with what customers buy.",
+        "take": "The stronger idea is letting people join the story.",
+        "watch": "Look for post-campaign incremental visits and comparisons with ordinary holiday trading.",
+        "objective": "Create holiday participation and restaurant interest.",
+        "insight": "Fans want to revisit a shared childhood story.",
+        "channels": "Film, themed meals, collectibles, creators and location experiences.",
+        "results": "No independently measured incremental sales were published in the cited case coverage.",
+        "photo": "McDonald's",
+        "sources": [
+          {
+            "label": "Campaign account · creative and distribution",
+            "url": "https://lbbonline.com/news/macaulay-culkin-Kevin-McCallister-mcdonald-christmas?edition=usa"
+          },
+          {
+            "label": "Wikipedia · McDonald's",
+            "url": "https://en.wikipedia.org/wiki/McDonald's"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Jamie_mcmurray_%2829615253173%29.jpg/960px-Jamie_mcmurray_%2829615253173%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Jamie mcmurray (29615253173)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/McDonald's",
+          "auto": true
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-23-marketing-amazon",
+        "rank": 5,
+        "label": "Global · 23 Dec 2026",
+        "region": "Global",
+        "brand": "Amazon Prime",
+        "agency": "Amazon in-house",
+        "headline": "Amazon uses one Santa partnership across shopping and entertainment",
+        "crux": "Arnold Schwarzenegger’s Santa connects Prime delivery with Prime Video, giving one talent partnership more than one role.",
+        "summary": "Launched in November, Santa Schwarzenegger follows the actor ordering a Santa suit through Prime and exploring New York anonymously. The campaign connects the shopping service with his Santa role in Prime Video’s The Man with the Bag.",
+        "why": "The costume makes a famous face briefly ordinary, creating the joke. Delivery is part of how the story happens, while the film connection gives Amazon another reason to use the same character across its services.",
+        "soWhat": "Borrow the integration principle: make the service useful to the plot, then connect related channels. Reusing talent alone does not establish that either service gains customers.",
+        "take": "A product demonstration works better when removing it would break the story.",
+        "watch": "Check separate measures for retail behaviour and streaming interest.",
+        "objective": "Link useful delivery benefits with holiday entertainment.",
+        "insight": "Convenience frees people to enjoy familiar seasonal pleasures.",
+        "channels": "Television, online video, cinema, social, digital outdoor and streaming audio.",
+        "results": "No campaign-level sales, subscription or viewing lift was published in these sources.",
+        "photo": "Amazon Prime",
+        "sources": [
+          {
+            "label": "Campaign account · creative and distribution",
+            "url": "https://www.aboutamazon.com/news/retail/arnold-schwarzenegger-amazon-holiday-ad-santa"
+          },
+          {
+            "label": "Trade coverage · campaign context",
+            "url": "https://www.adsoftheworld.com/campaigns/santa-schwarzenegger"
+          }
+        ],
+        "image": {
+          "url": "https://www.adsoftheworld.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOFQ2RXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--dad98134f4aa2d358c68337d37c790ef6b2d7e9e/Screenshot%202026-11-18%20082101.jpg",
+          "credit": "Photo: Ads of the World™",
+          "alt": "Amazon: Santa Schwarzenegger • Ads of the World™ | Part of The Clio Network",
+          "sourceUrl": "https://www.adsoftheworld.com/campaigns/santa-schwarzenegger",
+          "auto": true
+        },
+        "terms": []
+      }
+    ]
+  },
+  "coverage": {
+    "checkedAt": "2026-12-23T04:13:06.706Z",
+    "items": [
+      {
+        "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+        "feed": "Top stories",
+        "rank": 1,
+        "answer": "2026-12-23-world-iran"
+      },
+      {
+        "title": "Sonia Gandhi voter roll case: Delhi Police inform court of FIR registration, submit compliance report",
+        "feed": "Top stories",
+        "rank": 2,
+        "answer": "2026-12-23-india-voter-probe"
+      },
+      {
+        "title": "Sheikh Hasina plans return to Bangladesh, around 100 Awami League leaders book flights for Dhaka between Dec 25-27",
+        "feed": "Top stories",
+        "rank": 3,
+        "answer": "2026-12-23-world-bangladesh"
+      },
+      {
+        "title": "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing ...",
+        "feed": "Top stories",
+        "rank": 4,
+        "answer": "2026-12-23-india-reservation"
+      },
+      {
+        "title": "India’s coal mine disaster: Families clash with government over delays",
+        "feed": "Top stories",
+        "rank": 5,
+        "answer": "2026-12-23-india-mine-recovery"
+      },
+      {
+        "title": "The goons have won again, says Kunal Kamra; calls off Mumbai stand-up shows in January",
+        "feed": "India",
+        "rank": 1,
+        "answer": "skip: arts-event cancellation; the five India cards prioritise policy, business, rescue and court developments"
+      },
+      {
+        "title": "Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka",
+        "feed": "India",
+        "rank": 2,
+        "answer": "2026-12-23-world-bangladesh"
+      },
+      {
+        "title": "'RSS volunteer': Mallikarjun Kharge's remark on Rajya Sabha Chairman Radhakrishnan triggers uproar",
+        "feed": "India",
+        "rank": 3,
+        "answer": "2026-12-23-india-spending"
+      },
+      {
+        "title": "Lok Sabha passes Rs 1.57 lakh crore supplementary demands for FY27; renewable energy, fertiliser subsidies get major allocations",
+        "feed": "India",
+        "rank": 4,
+        "answer": "2026-12-23-india-spending"
+      },
+      {
+        "title": "Yusuf Pathan files defamation case before Delhi High Court against TMC MP Mahua Moitra",
+        "feed": "India",
+        "rank": 5,
+        "answer": "skip: personal defamation dispute; no adjudicated finding"
+      },
+      {
+        "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+        "feed": "World",
+        "rank": 1,
+        "answer": "2026-12-23-world-iran"
+      },
+      {
+        "title": "US tightens green card rules, could trigger 10-year ban for immigrants",
+        "feed": "World",
+        "rank": 2,
+        "answer": "2026-12-23-world-immigration"
+      },
+      {
+        "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+        "feed": "World",
+        "rank": 3,
+        "answer": "2026-12-23-world-serbia"
+      },
+      {
+        "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+        "feed": "World",
+        "rank": 4,
+        "answer": "2026-12-23-world-shipping"
+      },
+      {
+        "title": "US storm disrupts over 1000 flights, leaves 200,000 without power ahead of Christmas",
+        "feed": "World",
+        "rank": 5,
+        "answer": "skip: US travel-weather disruption outside the five selected world developments"
+      },
+      {
+        "title": "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens",
+        "feed": "Business",
+        "rank": 1,
+        "answer": "2026-12-23-markets-dashboard"
+      },
+      {
+        "title": "Stock Market Today: Nasdaq, S&P 500 Slide to Snap 4-Day Winning Streaks as Chip Stocks Drop on Legislation to Curb Exports",
+        "feed": "Business",
+        "rank": 2,
+        "answer": "2026-12-23-world-immigration"
+      },
+      {
+        "title": "Watch: SpaceX Successfully Catches Starship Booster After Flight 16 Launch",
+        "feed": "Business",
+        "rank": 3,
+        "answer": "skip: spaceflight test update outside the five selected technology developments"
+      },
+      {
+        "title": "Stock To Watch Today: Maruti Suzuki, Wipro, L&T, Cupid, Paytm, Dr Reddy's, Jubilant Foodworks & More",
+        "feed": "Business",
+        "rank": 4,
+        "answer": "2026-12-23-markets-company"
+      },
+      {
+        "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+        "feed": "Business",
+        "rank": 5,
+        "answer": "2026-12-23-tech-oversight"
+      },
+      {
+        "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+        "feed": "Technology",
+        "rank": 1,
+        "answer": "2026-12-23-tech-apple"
+      },
+      {
+        "title": "Apple iPhone 20 leaks and rumours: What we know so far about specs, design, price and launch timeline",
+        "feed": "Technology",
+        "rank": 2,
+        "answer": "skip: unconfirmed shopping-oriented phone rumours"
+      },
+      {
+        "title": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek - GSMArena.com news",
+        "feed": "Technology",
+        "rank": 3,
+        "answer": "2026-12-23-tech-redmi"
+      },
+      {
+        "title": "27 Funny New Year’s Memes for a Hilarious Start to 2027",
+        "feed": "Technology",
+        "rank": 4,
+        "answer": "skip: seasonal entertainment memes"
+      },
+      {
+        "title": "OPPO Reno17 series partners with Red Chillies Entertainment for ‘King’",
+        "feed": "Technology",
+        "rank": 5,
+        "answer": "2026-12-23-marketing-oppo"
+      }
+    ]
+  }
+}

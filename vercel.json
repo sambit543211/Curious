@@ -46,6 +46,10 @@
     "remotePatterns": [
       {
         "protocol": "https",
+        "hostname": "9to5mac.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "akm-img-a-in.tosshub.com"
       },
       {
@@ -58,11 +62,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "campaignbrief.com"
+        "hostname": "c.ndtvimg.com"
       },
       {
         "protocol": "https",
-        "hostname": "campaignbriefasia.com"
+        "hostname": "campaignbrief.com"
       },
       {
         "protocol": "https",
@@ -114,6 +118,10 @@
       },
       {
         "protocol": "https",
+        "hostname": "images.financialexpressdigital.com"
+      },
+      {
+        "protocol": "https",
         "hostname": "images.jpost.com"
       },
       {
@@ -130,7 +138,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "img.theweek.in"
+        "hostname": "live-production.wcms.abc-cdn.net.au"
       },
       {
         "protocol": "https",
@@ -138,19 +146,15 @@
       },
       {
         "protocol": "https",
-        "hostname": "media.crypto.news"
-      },
-      {
-        "protocol": "https",
         "hostname": "media.nbcnewyork.com"
       },
       {
         "protocol": "https",
-        "hostname": "ml-eu.globenewswire.com"
+        "hostname": "opengraph.githubassets.com"
       },
       {
         "protocol": "https",
-        "hostname": "opengraph.githubassets.com"
+        "hostname": "s.abcnews.com"
       },
       {
         "protocol": "https",
@@ -182,11 +186,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "th-i.thgim.com"
+        "hostname": "thumb.wikimedia.org"
       },
       {
         "protocol": "https",
-        "hostname": "thumb.wikimedia.org"
+        "hostname": "tomindia.s3.ap-south-1.amazonaws.com"
       },
       {
         "protocol": "https",
@@ -202,7 +206,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.bajajbroking.in"
+        "hostname": "www.adsoftheworld.com"
       },
       {
         "protocol": "https",
@@ -223,10 +227,6 @@
       {
         "protocol": "https",
         "hostname": "www.indiancooperative.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.livelaw.in"
       },
       {
         "protocol": "https",
