@@ -1,10 +1,12 @@
-# Runs when ChatGPT saves drafts/<date>/draft.json (and market.json): fills in every number from the data,
-# runs all checks and publishes. If a check fails, it saves the reasons to drafts/<date>/errors.txt instead.
+# Runs when ChatGPT saves a part of the edition (drafts/<date>/parts/*.json), a whole draft.json or market.json.
+# It assembles the parts into draft.json once all are in, fills in every number from the data, runs all checks
+# and publishes. If a check fails, it saves the reasons to drafts/<date>/errors.txt. Every run updates
+# drafts/<date>/status.json: what's done, what's still needed, and the next step for whichever run comes next.
 name: Morning · publish
 on:
   push:
     branches: [main]
-    paths: ['drafts/**/draft.json', 'drafts/**/market.json']
+    paths: ['drafts/**/draft.json', 'drafts/**/market.json', 'drafts/**/parts/**']
   workflow_dispatch:
     inputs:
       date: {description: 'Edition date (YYYY-MM-DD, IST). Blank = today.', required: false}
@@ -27,7 +29,8 @@ jobs:
           DATE="${DATE_INPUT:-$(TZ=Asia/Kolkata date +%F)}"
           echo "DATE=$DATE" >> "$GITHUB_ENV"
           DIR="drafts/$DATE"
-          if [ ! -f "$DIR/draft.json" ]; then echo "No draft yet"; echo "RESULT=skip" >> "$GITHUB_ENV"; exit 0; fi
+          node scripts/assemble-draft.mjs "$DATE"
+          if [ ! -f "$DIR/draft.json" ]; then echo "Draft not complete yet"; echo "RESULT=waiting" >> "$GITHUB_ENV"; exit 0; fi
           REPLACE=""
           if [ -f "public/editions/$DATE.json" ]; then
             ALLOWED=$(node -e "const fs=require('fs');const d=JSON.parse(fs.readFileSync(process.argv[1]));const e=JSON.parse(fs.readFileSync(process.argv[2]));console.log(d.replacePublished===true&&typeof d.revisionId==='string'&&d.revisionId.trim()&&e.revisionId!==d.revisionId?'1':'0')" "$DIR/draft.json" "public/editions/$DATE.json")
@@ -35,7 +38,7 @@ jobs:
             REPLACE="--replace"
           fi
           MARKET="$DIR/market.json"
-          if [ "$(TZ=Asia/Kolkata date -d "$DATE" +%u)" = 7 ]; then MARKET=""; elif [ ! -f "$MARKET" ]; then echo "Waiting for market.json"; echo "RESULT=skip" >> "$GITHUB_ENV"; exit 0; fi
+          if [ "$(TZ=Asia/Kolkata date -d "$DATE" +%u)" = 7 ]; then MARKET=""; elif [ ! -f "$MARKET" ]; then echo "Waiting for market.json"; echo "RESULT=waiting" >> "$GITHUB_ENV"; exit 0; fi
           if { node scripts/publish-v2.mjs "$DIR/draft.json" "" "$MARKET" $REPLACE && { node scripts/add-photos.mjs "public/editions/$DATE.json" || true; } && node scripts/image-hosts.mjs && npm run -s build && npm run -s check; } > "$DIR/publish.log" 2>&1; then
             rm -f "$DIR/errors.txt" "$DIR/publish.log"
             echo "RESULT=published" >> "$GITHUB_ENV"
@@ -47,6 +50,13 @@ jobs:
             cat "$DIR/errors.txt"
             echo "RESULT=failed" >> "$GITHUB_ENV"
           fi
+      - name: Update the to-do list
+        if: env.RESULT != 'skip' && env.DATE != ''
+        run: node scripts/assemble-draft.mjs "$DATE"
+      - name: Save progress for the next run
+        if: env.RESULT == 'waiting'
+        env: {MESSAGE: 'Edition progress for ${{ env.DATE }}'}
+        run: scripts/ci-commit.sh "drafts/$DATE"
       - name: Commit edition
         if: env.RESULT == 'published'
         env: {MESSAGE: 'Publish Morning Edition ${{ env.DATE }}'}
@@ -54,7 +64,7 @@ jobs:
       - name: Commit errors for the writer
         if: env.RESULT == 'failed'
         env: {MESSAGE: 'Publish check failed for ${{ env.DATE }}'}
-        run: scripts/ci-commit.sh "drafts/$DATE/errors.txt"
+        run: scripts/ci-commit.sh "drafts/$DATE/errors.txt" "drafts/$DATE/status.json"
       - name: Fail the run so the owner sees it
         if: env.RESULT == 'failed'
         run: exit 1

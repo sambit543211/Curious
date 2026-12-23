@@ -1,0 +1,56 @@
+# The morning watchdog: if the edition isn't out, it fixes what it can by itself and flags the rest.
+# - Stock data missing? It starts the preparation.
+# - Every file saved but nothing published (a run that never started)? It starts publishing.
+# - Writing unfinished, or a check failed? It updates drafts/<date>/status.json, the to-do list the next
+#   ChatGPT run follows, and fails, so GitHub emails the owner.
+# Runs at about 10:20, 11:05 and 12:35 IST (GitHub's timer can run late) and on demand.
+name: Morning · watchdog
+on:
+  schedule:
+    - cron: '52 4 * * *'
+    - cron: '37 5 * * *'
+    - cron: '7 7 * * *'
+  workflow_dispatch:
+    inputs:
+      date: {description: 'Edition date (YYYY-MM-DD, IST). Blank = today.', required: false}
+permissions:
+  contents: write
+  actions: write
+concurrency: {group: morning-watchdog, cancel-in-progress: false}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Check today's edition
+        env: {DATE_INPUT: '${{ inputs.date }}', GH_TOKEN: '${{ github.token }}'}
+        run: |
+          DATE="${DATE_INPUT:-$(TZ=Asia/Kolkata date +%F)}"
+          echo "DATE=$DATE" >> "$GITHUB_ENV"
+          if [ -f "public/editions/$DATE.json" ]; then echo "Published. Nothing to do."; exit 0; fi
+          STATE=$(node scripts/assemble-draft.mjs "$DATE" | sed -n 's/^STATE=//p')
+          echo "State: $STATE"; cat "drafts/$DATE/status.json"
+          if [ ! -f "drafts/$DATE/prepared.json" ]; then
+            echo "Stock data missing: starting the preparation."
+            gh workflow run morning-prepare.yml -f date="$DATE"
+          fi
+          if [ "$STATE" = publishing ]; then
+            echo "Everything is saved but not published: starting the publisher."
+            gh workflow run morning-publish.yml -f date="$DATE"
+            echo "ALERT=0" >> "$GITHUB_ENV"
+          else
+            echo "ALERT=1" >> "$GITHUB_ENV"
+          fi
+          echo "CHANGED=1" >> "$GITHUB_ENV"
+      - name: Save the to-do list for the next ChatGPT run
+        if: env.CHANGED == '1'
+        env: {MESSAGE: 'Watchdog: edition ${{ env.DATE }} not published yet'}
+        run: scripts/ci-commit.sh "drafts/$DATE/status.json"
+      - name: Alert the owner
+        if: env.ALERT == '1'
+        run: |
+          echo "::error::The ${DATE} edition is not published. See drafts/${DATE}/status.json for what is missing."
+          exit 1

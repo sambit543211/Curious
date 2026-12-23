@@ -4,14 +4,32 @@ You write the stories. GitHub runs all the code. Everything you need is in this 
 (`sambit543211/curious`, branch `main`). Read this file, `docs/writing-guide.md` and the latest edition in
 `public/editions/` before you start.
 
+## Step 0 · Every run starts here: continue, never start over
+
+This task runs several times a morning (and the same instructions serve as the recovery run). Each run picks up
+exactly where the last one stopped, so an edition always gets finished even if a run is cut short.
+
+1. If `public/editions/<date>.json` exists, stop: it's published.
+2. Open `drafts/<date>/status.json` if it exists. It is GitHub's to-do list for today:
+   - `state`: `writing` (sections still to write), `fix-parts` or `fix-errors` (fix what it names), `publishing`
+     (everything is saved; wait 3 minutes and look again) or `published`.
+   - `need`: exactly which files are still missing. **Write only those.** Everything in `done` is already saved:
+     don't rewrite or re-research it.
+   - `problems` / `errors`: what to fix, naming the card and the field.
+3. If there is no `status.json` yet, you are the first run: do everything, from Step 1.
+4. **Save as you go.** Save each section the moment it's written (Step 4), not all at the end. If you run short of
+   time, save what you have: the next run finishes the rest.
+
 ## Who does what each morning (every day)
 
 | Time (IST) | Who | What |
 |---|---|---|
 | 07:37 (backup 08:47) | GitHub Actions | Chooses today's 5 stocks and saves `drafts/<date>/prepared.json`. GitHub's timer can run late, so if the file is missing you start it yourself (Step 1) |
-| 09:45 | **You** | Research, write, and save `drafts/<date>/draft.json` and `drafts/<date>/market.json` |
-| on save | GitHub Actions | Fills in every stock number, runs all checks, publishes `public/editions/<date>.json` |
-| if a check fails | GitHub Actions | Saves the reasons in `drafts/<date>/errors.txt`. You fix the draft and save it again |
+| 09:45 | **You** | Research and write, saving each section to `drafts/<date>/parts/` as soon as it's done, plus `market.json` |
+| on each save | GitHub Actions | Updates `drafts/<date>/status.json` (done / still needed). When every part is in, it assembles the draft, fills in every stock number, runs all checks and publishes `public/editions/<date>.json` |
+| if a check fails | GitHub Actions | Saves the reasons in `drafts/<date>/errors.txt`, naming the card and field. You fix that part and save it again |
+| 10:15, 11:00, 12:30 | **You again** | The same task, re-run: read `status.json` and finish only what's missing (Step 0) |
+| ~10:20, 11:05, 12:35 | GitHub watchdog | If it's still not out: starts any missing GitHub step itself, refreshes `status.json`, and emails the owner |
 | 18:30 weekdays, Saturday | GitHub Actions | Records closing prices; rebuilds the weekly stock data. Nothing for you to do |
 
 `<date>` is today's date in India, as `YYYY-MM-DD`. If `public/editions/<date>.json` already exists, stop: it is published.
@@ -150,15 +168,26 @@ lead photo of the first news article in the card's `sources` and credits that pu
   09:45. After 15:30 use `"session": "after-close"`. On a market holiday use `"session": "closed"`,
   `"lastSession": "<last trading day>"` and `"calendarUrl"` (NSE's holiday list, also in `sources`).
 
-## Step 4 · Save, then check
+## Step 4 · Save as you go, then check
 
-On Sundays save only `draft.json`. Otherwise save both files to `main` in `drafts/<date>/` with the commit message `Draft Morning Edition <date>`. Save
-`market.json` first or in the same commit. GitHub publishes within about 3 minutes.
+Save each piece to `main` as soon as it's written, with the commit message `Draft Morning Edition <date>`.
+One file per section, in `drafts/<date>/parts/`:
 
-Then look for `drafts/<date>/errors.txt`. If it appears, read it, fix exactly what it names in `draft.json` (or
-`market.json`), and save again. Never weaken the writing to pass a check, and never edit any file outside
-`drafts/<date>/`. If `public/editions/<date>.json` has appeared, you are done. After 10:00 the edition is labelled
-late automatically; still publish.
+| File | Contents |
+|---|---|
+| `market.json` (in `drafts/<date>/`, not `parts/`) | Step 3. Save it first. Not on Sundays |
+| `parts/india.json`, `parts/world.json`, `parts/investing.json`, `parts/tech.json`, `parts/psychology.json`, `parts/marketing.json` | That section's array of 5 cards, exactly as it would sit under `sections` |
+| `parts/markets.json` | `{"dashboard": <card>, "cards": [4 cards]}`. Not on Sundays |
+| `parts/meta.json` | `{"date": "<date>", "top3": [...], "coverage": {...}}`, saved last, once you know the Top 3 |
+
+GitHub assembles `draft.json` from the parts by itself once every part is in, then publishes within about 3 minutes.
+(Saving one complete `draft.json` in one go still works, but if a run stops halfway that work is lost, so
+use parts.)
+
+Then look at `drafts/<date>/status.json` and `drafts/<date>/errors.txt`. If a check failed, fix exactly what it
+names **in the part file** (the card id tells you which section) and save that part again. Never weaken the writing
+to pass a check, and never edit any file outside `drafts/<date>/`. If `public/editions/<date>.json` has appeared,
+you are done. After 10:00 the edition is labelled late automatically; still publish.
 
 Finish with a short message that's easy to read on a phone, like this:
 
@@ -174,7 +203,7 @@ Big stories skipped: <none, or which and why>
 Normal runs reuse an already published edition. For a user-requested comparison or correction today only, write
 `drafts/<date>/request.json` with `{date, replacePublished:true, revisionId, requestedAt}`. This triggers fresh
 preparation even if today is published. Put the same unique `revisionId` and `replacePublished:true` in the new
-draft. Save market.json first (except Sunday), then draft.json. The publisher validates before replacing the
+draft (in `parts/meta.json` when saving in parts). Save market.json first (except Sunday), then draft.json. The publisher validates before replacing the
 current-day file and preserves the previous edition if checks fail. Git history retains the original. Never
 use this to change an earlier date or refresh an issue without the user's explicit request.
 
