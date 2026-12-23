@@ -1,0 +1,166 @@
+{
+  "dashboard": {
+    "id": "2026-12-23-markets-dashboard",
+    "rank": 1,
+    "label": "23 Dec 2026 · Indian Markets",
+    "headline": "Nifty and Sensex soften as oil concerns return",
+    "crux": "The morning snapshot shows softer benchmarks, with oil-related concerns in the news and delayed Sensex data clearly separated.",
+    "summary": "Nifty stood at 25,409.95 against Tuesday’s close of 25,465.20 in the saved morning observation. Sensex stood at 82,798.58 against 82,831.56, using an earlier delayed observation. Reuters linked the cautious start to renewed Gulf shipping attacks and higher crude.",
+    "why": "India’s dependence on imported fuel makes energy disruption a broad economic concern. The snapshot records index direction; it does not establish that oil explains every transaction or that all shares moved together.",
+    "soWhat": "Use the observation times shown in the dashboard. Currency, gold, bond yields and a matching crude quote are unavailable in this snapshot, so no complete cross-asset conclusion follows.",
+    "take": "A small early move is a starting point, not a finished market verdict.",
+    "watch": "Compare the closing breadth and energy news with this morning’s position.",
+    "photo": "NIFTY 50",
+    "image": null,
+    "terms": [],
+    "sources": [
+      {
+        "label": "NSE · exchange data",
+        "url": "https://www.nseindia.com/api/allIndices"
+      },
+      {
+        "label": "Yahoo Finance · delayed BSE quote",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d"
+      },
+      {
+        "label": "Dated market reporting and calendar",
+        "url": "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+      }
+    ],
+    "evidence": [
+      {
+        "value": 25409.95,
+        "url": "https://www.nseindia.com/api/allIndices",
+        "asOf": "2026-12-23"
+      },
+      {
+        "value": 25465.2,
+        "url": "https://www.nseindia.com/api/allIndices",
+        "asOf": "2026-12-22"
+      },
+      {
+        "value": 82798.58,
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+        "asOf": "2026-12-23"
+      },
+      {
+        "value": 82831.56,
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EBSESN?interval=1m&range=1d",
+        "asOf": "2026-12-22"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "2026-12-23-markets-sectors",
+      "rank": 2,
+      "label": "23 Dec 2026 · Indian Markets",
+      "headline": "Banks lag while smaller-company indices hold up better",
+      "crux": "The saved index mix is uneven; banking weakness and firmer smaller-company benchmarks do not imply the same outcome for every constituent.",
+      "summary": "Bank Nifty stood at 62,645.10 against 62,739.00 previously. The saved midcap and smallcap benchmarks were above their previous closes even as the headline Nifty weakened. These are index observations, not individual stock-price readings.",
+      "why": "Large banks can pull a benchmark in a different direction from the wider market. Reporting also flagged energy concerns, which can affect fuel users such as IndiGo differently from upstream producers such as ONGC.",
+      "soWhat": "For HDFC Bank and ICICI Bank, inspect their own disclosures and closing contribution before assigning a company-specific cause. The banking index alone cannot supply that answer.",
+      "take": "Read the market’s composition before calling the whole market weak.",
+      "watch": "Check closing bank performance and the exchange’s advance–decline data.",
+      "photo": "National Stock Exchange of India",
+      "image": null,
+      "terms": [],
+      "sources": [
+        {
+          "label": "NSE · exchange data",
+          "url": "https://www.nseindia.com/api/allIndices"
+        },
+        {
+          "label": "Dated market reporting and calendar",
+          "url": "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+        }
+      ],
+      "evidence": [
+        {
+          "value": 62645.1,
+          "url": "https://www.nseindia.com/api/allIndices",
+          "asOf": "2026-12-23"
+        },
+        {
+          "value": 62739,
+          "url": "https://www.nseindia.com/api/allIndices",
+          "asOf": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-markets-company",
+      "rank": 3,
+      "label": "23 Dec 2026 · Indian Markets",
+      "headline": "Shalimar’s export orders need delivery and cash conversion",
+      "crux": "Shalimar Paints has a fresh order catalyst; Wipro’s reported subsidiary clean-up is a different, administrative kind of announcement.",
+      "summary": "Company coverage highlighted export orders for Shalimar Paints’ subsidiaries and Wipro’s dissolution of a small UK subsidiary. The former concerns future business execution; the latter was described as simplifying the group structure. Neither announcement by itself is a new quarterly earnings result.",
+      "why": "An order can support revenue only when it is executed, and profit depends on costs and collection. Closing a subsidiary can remove complexity without creating a new source of sales.",
+      "soWhat": "For Shalimar, track delivery and payment rather than extrapolating an order headline into earnings. For Wipro, assess the stated operational effect separately from customer demand.",
+      "take": "Ask how a filing reaches revenue, profit or cash.",
+      "watch": "Check the next company filing for execution progress and any material operational impact.",
+      "photo": "Shalimar Paints",
+      "image": null,
+      "terms": [],
+      "sources": [
+        {
+          "label": "Dated market reporting and calendar",
+          "url": "https://www.ndtvprofit.com/markets/stock-to-watch-today-maruti-suzuki-wipro-l-t-cupid-paytm-shalimar-paints-jubilant-foodworks-more-12501116"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "2026-12-23-markets-ipo",
+      "rank": 4,
+      "label": "23 Dec 2026 · Indian Markets",
+      "headline": "New listings and closing bids need separate decisions",
+      "crux": "Sillverton’s scheduled listing and closing SME bids create different risks; a busy calendar is not evidence that an issue is attractive.",
+      "summary": "The broker calendar lists Sillverton Industries for listing today, while Eco Fuel Systems and Neptune Holidays reach their bidding deadline. The live exchange table did not expose subscription figures in the retrieved page, so none are supplied here.",
+      "why": "A listing concerns trading in an allotted security; bidding concerns applying before price discovery is complete. Small-company issues may also have different liquidity and lot-size constraints from familiar large-cap shares.",
+      "soWhat": "Check the issuer’s offer document, final exchange notice and application cut-off through your broker. Treat unofficial premium chatter as distinct from an executed exchange price.",
+      "take": "Separate the calendar event from the investment case.",
+      "watch": "Check the official listing notice and final subscription update before relying on a calendar entry.",
+      "photo": "Initial public offering",
+      "image": null,
+      "terms": [],
+      "sources": [
+        {
+          "label": "Dated market reporting and calendar",
+          "url": "https://zerodha.com/ipo/"
+        },
+        {
+          "label": "NSE · exchange data",
+          "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "2026-12-23-markets-flows",
+      "rank": 5,
+      "label": "23 Dec 2026 · Indian Markets",
+      "headline": "Missing flow totals limit explanations of today’s selling",
+      "crux": "Institutional flow totals and valuation comparisons are unavailable here; that gap should constrain the explanation rather than invite a guess.",
+      "summary": "The snapshot has no usable foreign or domestic institutional flow totals, no monthly totals and no historical Nifty earnings-multiple comparison. Those fields remain explicitly unavailable. The NSE report page retrieved during research did not provide the table values.",
+      "why": "An index falling does not identify who sold. Institutional totals also describe an aggregate and usually arrive after trading; they cannot prove why a particular morning order in Reliance Industries or Infosys occurred.",
+      "soWhat": "Avoid interpreting an absent total as zero or assuming local institutions offset foreign selling. Use official post-session reports before making that claim.",
+      "take": "An honest gap is more useful than a confident invented explanation.",
+      "watch": "Check the exchange’s next dated institutional-flow report and its revision status.",
+      "photo": "National Stock Exchange of India",
+      "image": null,
+      "terms": [],
+      "sources": [
+        {
+          "label": "NSE · exchange data",
+          "url": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "label": "NSE · exchange data",
+          "url": "https://www.nseindia.com/api/allIndices"
+        }
+      ],
+      "evidence": []
+    }
+  ]
+}
