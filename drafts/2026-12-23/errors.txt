@@ -1,0 +1,11 @@
+Publishing 2026-12-23 failed at 13:22 IST. Fix the draft and save it again.
+
+file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454
+  if (problems.length) throw new Error(problems.join('\n'));
+                             ^
+
+Error: 2026-12-23-markets-dashboard: evidence not found in fetched data
+2026-12-23-markets-sectors: evidence not found in fetched data
+2026-12-23-psychology-feedback-identity: plain words please: "attribution": say "who caused it" or "the cause"
+
+Node.js v22.24.0

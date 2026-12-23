@@ -1,21 +1,34 @@
 {
   "date": "2026-12-23",
-  "state": "writing",
-  "next": "Write and save only what is listed under \"need\", one section at a time. Keep everything already saved.",
-  "need": [
-    "parts/meta.json",
-    "parts/markets.json"
-  ],
+  "state": "fix-errors",
+  "next": "Read errors.txt, fix exactly what it names in the parts (or draft.json) and save again.",
+  "need": [],
   "done": [
+    "parts/meta.json",
     "parts/india.json",
     "parts/world.json",
+    "parts/markets.json",
     "parts/investing.json",
     "parts/tech.json",
     "parts/psychology.json",
     "parts/marketing.json",
     "prepared.json",
-    "market.json"
+    "market.json",
+    "draft.json"
   ],
   "problems": [],
-  "checkedAt": "2026-12-23T07:50:30.837Z"
+  "errors": [
+    "Publishing 2026-12-23 failed at 13:22 IST. Fix the draft and save it again.",
+    "",
+    "file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454",
+    "  if (problems.length) throw new Error(problems.join('\\n'));",
+    "                             ^",
+    "",
+    "Error: 2026-12-23-markets-dashboard: evidence not found in fetched data",
+    "2026-12-23-markets-sectors: evidence not found in fetched data",
+    "2026-12-23-psychology-feedback-identity: plain words please: \"attribution\": say \"who caused it\" or \"the cause\"",
+    "",
+    "Node.js v22.24.0"
+  ],
+  "checkedAt": "2026-12-23T07:52:01.547Z"
 }
