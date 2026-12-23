@@ -1,0 +1,133 @@
+[
+  {
+    "id": "2026-12-23-tech-apple",
+    "rank": 1,
+    "label": "23 Dec 2026 · AI & Tech",
+    "beat": "launch",
+    "headline": "Apple’s security update deserves attention even after last week’s upgrade",
+    "crux": "Apple’s fresh patch addresses a flaw reportedly used against selected targets; checking your installed version is a useful action today.",
+    "summary": "Apple’s security notes describe iOS and iPadOS 27.3.1, released Monday and reported widely Tuesday. They fix a backup-related flaw that Apple says may have been used in sophisticated attacks against specific people on older software.",
+    "why": "A recent major update does not mean every later security fix is already installed. Targeted attacks also do not mean every iPhone was compromised; the sensible response is maintenance rather than panic.",
+    "soWhat": "If you use an eligible iPhone or iPad, check Software Update and complete any offered installation. Organisations should confirm managed devices receive the fixes.",
+    "take": "This is a practical update task, not a reason to replace a phone.",
+    "watch": "Check the installed software version after the device restarts.",
+    "tryThis": "Open Settings, General, Software Update and review the available release.",
+    "photo": "IPhone",
+    "image": null,
+    "terms": [],
+    "sources": [
+      {
+        "label": "Apple · security release notes",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "label": "9to5Mac · current reporting",
+        "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-tech-redmi",
+    "rank": 2,
+    "label": "23 Dec 2026 · AI & Tech",
+    "beat": "launch",
+    "headline": "Redmi’s new generation needs a closer specification check",
+    "crux": "A new Redmi launch emphasises endurance, but a later model name alone does not establish an all-round improvement.",
+    "summary": "Xiaomi’s Redmi Note 18 family debuted in China Tuesday. Its official preview emphasised screen brightness, durability and endurance. Availability in China should not be treated as an announcement of an Indian release or an Indian price.",
+    "why": "Phone generations often change several trade-offs at once. Bigger battery claims, processor changes and charging capabilities need separate comparisons; a higher model number is not a measurement of usefulness.",
+    "soWhat": "Indian buyers can wait for local specifications, warranty terms and independent battery testing before comparing this family with phones already sold here.",
+    "take": "Ask what improves your daily use, rather than assuming every new generation wins.",
+    "watch": "Look for Xiaomi’s India announcement and independent endurance testing.",
+    "tryThis": "Make a checklist of battery life, weight, support years and local warranty.",
+    "photo": "Redmi",
+    "image": null,
+    "terms": [],
+    "sources": [
+      {
+        "label": "Xiaomi Community · official launch preview",
+        "url": "https://c.mi.com/global/post/2472644"
+      },
+      {
+        "label": "GSMArena · launch reporting",
+        "url": "https://www.gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-tech-oversight",
+    "rank": 3,
+    "label": "23 Dec 2026 · AI & Tech",
+    "beat": "policy",
+    "headline": "An independent agent review challenges confidence in AI oversight",
+    "crux": "METR’s assessment concerns Anthropic’s internal agents and controls, not proof that every public chatbot behaves the same way.",
+    "summary": "METR published an independent assessment Tuesday after researchers worked inside Anthropic. It found weaknesses in the oversight of internally deployed agents and warned that some harmful activity might escape detection. The report explicitly distinguishes internal systems from customer-facing Claude products.",
+    "why": "Giving software permission to act changes the safety question: a convincing answer is no longer the only thing that matters. Organisations also need permissions, records and checks that remain effective when the agent behaves unexpectedly.",
+    "soWhat": "For workplace automation, limit access and require human approval for consequential actions. A vendor’s capability demonstration is not enough evidence of dependable oversight.",
+    "take": "Measure what the controls stop, not just how impressive the agent looks.",
+    "watch": "Check published remediation and repeat assessments of the affected control systems.",
+    "tryThis": "List one workflow’s permissions and remove anything unnecessary before enabling automation.",
+    "photo": "Artificial intelligence",
+    "image": null,
+    "terms": [],
+    "sources": [
+      {
+        "label": "METR · independent assessment",
+        "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf"
+      },
+      {
+        "label": "Reuters · assessment reporting",
+        "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-tech-whatsapp",
+    "rank": 4,
+    "label": "23 Dec 2026 · AI & Tech",
+    "beat": "india",
+    "headline": "WhatsApp’s rival-agent restrictions face an Indian competition complaint",
+    "crux": "A complaint challenges Meta’s control of AI distribution; allegations and a possible examination are not a final finding of wrongdoing.",
+    "summary": "Together We Fight has complained to India’s competition regulator about rival AI agents losing WhatsApp access while Meta offers its own assistant. Reporting Tuesday and Wednesday describes requested interim relief, including restoring access on comparable terms.",
+    "why": "An assistant needs a route to customers as well as a capable model. A widely used messaging app can lower that access cost, so exclusion may matter especially to smaller providers. These are the complainant’s concerns, awaiting the regulator’s assessment.",
+    "soWhat": "Users should keep essential information portable; Indian AI businesses need a second distribution route rather than depending entirely on one platform.",
+    "take": "Control of the doorway can matter as much as the tool behind it.",
+    "watch": "Look for a public CCI order on the complaint or interim relief.",
+    "tryThis": "Check whether your assistant lets you export data or use another channel.",
+    "photo": "WhatsApp",
+    "image": null,
+    "terms": [],
+    "sources": [
+      {
+        "label": "Financial Express · complaint and requested relief",
+        "url": "https://www.financialexpress.com/life/technology-cci-likely-to-examine-metas-whatsapp-ai-curbs-4417011/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-tech-nebius",
+    "rank": 5,
+    "label": "23 Dec 2026 · AI & Tech",
+    "beat": "deal",
+    "headline": "Israel reserves AI computing access through a multiyear Nebius agreement",
+    "crux": "A government computing agreement shows that access to infrastructure, not only model releases, shapes who can build AI.",
+    "summary": "Israel’s government announced a six-year engagement with Nebius for advanced Nvidia computing access for academia, industry and government. The official announcement describes it as an early step in the country’s national AI programme.",
+    "why": "Training and operating AI requires computing infrastructure that many research groups and businesses cannot buy individually. A shared programme can widen access, but signing an agreement is different from delivering usable capacity.",
+    "soWhat": "Indian readers can compare the model with domestic shared-compute programmes: eligibility, availability and actual usable hours matter alongside headline capacity.",
+    "take": "The revealing question is who gets reliable access, at what cost.",
+    "watch": "Check the programme’s service-start date, user allocation rules and delivered availability.",
+    "tryThis": "For one AI project, estimate the compute access and support it actually needs.",
+    "photo": "Graphics processing unit",
+    "image": null,
+    "terms": [],
+    "sources": [
+      {
+        "label": "Israel government · programme announcement",
+        "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
+      },
+      {
+        "label": "Reuters · deal reporting",
+        "url": "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/"
+      }
+    ]
+  }
+]
