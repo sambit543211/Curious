@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-25",
+  "timestamp": "2026-12-25T10:16:00+05:30",
+  "mode": "latest",
+  "session": "closed",
+  "lastSession": "2026-12-24",
+  "calendarUrl": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+  "sources": [
+    {
+      "label": "NSE trading holiday calendar",
+      "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf"
+    },
+    {
+      "label": "Moneycontrol last close and holiday report",
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25280.4,
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "level": 25526
+        }
+      ]
+    },
+    "Sensex": {
+      "level": 82179.2,
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "level": 82965.33
+        }
+      ]
+    },
+    "Bank Nifty": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    },
+    "Nifty Midcap 150": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    },
+    "Nifty Smallcap 250": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    },
+    "₹/US$": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    },
+    "Brent": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    },
+    "India VIX": {
+      "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+      "unavailableReason": "No separately sourced observation collected."
+    }
+  },
+  "flows": {
+    "fii": null,
+    "dii": null,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+    "asOf": "2026-12-24",
+    "unavailableReason": "Dated institutional flow totals not collected."
+  },
+  "niftyPE": {
+    "now": null,
+    "median5y": null,
+    "url": "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html",
+    "asOf": "2026-12-24",
+    "unavailableReason": "Comparable valuation series not collected."
+  }
+}
