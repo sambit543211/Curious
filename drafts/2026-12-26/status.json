@@ -3,7 +3,6 @@
   "state": "writing",
   "next": "Write and save only what is listed under \"need\", one section at a time. Keep everything already saved.",
   "need": [
-    "market.json",
     "parts/meta.json",
     "parts/world.json",
     "parts/markets.json",
@@ -14,8 +13,9 @@
   ],
   "done": [
     "parts/india.json",
-    "prepared.json"
+    "prepared.json",
+    "market.json"
   ],
   "problems": [],
-  "checkedAt": "2026-12-26T04:15:42.027Z"
+  "checkedAt": "2026-12-26T04:43:32.738Z"
 }
