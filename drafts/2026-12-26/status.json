@@ -1,11 +1,10 @@
 {
   "date": "2026-12-26",
-  "state": "writing",
-  "next": "Write and save only what is listed under \"need\", one section at a time. Keep everything already saved.",
-  "need": [
-    "parts/meta.json"
-  ],
+  "state": "fix-errors",
+  "next": "Read errors.txt, fix exactly what it names in the parts (or draft.json) and save again.",
+  "need": [],
   "done": [
+    "parts/meta.json",
     "parts/india.json",
     "parts/world.json",
     "parts/markets.json",
@@ -14,8 +13,20 @@
     "parts/psychology.json",
     "parts/marketing.json",
     "prepared.json",
-    "market.json"
+    "market.json",
+    "draft.json"
   ],
   "problems": [],
-  "checkedAt": "2026-12-26T04:52:09.464Z"
+  "errors": [
+    "Publishing 2026-12-26 failed at 10:22 IST. Fix the draft and save it again.",
+    "",
+    "file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454",
+    "  if (problems.length) throw new Error(problems.join('\\n'));",
+    "                             ^",
+    "",
+    "Error: 2026-12-26-investing-chennpetro: plain words please: \"utilisation\": say \"use\"",
+    "",
+    "Node.js v22.24.0"
+  ],
+  "checkedAt": "2026-12-26T04:52:36.081Z"
 }
