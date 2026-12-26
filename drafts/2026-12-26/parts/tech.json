@@ -1,55 +1,65 @@
 [
   {
-    "id": "2026-12-26-tech-ling",
+    "id": "2026-12-26-tech-molecule",
     "rank": 1,
-    "label": "26 Dec 2026 · AI & Tech",
-    "headline": "Ling's open release gives teams another self-hosting option",
+    "label": "26 Dec 2026 · Research demonstration",
+    "headline": "A molecular Christmas tree demonstrates precise control of carbon structures",
     "beat": "launch",
-    "crux": "Ling's open release gives teams another self-hosting option.",
-    "summary": "InclusionAI's Ling-3.3-flash files and launch instructions are publicly available, with serving support updated on Friday. The model accepts text, pictures and video under an MIT licence. Its model card reports improved test results, but those remain claims to test on your own work.",
-    "why": "Open weights let organisations operate a model themselves instead of sending every request to a hosted service. The licence gives flexibility; the equipment and operational work still have a cost.",
-    "soWhat": "An Indian business handling sensitive documents gains another deployment option. It should compare answer quality, data handling and total running cost before switching.",
-    "take": "A downloadable model is a starting point for testing, not a guaranteed production replacement.",
-    "watch": "Track independent evaluations and stable serving releases rather than comparing promotional scores across different test versions.",
-    "tryThis": "Use a public document to compare extracted facts with the original before considering private data.",
-    "terms": [],
+    "crux": "Fresh holiday coverage highlights a real molecular structure; the coloured lights are a visualisation, not tiny lamps.",
+    "summary": "Friday coverage highlighted Christmascene, a tree-shaped molecule with 39 carbon atoms. The research team first announced it earlier this month. Microscopy measured the structure, while coloured patterns visualise electronic states. This is a laboratory demonstration, not a newly launched computer or a device ready for commercial use.",
+    "why": "Researchers are learning to design and build small carbon structures with controlled properties. A familiar shape helps explain that work, but a memorable image does not establish a useful computing component.",
+    "soWhat": "For readers following quantum technology, distinguish an interesting material from a complete machine that performs a task. Commercial timelines cannot be inferred from this demonstration.",
+    "take": "The achievement is precise molecular construction, not a miniature working quantum computer.",
+    "watch": "Look for a published device experiment showing a useful operation, reproducibility and operating conditions.",
+    "tryThis": "Compare the real microscope image with the coloured visualisation and identify which parts represent measurements.",
+    "terms": [
+      {
+        "term": "Atomic force microscope",
+        "meaning": "An instrument that senses tiny surface forces."
+      }
+    ],
     "image": null,
-    "photo": "Ant Group",
+    "photo": "Atomic force microscopy",
     "sources": [
       {
-        "label": "InclusionAI model card",
-        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        "label": "Research team, December announcement",
+        "url": "https://www.mpi-halle.mpg.de/christmascene"
       },
       {
-        "label": "Release reporting, 25 December",
-        "url": "https://tsnmedia.org/inclusionai-ling-3-3-flash-open-weights/"
+        "label": "Friday news coverage",
+        "url": "https://tech.yahoo.com/science/articles/physicists-turned-festive-holiday-card-190500345.html"
+      },
+      {
+        "label": "ScienceAlert, Friday coverage",
+        "url": "https://www.sciencealert.com/tis-the-season-physicists-have-created-the-worlds-smallest-christmas-tree-decorated-with-quantum-mechanics"
       }
     ]
   },
   {
-    "id": "2026-12-26-tech-hy",
+    "id": "2026-12-26-tech-camera",
     "rank": 2,
-    "label": "26 Dec 2026 · AI & Tech",
-    "headline": "Tencent's office-focused model release invites practical testing",
+    "label": "26 Dec 2026 · New product testing",
+    "headline": "New camera tests show why a lens badge is insufficient",
     "beat": "launch",
-    "crux": "Tencent's office-focused model release invites practical testing.",
-    "summary": "Friday coverage details Tencent's Hy4.1-flash release from Thursday, including downloadable compressed versions. Tencent says it improves document work, presentations and computer tasks. Those claims come from the maker's tests; a smaller file alone does not establish accuracy or safe automation.",
-    "why": "Office work combines reading, formatting and actions across applications. A model that performs well on isolated questions may still fail when a spreadsheet formula or permission matters.",
-    "soWhat": "For a team evaluating automation, compare completion quality and human correction time, not just a benchmark score. Read the Tencent licence before planning commercial deployment.",
-    "take": "The strongest demo is your own boring task done correctly and repeatedly.",
-    "watch": "Look for independent office-task results and reports of failures on long workflows.",
-    "tryThis": "Test it on a disposable spreadsheet and check every formula against a manual calculation.",
-    "terms": [],
+    "crux": "A Friday comparison finds trade-offs in Vivo and Oppo video, making real footage more useful than camera branding.",
+    "summary": "Notebookcheck's Friday comparison tested video from Vivo's X500 Pro Max against Oppo's Find X9 Ultra. The reviewer found steadier footage and fewer autofocus corrections from Vivo, but also more overexposed highlights in some scenes. These are observations from a review, not proof of a universal winner or a fresh launch announcement.",
+    "why": "A phone camera combines optics, a sensor, processing and stabilisation. A Zeiss or Hasselblad badge tells only part of that story. Different scenes can expose different strengths and weaknesses.",
+    "soWhat": "For Indian creators buying a phone, inspect moving footage, skin tones and bright backgrounds. A high-resolution specification does not guarantee pleasing results in your normal shooting conditions.",
+    "take": "Choose on the footage you need, not the badge on the camera housing.",
+    "watch": "Compare local-market firmware, independent repeat tests and low-light moving subjects before a purchase.",
+    "tryThis": "Record a walking clip that moves from shade into sunlight, then inspect focus, shake and blown-out highlights.",
+    "terms": [
+      {
+        "term": "Dynamic range",
+        "meaning": "The span from dark detail to bright detail."
+      }
+    ],
     "image": null,
-    "photo": "Tencent",
+    "photo": "Camera phone",
     "sources": [
       {
-        "label": "Tencent model card",
-        "url": "https://huggingface.co/tencent/Hy4.1-flash"
-      },
-      {
-        "label": "GIGAZINE, 25 December",
-        "url": "https://gigazine.net/gsc_news/en/20261225-tencent-hy4-1-flash/"
+        "label": "Notebookcheck original video comparison, Friday",
+        "url": "https://www.notebookcheck.net/Do-the-Zeiss-cameras-make-this-one-of-the-best-Android-phones-for-video.1487914.0.html"
       }
     ]
   },
@@ -75,8 +85,8 @@
         "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261225_12086533.html"
       },
       {
-        "label": "Tech policy reporting",
-        "url": "https://www.moneycontrol.com/artificial-intelligence/key-takeaways-from-meity-s-ai-consultation-paper-mandatory-ai-model-safety-tests-human-review-of-ai-assisted-hiring-decisions-and-more-article-14111111.html"
+        "label": "Reuters, Friday chip legislation report",
+        "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
       }
     ]
   },
