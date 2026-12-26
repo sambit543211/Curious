@@ -1,0 +1,133 @@
+[
+  {
+    "id": "2026-12-26-tech-ling",
+    "rank": 1,
+    "label": "26 Dec 2026 · AI & Tech",
+    "headline": "Ling's open release gives teams another self-hosting option",
+    "beat": "launch",
+    "crux": "Ling's open release gives teams another self-hosting option.",
+    "summary": "InclusionAI's Ling-3.3-flash files and launch instructions are publicly available, with serving support updated on Friday. The model accepts text, pictures and video under an MIT licence. Its model card reports improved test results, but those remain claims to test on your own work.",
+    "why": "Open weights let organisations operate a model themselves instead of sending every request to a hosted service. The licence gives flexibility; the equipment and operational work still have a cost.",
+    "soWhat": "An Indian business handling sensitive documents gains another deployment option. It should compare answer quality, data handling and total running cost before switching.",
+    "take": "A downloadable model is a starting point for testing, not a guaranteed production replacement.",
+    "watch": "Track independent evaluations and stable serving releases rather than comparing promotional scores across different test versions.",
+    "tryThis": "Use a public document to compare extracted facts with the original before considering private data.",
+    "terms": [],
+    "image": null,
+    "photo": "Ant Group",
+    "sources": [
+      {
+        "label": "InclusionAI model card",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      },
+      {
+        "label": "Release reporting, 25 December",
+        "url": "https://tsnmedia.org/inclusionai-ling-3-3-flash-open-weights/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-tech-hy",
+    "rank": 2,
+    "label": "26 Dec 2026 · AI & Tech",
+    "headline": "Tencent's office-focused model release invites practical testing",
+    "beat": "launch",
+    "crux": "Tencent's office-focused model release invites practical testing.",
+    "summary": "Friday coverage details Tencent's Hy4.1-flash release from Thursday, including downloadable compressed versions. Tencent says it improves document work, presentations and computer tasks. Those claims come from the maker's tests; a smaller file alone does not establish accuracy or safe automation.",
+    "why": "Office work combines reading, formatting and actions across applications. A model that performs well on isolated questions may still fail when a spreadsheet formula or permission matters.",
+    "soWhat": "For a team evaluating automation, compare completion quality and human correction time, not just a benchmark score. Read the Tencent licence before planning commercial deployment.",
+    "take": "The strongest demo is your own boring task done correctly and repeatedly.",
+    "watch": "Look for independent office-task results and reports of failures on long workflows.",
+    "tryThis": "Test it on a disposable spreadsheet and check every formula against a manual calculation.",
+    "terms": [],
+    "image": null,
+    "photo": "Tencent",
+    "sources": [
+      {
+        "label": "Tencent model card",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash"
+      },
+      {
+        "label": "GIGAZINE, 25 December",
+        "url": "https://gigazine.net/gsc_news/en/20261225-tencent-hy4-1-flash/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-tech-chips",
+    "rank": 3,
+    "label": "26 Dec 2026 · AI & Tech",
+    "headline": "China warns against the proposed US chip-control law",
+    "beat": "policy",
+    "crux": "China warns against the proposed US chip-control law.",
+    "summary": "China's foreign ministry on Friday urged the US not to turn its chip-export bill into law. The response follows President Trump's stated intention to sign it. Intention, signature and the implementing rules are separate stages, so the current position should not be described as a completed ban.",
+    "why": "Advanced chips are both commercial infrastructure and a strategic bargaining tool. Formal restrictions can outlast a single licensing decision and change how suppliers plan customers and capacity.",
+    "soWhat": "Indian developers should check where their cloud capacity comes from and which export conditions affect access. A diplomatic warning alone does not change their present service contract.",
+    "take": "Read the final legal text before assuming which products or customers lose access.",
+    "watch": "Check the signature record and the export agency's subsequent licensing guidance.",
+    "tryThis": "Ask your cloud provider which hardware and jurisdiction supply your workload.",
+    "terms": [],
+    "image": null,
+    "photo": "Semiconductor",
+    "sources": [
+      {
+        "label": "China foreign ministry, Friday briefing",
+        "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261225_12086533.html"
+      },
+      {
+        "label": "Tech policy reporting",
+        "url": "https://www.moneycontrol.com/artificial-intelligence/key-takeaways-from-meity-s-ai-consultation-paper-mandatory-ai-model-safety-tests-human-review-of-ai-assisted-hiring-decisions-and-more-article-14111111.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-tech-india",
+    "rank": 4,
+    "label": "26 Dec 2026 · AI & Tech",
+    "headline": "India's minister presses for algorithm audits and user appeals",
+    "beat": "india",
+    "crux": "India's minister presses for algorithm audits and user appeals.",
+    "summary": "Ashwini Vaishnaw's Friday interviews called for greater responsibility from online platforms, including clearer complaint routes and an option to leave recommendation-led feeds. These comments explain the government's consultation, rather than announcing that every proposed obligation is already law.",
+    "why": "Recommendation systems decide which posts get attention. A complaint system that only removes individual posts may miss repeated harm caused by the way content is promoted.",
+    "soWhat": "For users and marketers, future rules may affect feed design, paid promotion and grievance handling. The practical details still depend on the final policy and its enforcement.",
+    "take": "Meaningful user control needs a usable setting and an appeal route, not just a disclosure page.",
+    "watch": "Track the final consultation response and published rules on algorithm audits and complaints.",
+    "tryThis": "Find your main social app's chronological-feed option and its complaint escalation page.",
+    "terms": [],
+    "image": null,
+    "photo": "Ashwini Vaishnaw",
+    "sources": [
+      {
+        "label": "Business Standard interview",
+        "url": "https://www.business-standard.com/technology/tech-news/onus-on-platforms-to-create-redress-system-for-online-harm-vaishnaw-126122500872_1.html"
+      },
+      {
+        "label": "Indian Express interview",
+        "url": "https://indianexpress.com/article/business/social-media-platforms-voice-of-citizens-algorithms-transparent-ashwini-vaishnaw-interview-11021247/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-tech-softbank",
+    "rank": 5,
+    "label": "26 Dec 2026 · AI & Tech",
+    "headline": "SB Energy's reported listing pause tests AI infrastructure financing",
+    "beat": "deal",
+    "crux": "SB Energy's reported listing pause tests AI infrastructure financing.",
+    "summary": "Bloomberg reported on Friday that SoftBank has paused plans to list SB Energy, which is developing an Ohio data-centre project. The report cites people familiar with the matter. SB Energy said construction would be funded and built in phases and maintained its initial delivery schedule.",
+    "why": "Data centres need power, buildings and equipment before they earn much revenue. Delayed equity funding can change financing choices even if customers still want computing capacity.",
+    "soWhat": "Indian suppliers and data-centre investors should separate a project's announced scale from funded construction milestones. This report does not establish that the project has been cancelled.",
+    "take": "Demand for AI and the ability to finance infrastructure are different tests.",
+    "watch": "Track a formal listing update, financing completion and the next construction milestone.",
+    "tryThis": "For any infrastructure announcement, make a simple checklist of customer, power, funding and delivery date.",
+    "terms": [],
+    "image": null,
+    "photo": "SoftBank Group",
+    "sources": [
+      {
+        "label": "Bloomberg via Energy Connects, 25 December",
+        "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      }
+    ]
+  }
+]
