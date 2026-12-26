@@ -18,7 +18,7 @@
   ],
   "problems": [],
   "errors": [
-    "Publishing 2026-12-26 failed at 10:25 IST. Fix the draft and save it again.",
+    "Publishing 2026-12-26 failed at 10:29 IST. Fix the draft and save it again.",
     "",
     "file:///home/runner/work/Curious/Curious/scripts/publish-v2.mjs:26",
     "  if (problems.length) throw new Error('Edition misses big stories:\\n' + problems.join('\\n'));",
@@ -30,5 +30,5 @@
     "",
     "Node.js v22.24.0"
   ],
-  "checkedAt": "2026-12-26T04:55:58.774Z"
+  "checkedAt": "2026-12-26T04:59:50.372Z"
 }
