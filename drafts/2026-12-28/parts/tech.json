@@ -1,0 +1,129 @@
+[
+  {
+    "id": "2026-12-28-tech-chips",
+    "rank": 1,
+    "label": "28 Dec 2026 · AI & Tech",
+    "beat": "policy",
+    "headline": "Trump lets tighter China chip controls advance without his signature",
+    "crux": "The US president says he will not block tougher chip-export controls, leaving suppliers to prepare for new restrictions.",
+    "summary": "Donald Trump says he will allow legislation tightening China's access to advanced AI chips to become law without signing it. The position differs from his earlier promise to sign. The bill covers advanced chips and chipmaking equipment, and China has threatened countermeasures. Refusing a signature is not the same as vetoing the legislation.",
+    "why": "Chip access affects who can build and run large AI systems. Restrictions can change supplier sales and encourage alternative supply chains, while retaliation may affect materials used elsewhere in electronics manufacturing.",
+    "soWhat": "Indian technology buyers should ask suppliers about export eligibility and delivery dependencies before assuming overseas equipment will remain readily available.",
+    "take": "The implementation rules matter more than the president's choice of ceremony.",
+    "watch": "Look for the enacted text and export-agency implementation guidance.",
+    "photo": "Nvidia",
+    "tryThis": "Map your team's chip and cloud suppliers to their stated export restrictions.",
+    "terms": [],
+    "image": null,
+    "sources": [
+      {
+        "label": "Source report",
+        "url": "https://uk.marketscreener.com/news/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-ce7959dbdc8afe23"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-tech-privacy",
+    "rank": 2,
+    "label": "28 Dec 2026 · AI & Tech",
+    "beat": "india",
+    "headline": "India's IT minister calls for privacy rules to catch up",
+    "crux": "The minister says AI creates privacy questions beyond existing rules; the proposals are still being consulted on.",
+    "summary": "Ashwini Vaishnaw says India needs to reconsider privacy safeguards as generative AI develops. His comments follow consultation papers on AI and online safety. The minister also said an AI framework would need another consultation round. These are signals about policy direction, rather than a newly enacted set of obligations for every AI user.",
+    "why": "A system can infer or reproduce personal information even when its user did not deliberately ask it to. Privacy therefore concerns the information entering a model and the information coming out, not only an app's consent screen.",
+    "soWhat": "Indian teams using customer or employee information in AI tools should review permissions, retention and access before expanding use.",
+    "take": "Good data handling should start before the final rulebook arrives.",
+    "watch": "Look for the next consultation notice and its specific compliance proposals.",
+    "photo": "Ministry of Electronics and Information Technology",
+    "tryThis": "List personal data in one AI workflow and remove unnecessary fields.",
+    "terms": [],
+    "image": null,
+    "sources": [
+      {
+        "label": "Source report",
+        "url": "https://www.financialexpress.com/life/technology/need-to-rethink-privacy-laws-in-ai-era-ashwini-vaishnaw/4420437/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-tech-phones",
+    "rank": 3,
+    "label": "28 Dec 2026 · AI & Tech",
+    "beat": "launch",
+    "headline": "Next iPhone and Galaxy reports remain rumours, not launches",
+    "crux": "Reports describe possible iPhone dimensions and Galaxy colours; neither should be treated as a confirmed product launch.",
+    "summary": "Weekend reports discuss wider iPhone Pro models with larger batteries and a possible February Galaxy launch with new colours. The reports rely on leakers, not Apple or Samsung product announcements. Some Galaxy colour lists conflict. These are previews of possible launches, with final specifications, Indian prices and availability still unannounced.",
+    "why": "Hardware development involves prototypes and plans that can change before launch. A convincing render or accessory leak can show a possibility without proving that the final retail device will match it.",
+    "soWhat": "If your phone works, compare replacement urgency with confirmed software support and repair costs rather than a speculative colour or battery claim.",
+    "take": "Wait for actual specifications before changing a purchase decision.",
+    "watch": "Look for official launch invitations and India-specific product pages.",
+    "photo": "Smartphone",
+    "tryThis": "Check your present phone's battery health and remaining security-update support.",
+    "terms": [],
+    "image": null,
+    "sources": [
+      {
+        "label": "Source report",
+        "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"
+      },
+      {
+        "label": "Galaxy launch and colour report",
+        "url": "https://www.droid-life.com/2026/12/27/galaxy-s27-ultra-colors-and-launch-date/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-tech-local",
+    "rank": 4,
+    "label": "28 Dec 2026 · AI & Tech",
+    "beat": "launch",
+    "headline": "A local AI speed claim needs a controlled comparison",
+    "crux": "A developer reports faster local Qwen generation, but the setup changes mean the headline is not a general benchmark.",
+    "summary": "A developer posted a comparison of local Qwen runs on an RTX graphics card, reporting faster generation with an unofficial Basalt fork. The post describes compressed model weights and a draft-token method that helps predict text. It is a user report with setup details, not an independently reproduced performance guarantee for every workload.",
+    "why": "Generation speed depends on model compression, prompt length, hardware memory and the task. Adding a helper model changes the comparison. Faster text is useful only if quality and reliability still meet the user's needs.",
+    "soWhat": "For Indian developers considering local AI, compare the same real task and total completion time before buying hardware or changing tools.",
+    "take": "Reproducible task quality matters more than a single speed headline.",
+    "watch": "Look for independent reruns using the same weights, prompts and quality checks.",
+    "photo": "Large language model",
+    "tryThis": "Use a non-sensitive test task and record completion quality alongside runtime.",
+    "terms": [],
+    "image": null,
+    "sources": [
+      {
+        "label": "Source report",
+        "url": "https://www.reddit.com/r/LocalLLM/comments/1yue2li/rtx_30_series_owners_try_this_my_3090_went_from/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-tech-openhands",
+    "rank": 5,
+    "label": "28 Dec 2026 · AI & Tech",
+    "beat": "deal",
+    "headline": "OpenHands deal links coding agents with training-data demand",
+    "crux": "The previously announced micro1 agreement shows why agent-work records are becoming valuable; sharing remains a separate data decision.",
+    "summary": "In an agreement announced last week, micro1 said it would acquire OpenHands, an open-source coding-agent platform. OpenHands says its users will be able to opt into model access in exchange for sharing interaction data. This is a dated deal to understand, not a new agreement announced this morning or confirmation that closing has occurred.",
+    "why": "Records of an agent attempting a task, receiving feedback and correcting mistakes can help train future systems. That makes a development tool valuable as a source of learning examples as well as a product.",
+    "soWhat": "Before using subsidised tools for work, check whether prompts, code and test results may be shared beyond your organisation.",
+    "take": "Cheap access is worth comparing with the value of your data.",
+    "watch": "Check the published opt-in terms and any formal deal-closing announcement.",
+    "photo": "Open-source software",
+    "tryThis": "Read the data-sharing controls before testing on a disposable public-code project.",
+    "terms": [],
+    "image": null,
+    "sources": [
+      {
+        "label": "Source report",
+        "url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+      },
+      {
+        "label": "OpenHands announcement, 21 December",
+        "url": "https://hub.openhands.dev/blog/openhands-joins-micro1"
+      },
+      {
+        "label": "Business Insider reporting",
+        "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+      }
+    ]
+  }
+]
