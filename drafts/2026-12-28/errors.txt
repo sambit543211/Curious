@@ -1,0 +1,10 @@
+Publishing 2026-12-28 failed at 10:28 IST. Fix the draft and save it again.
+
+file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454
+  if (problems.length) throw new Error(problems.join('\n'));
+                             ^
+
+Error: 2026-12-28-markets-open: financial number lacks dated evidence
+2026-12-28-investing-unavailable: narrative outside 80–170 words
+
+Node.js v22.24.0
