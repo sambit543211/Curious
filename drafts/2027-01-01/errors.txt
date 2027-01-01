@@ -1,0 +1,9 @@
+Publishing 2027-01-01 failed at 10:25 IST. Fix the draft and save it again.
+
+file:///home/runner/work/Curious/Curious/lib/edition-v2.js:454
+  if (problems.length) throw new Error(problems.join('\n'));
+                             ^
+
+Error: tech: "beat" values must be launch, launch, policy, india, deal (any order); found null, null, null, null, null
+
+Node.js v22.24.0
