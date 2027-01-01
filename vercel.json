@@ -50,11 +50,15 @@
       },
       {
         "protocol": "https",
-        "hostname": "akm-img-a-in.tosshub.com"
+        "hostname": "api.newsinpics.com"
       },
       {
         "protocol": "https",
         "hostname": "assets.claude.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "bnonews.com"
       },
       {
         "protocol": "https",
@@ -86,11 +90,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "cf-img-a-in.tosshub.com"
+        "hostname": "cf-images.assettype.com"
       },
       {
         "protocol": "https",
-        "hostname": "corporate.truecaller.com"
+        "hostname": "cf-img-a-in.tosshub.com"
       },
       {
         "protocol": "https",
@@ -103,10 +107,6 @@
       {
         "protocol": "https",
         "hostname": "gazettetracker.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "gcaptain.com"
       },
       {
         "protocol": "https",
@@ -131,6 +131,10 @@
       {
         "protocol": "https",
         "hostname": "images.moneycontrol.com"
+      },
+      {
+        "protocol": "https",
+        "hostname": "images.psuconnect.in"
       },
       {
         "protocol": "https",
@@ -178,7 +182,7 @@
       },
       {
         "protocol": "https",
-        "hostname": "storage.googleapis.com"
+        "hostname": "static.toiimg.com"
       },
       {
         "protocol": "https",
@@ -202,19 +206,11 @@
       },
       {
         "protocol": "https",
-        "hostname": "www.bcci.tv"
-      },
-      {
-        "protocol": "https",
         "hostname": "www.crisil.com"
       },
       {
         "protocol": "https",
         "hostname": "www.dailyexcelsior.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.deccanchronicle.com"
       },
       {
         "protocol": "https",
@@ -226,7 +222,15 @@
       },
       {
         "protocol": "https",
+        "hostname": "www.faa.gov"
+      },
+      {
+        "protocol": "https",
         "hostname": "www.frontiersin.org"
+      },
+      {
+        "protocol": "https",
+        "hostname": "www.lg.com"
       },
       {
         "protocol": "https",
@@ -239,10 +243,6 @@
       {
         "protocol": "https",
         "hostname": "www.tribuneindia.com"
-      },
-      {
-        "protocol": "https",
-        "hostname": "www.unb.com.bd"
       }
     ]
   }
