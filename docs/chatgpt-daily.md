@@ -4,6 +4,11 @@ You write the stories. GitHub runs all the code. Everything you need is in this 
 (`sambit543211/curious`, branch `main`). Read this file, `docs/writing-guide.md` and the latest edition in
 `public/editions/` before you start.
 
+> **Scheduled runs: use the one-page briefs in `docs/steps/` instead of this file.** Each run does one job
+> (`start`, `market`, one section, or `fix`) from its brief, starting from the story leads GitHub saves in
+> `prepared.json`. GitHub picks the Top 3 and maps the big-story checklist itself, so `parts/meta.json` is optional.
+> This file is the full reference behind those briefs.
+
 ## Step 0 · Every run starts here: continue, never start over
 
 This task runs several times a morning (and the same instructions serve as the recovery run). Each run picks up

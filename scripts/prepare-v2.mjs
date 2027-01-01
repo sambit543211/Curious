@@ -4,7 +4,7 @@ import { selectStocks } from '../lib/stock-selection.js';
 import { buildStockInput } from '../lib/stock-input.js';
 import { getDeck, indianDay, isDay, isSunday, sourceLink } from '../public/edition-format.js';
 import { makeLedger, readCloses } from '../lib/track-record.js';
-import { fetchTrending } from '../lib/trending.js';
+import { fetchLeads, fetchTrending } from '../lib/trending.js';
 
 export async function fetchInput(entry, date, key) {
   if (!entry) throw new Error('Missing ' + key + ' input');
@@ -89,6 +89,10 @@ if (process.argv[1]?.endsWith('prepare-v2.mjs')) {
     stage:process.env.MORNING_PREPARE_STAGE ?? 'all'};
   const prepared = await prepareInputs(date,options,await readHistory());
   // The morning checklist of big stories (Google News top headlines) the writer must cover or explain.
-  if (options.stage === 'draft' && process.env.MORNING_TRENDING !== 'off') prepared.trending = await fetchTrending();
+  if (options.stage === 'draft' && process.env.MORNING_TRENDING !== 'off') {
+    prepared.trending = await fetchTrending();
+    // A shortlist of current headlines per section, so each writing run starts from real stories.
+    prepared.leads = await fetchLeads();
+  }
   console.log(JSON.stringify(prepared,null,2));
 }

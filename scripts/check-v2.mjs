@@ -7,7 +7,7 @@ import { dipCheck } from '../public/investment-rules.js';
 import { mergeStockInput, parseBhavcopy, parseRange } from '../lib/stock-input.js';
 import { parseCompany } from '../lib/screener.js';
 import { evaluatePick } from '../public/investment-rules.js';
-import { coverageProblems, parseFeed } from '../lib/trending.js';
+import { autoCoverage, coverageProblems, noise, parseFeed } from '../lib/trending.js';
 
 const source = {label:'Sandbox source fixture',url:'https://example.org/fixture'};
 const date = '2026-11-18';
@@ -283,3 +283,12 @@ const lessonCard = JSON.parse(await (await import('node:fs/promises')).readFile(
 assert.deepEqual(lessonProblems(lessonCard), [], 'a full psychology lesson passes');
 assert.ok(lessonProblems({...lessonCard, experiment:undefined, examples:['one']}).length >= 2, 'a lesson without the experiment or enough examples fails');
 console.log('Validated the psychology lesson format.');
+// GitHub maps the big-story checklist to cards itself, and ignores puzzle, horoscope and shopping headlines.
+const autoTrend = {items:[{id:'world1', feed:'World', rank:1, title:'Avalanche buries Kashmir village, dozens dead'},
+  {id:'world4', feed:'World', rank:4, title:'Pope visits Lebanon for peace mass'}, {id:'world2', feed:'World', rank:2, title:'Chip export rules tightened by Washington'}]};
+const autoCards = [{id:'a', headline:'Avalanche buries a Kashmir village', summary:'Dozens are dead after an avalanche.'}, {id:'b', headline:'Markets rise', summary:'Shares gained.'}];
+const auto = autoCoverage(autoTrend, autoCards, {world2:'skip: covered yesterday in depth'});
+assert.equal(auto.world1, 'a', 'a headline maps to the card telling the same story');
+assert.ok(auto.world4.startsWith('skip:') && auto.world2 === 'skip: covered yesterday in depth', 'lower-ranked gaps are skipped; writer choices are kept');
+assert.ok(noise.test('Quordle hints and answers for Sunday') && !noise.test('India, EU trade deals boost exporters') && !noise.test('Govt hints at tax cut'), 'only real noise is filtered');
+console.log('Validated automatic coverage and the noise filter.');
