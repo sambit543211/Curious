@@ -1,0 +1,90 @@
+{
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T09:55:00+05:30",
+  "mode": "latest",
+  "session": "open",
+  "sources": [
+    {
+      "label": "Moneycontrol Nifty observation 09:55 IST, previous close 31 Dec",
+      "url": "https://www.moneycontrol.com/indian-indices/nifty-50-9.html"
+    },
+    {
+      "label": "Moneycontrol Sensex observation 09:48 IST, previous close 31 Dec",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html"
+    },
+    {
+      "label": "NSE: dynamic secondary fields unavailable in accessible page",
+      "url": "https://www.nse.in/"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25248.95,
+      "url": "https://www.moneycontrol.com/indian-indices/nifty-50-9.html",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "level": 25309.9
+        }
+      ]
+    },
+    "Sensex": {
+      "level": 82033.72,
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "level": 82249.19
+        }
+      ]
+    },
+    "Bank Nifty": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    },
+    "Nifty Midcap 150": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    },
+    "Nifty Smallcap 250": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    },
+    "₹/US$": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    },
+    "Brent": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    },
+    "India VIX": {
+      "url": "https://www.nse.in/",
+      "unavailableReason": "No timestamped observation and matching historical baseline available from the accessible NSE page; omitted rather than mixing sessions."
+    }
+  },
+  "flows": {
+    "fii": null,
+    "dii": null,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nse.in/",
+    "asOf": "2026-12-31",
+    "unavailableReason": "Dated institutional flow report not returned by the accessible NSE page."
+  },
+  "niftyPE": {
+    "now": null,
+    "median5y": null,
+    "url": "https://www.nse.in/",
+    "asOf": "2026-12-31",
+    "unavailableReason": "Current valuation and same-method five-year median were not available in the accessible NSE page."
+  }
+}
