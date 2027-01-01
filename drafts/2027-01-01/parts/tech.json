@@ -5,7 +5,7 @@
     "label": "1 Jan 2027 · AI & Tech",
     "headline": "iPhone security reports make updating the immediate priority",
     "crux": "Researchers report rapid testing of attacks against unpatched iPhones; install the latest supported software rather than relying on safe-looking websites.",
-    "summary": "Security researchers say attackers are testing ways to exploit recently discovered iPhone software flaws. Reuters and MacRumors reported the findings on Thursday. The researchers describe risk to devices that have not been updated; they do not establish that every exposed visitor lost an account. Apple's available security updates are the practical first response.",
+    "summary": "Security researchers say attackers are testing ways to exploit recently discovered iPhone software flaws. Reuters and MacRumors reported the findings on Thursday. The researchers describe risk to devices that have not been updated; they do not establish that every exposed visitor lost an account. Apple's available security updates are the practical first response. Separate ReconX reporting traced website code linked to DarkSword; that is not the same claim as a successful attack on every visitor.",
     "why": "Attackers can take advantage of the gap between a fix becoming available and people installing it. A familiar website can also contain outside advertising or software, so recognising the publisher is not enough protection.",
     "soWhat": "Update your own phone and help family members check theirs. Use Apple's software-update screen, not an unsolicited download link.",
     "take": "Prompt patching is more useful here than waiting to learn every attack's name.",
@@ -22,6 +22,10 @@
       {
         "label": "Product, security and company reporting",
         "url": "https://economictimes.indiatimes.com/tech/technology/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-researchers-say/articleshow/137204246.cms"
+      },
+      {
+        "label": "Nextgov · Separate ReconX website findings",
+        "url": "https://www.nextgov.com/cybersecurity/2026/12/roll-call-and-other-us-websites-infected-code-linked-iphone-hacking-tools-research-says/418019/"
       }
     ],
     "beat": "policy"
