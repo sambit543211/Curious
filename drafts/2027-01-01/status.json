@@ -3,11 +3,10 @@
   "state": "writing",
   "next": "Write and save only what is listed under \"need\", one section at a time. Keep everything already saved.",
   "task": {
-    "do": "parts/world.json",
-    "read": "docs/steps/world.md"
+    "do": "parts/markets.json",
+    "read": "docs/steps/markets.md"
   },
   "need": [
-    "parts/world.json",
     "parts/markets.json",
     "parts/investing.json",
     "parts/tech.json",
@@ -16,9 +15,10 @@
   ],
   "done": [
     "parts/india.json",
+    "parts/world.json",
     "prepared.json",
     "market.json"
   ],
   "problems": [],
-  "checkedAt": "2027-01-01T04:48:21.508Z"
+  "checkedAt": "2027-01-01T04:49:04.080Z"
 }
