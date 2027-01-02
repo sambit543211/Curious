@@ -1,0 +1,2471 @@
+{
+  "version": 2,
+  "stockLayout": "dip-quality",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-02T05:14:45.087Z",
+  "publicationMode": "late",
+  "top3": [
+    {
+      "cardId": "2027-01-02-india-gurez",
+      "line": "Deep snow and poor weather hamper rescue work across villages in northern Kashmir."
+    },
+    {
+      "cardId": "2027-01-02-iran-strikes",
+      "line": "Months of stalled talks ended in fresh strikes, and missile warnings sent people in Israel to shelters."
+    },
+    {
+      "cardId": "2027-01-02-tech-dnsys",
+      "line": "TechRadar’s tester found the Dnsys Z1 kept up through turns and pace changes. A single run cannot establish injury protection."
+    }
+  ],
+  "stockSelection": {
+    "session": "2027-01-01",
+    "fundamentalsDate": "2026-12-26",
+    "counts": {
+      "universe": 494,
+      "verified": 494,
+      "passed": 69,
+      "buyOrWait": 63,
+      "heldBack": 30,
+      "dipEligible": 2
+    }
+  },
+  "sections": {
+    "india": [
+      {
+        "id": "2027-01-02-india-gurez",
+        "rank": 1,
+        "label": "2 Jan 2027 · India",
+        "beat": "society",
+        "headline": "Kashmir avalanche toll reaches 72 as rescuers search for ten",
+        "crux": "Deep snow and poor weather hamper rescue work across villages in northern Kashmir.",
+        "summary": "Police reported on Friday that rescue teams had recovered 72 bodies across the Gurez and Tulail areas of Bandipora district. Officials said ten people were still missing. In GG Sheikh village alone, teams recovered 47 bodies. Deep snow and difficult weather have slowed the search and the effort to move people to safety.",
+        "why": "A mountain village can lose its road access just when it needs outside help most. Poor visibility can also ground helicopters, so having aircraft nearby does not mean rescuers can reach every settlement.",
+        "soWhat": "Families looking for relatives need village-level updates because a district total cannot tell them which settlements rescuers have reached.",
+        "take": "The most useful update now is who remains missing and where.",
+        "watch": "Check the next police count and helicopter evacuation reports.",
+        "photo": "Gurez",
+        "terms": [
+          {
+            "term": "Avalanche",
+            "meaning": "Snow sliding rapidly down a mountain"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Habba_Khatoon.jpg/960px-Habba_Khatoon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Gurez",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gurez",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Zee News · police update",
+            "url": "https://english.zeenews.com/india/article-gurez-avalanche-toll-rises-to-72-10-still-missing-northern-army-commander-reviews-rescue-operations-3166443/amp"
+          },
+          {
+            "label": "Reuters · rescue conditions",
+            "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+          },
+          {
+            "label": "Wikipedia · Gurez",
+            "url": "https://en.wikipedia.org/wiki/Gurez"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-india-gst",
+        "rank": 2,
+        "label": "2 Jan 2027 · India",
+        "beat": "policy",
+        "headline": "Import taxes help lift December GST collections by 24%",
+        "crux": "Gross receipts reached ₹2.16 lakh crore, but refunds left the government with about ₹1.75 lakh crore.",
+        "summary": "India collected ₹2.16 lakh crore in goods and services tax in December, up from ₹1.75 lakh crore a year earlier. Annual growth eased to 24% from November’s 27.2%. Taxes collected on imports grew 38.3%, considerably faster than the 17.9% increase in receipts from transactions inside India. After refunds, December collections stood near ₹1.75 lakh crore.",
+        "why": "The tax applies to imports as well as local sales. A higher rupee bill for imported goods can lift collections even if shoppers buy the same quantity. Refunds then reduce what the government keeps.",
+        "soWhat": "For a business judging demand at home, the domestic figure is a better starting point than the headline total.",
+        "take": "I’d check sales volumes before calling this a spending boom.",
+        "watch": "Compare January’s domestic receipts and refunds with last January’s figures.",
+        "photo": "Goods and Services Tax (India)",
+        "terms": [
+          {
+            "term": "Gross receipts",
+            "meaning": "Collections before paying refunds"
+          }
+        ],
+        "image": {
+          "url": "https://bsmedia.business-standard.com/_media/bs/img/article/2027-01/01/thumb/fitandfill/1200X628/1798826697-386.jpg",
+          "credit": "Photo: business-standard.com",
+          "alt": "Net GST revenue rises 20% to ₹1.75 trillion in Dec despite record refunds",
+          "sourceUrl": "https://www.business-standard.com/economy/news/gst-collections-december-2026-net-revenue-rises-19-9-per-cent-refunds-127010100415_1.html",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Business Standard · December GST data",
+            "url": "https://www.business-standard.com/economy/news/gst-collections-december-2026-net-revenue-rises-19-9-per-cent-refunds-127010100415_1.html"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-india-maruti",
+        "rank": 3,
+        "label": "2 Jan 2027 · India",
+        "beat": "business",
+        "headline": "Maruti dealers have just a day of cars left",
+        "crux": "A supplier fire drained stocks, leaving buyers more dependent on fresh deliveries from factories.",
+        "summary": "Maruti Suzuki said on Friday that its factories had no finished cars in stock and dealers had about a day’s supply. A December fire at a parts supplier in Haryana interrupted production. The company had estimated it would lose about 35,000 vehicles of output in the financial year ending in March.",
+        "why": "A car needs every essential component before it can leave the plant. Dealers can temporarily cover a production gap by selling cars already on their lots. Once those run out, a missing part becomes a customer’s waiting time.",
+        "soWhat": "If you have booked a car, ask the dealer to confirm allocation before arranging finance or selling your old vehicle.",
+        "take": "Low stocks here tell us more about supply than demand.",
+        "watch": "Check the next production figures and dealer stock update.",
+        "photo": "Maruti Suzuki",
+        "terms": [
+          {
+            "term": "Allocation",
+            "meaning": "A specific vehicle assigned to a customer"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Suzuki_Maruti_800_1996_%2814855426712%29.jpg/960px-Suzuki_Maruti_800_1996_%2814855426712%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Suzuki Maruti 800 1996 (14855426712)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Maruti_Suzuki",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Reuters · Maruti inventory",
+            "url": "https://www.reuters.com/world/india/indias-maruti-suzuki-says-dealer-inventory-just-one-day-after-fire-incident-2027-01-01/"
+          },
+          {
+            "label": "Wikipedia · Maruti Suzuki",
+            "url": "https://en.wikipedia.org/wiki/Maruti_Suzuki"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-india-donations",
+        "rank": 4,
+        "label": "2 Jan 2027 · India",
+        "beat": "wildcard",
+        "headline": "BJP donations fall sharply but still dwarf Congress receipts",
+        "crux": "Reported contributions above ₹20,000 show a wide funding gap even after both parties recorded declines.",
+        "summary": "The BJP reported about ₹2,414 crore in donations above ₹20,000 for 2025–26, down from ₹6,074 crore in the Lok Sabha election year. Congress reported ₹130.69 crore, compared with ₹517.39 crore previously. The Election Commission disclosures put the BJP’s total at more than 18 times the Congress figure for this category.",
+        "why": "Comparing a general election year with the year after can exaggerate a change in fundraising strength. Parties also have income outside this reporting category. The contribution reports therefore answer a narrower question than their overall spending power.",
+        "soWhat": "Voters comparing campaign resources should look at what parties actually spent alongside the money they reported receiving.",
+        "take": "The funding gap is clearer than any shift in voter sentiment.",
+        "watch": "Compare the parties’ audited income statements with their election expenditure reports.",
+        "photo": "Election Commission of India",
+        "terms": [
+          {
+            "term": "Audited",
+            "meaning": "Examined by an independent accountant"
+          }
+        ],
+        "image": {
+          "url": "https://images.moneycontrol.com/static-mcnews/2025/01/20250113092447_BJP-flag.jpg",
+          "credit": "Photo: Moneycontrol",
+          "alt": "BJP donations at Rs 2,414 crore in 2025-26, over 18 times Congress&#039; tally: Who were its biggest donors?- Moneycontrol.com",
+          "sourceUrl": "https://www.moneycontrol.com/news/india/bjp-donations-at-rs-2-414-crore-in-2025-26-over-18-times-congress-tally-who-were-its-biggest-donors-14114840.html",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Moneycontrol · contribution reports",
+            "url": "https://www.moneycontrol.com/news/india/bjp-donations-at-rs-2-414-crore-in-2025-26-over-18-times-congress-tally-who-were-its-biggest-donors-14114840.html"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-india-jkbose",
+        "rank": 5,
+        "label": "2 Jan 2027 · India",
+        "beat": "policy",
+        "headline": "Jammu and Kashmir board releases winter zone Class 12 results",
+        "crux": "The board reports an 84% pass rate. Students can now check their provisional marks and flag errors through their schools.",
+        "summary": "The Jammu and Kashmir Board of School Education has released its 2026 winter zone Class 12 results. The board reported that 84% of students passed. The exams ran from October 21 to November 21 for students in Kashmir, Ladakh and the winter areas of Jammu. Students can download their marks from the official results sites.",
+        "why": "The board runs exams on different calendars for different areas. A result labelled winter zone covers a particular group of students. Its pass rate cannot tell you how every student across Jammu and Kashmir did.",
+        "soWhat": "Use your roll and registration numbers at jkresults.nic.in. Check your name, subject marks and qualifying status before submitting applications.",
+        "take": "A few minutes checking details now can save an admissions headache.",
+        "watch": "Report discrepancies to your school and track the board’s correction notices.",
+        "photo": "Jammu and Kashmir Board of School Education",
+        "terms": [
+          {
+            "term": "Provisional",
+            "meaning": "Issued before the final official document"
+          }
+        ],
+        "image": {
+          "url": "https://cache.careers360.mobi/media/article_images/2027/1/1/jkbose-class-12-result-2026-out-jkbose-jk-gov-in-check-scorecard-winter-zone-link-annual-regular-exam-featured-image.jpg",
+          "credit": "Photo: Careers360",
+          "alt": "JKBOSE 12th Result 2026 out, 84% students pass; how to search by name",
+          "sourceUrl": "https://news.careers360.com/jkbose-class-12-result-2026-out-jkbose-jk-gov-in-check-scorecard-winter-zone-link-annual-regular-exam",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Careers360 · winter zone results and scorecard checks",
+            "url": "https://news.careers360.com/jkbose-class-12-result-2026-out-jkbose-jk-gov-in-check-scorecard-winter-zone-link-annual-regular-exam"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "2027-01-02-iran-strikes",
+        "rank": 1,
+        "label": "2 Jan 2027 · World",
+        "beat": "geopolitics",
+        "headline": "US and Israel resume strikes on Iran",
+        "crux": "Months of stalled talks ended in fresh strikes, and missile warnings sent people in Israel to shelters.",
+        "summary": "The US and Israel attacked Iran again after months of relative quiet. Donald Trump said the US used missiles, aircraft and drones. Israel said it was targeting Iran’s ability to rebuild its nuclear programme. In Israel, sirens warned of incoming Iranian missiles and residents took shelter. The extent of damage was still unclear.",
+        "why": "Washington wants Iran to let ships pass freely through the Strait of Hormuz and give up any attempt to build a nuclear weapon. Iran denies seeking one. Talks had stalled on both issues.",
+        "soWhat": "For families with relatives in the Gulf, airline notices and local emergency alerts matter more than early claims about targets.",
+        "take": "The biggest risk now is fighting spreading to energy facilities.",
+        "watch": "Check for confirmed damage to Gulf ports and changes to flights.",
+        "indiaLink": "Indian travellers should check flight status before heading to the airport.",
+        "photo": "Tehran",
+        "terms": [
+          {
+            "term": "Strait",
+            "meaning": "Narrow waterway connecting two larger bodies of water"
+          }
+        ],
+        "image": {
+          "url": "https://images.gmanews.tv/webpics/2026/04/2026-04-13T145931Z_1896614719_RC2BOKADW497_RTRMADP_3_IRAN-CRISIS_2026_04_15_23_00_56.JPG",
+          "credit": "Photo: GMA News Online",
+          "alt": "US, Israel launch new airstrikes against Iran in major escalation of conflict",
+          "sourceUrl": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Reuters via GMA News · 2 January",
+            "url": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-ukraine-truce",
+        "rank": 2,
+        "label": "2 Jan 2027 · World",
+        "beat": "geopolitics",
+        "headline": "Ukraine truce curbs distant strikes but fighting continues near front",
+        "crux": "US monitors saw no major long-range strikes during the New Year pause. Ukraine reported civilian deaths.",
+        "summary": "Russia and Ukraine each accused the other of breaking their New Year ceasefire thousands of times. Ukraine’s military said at least six civilians died and 15 were wounded after the pause began late on December 30. US military monitors reported fighting where the armies face each other but no major long-range strikes during the pause.",
+        "why": "A missile fired deep into another country is easier for outside observers to spot than a short exchange between neighbouring positions. That makes it harder to establish who broke a local agreement first.",
+        "soWhat": "Someone living far from the fighting may get a quiet night while a family near the front still needs shelter.",
+        "take": "A useful pause has to reach those families too.",
+        "watch": "Compare civilian casualties and long-range attacks during the January 6–7 ceasefire.",
+        "indiaLink": "Indian students in Ukraine should use local safety alerts even during an announced pause.",
+        "photo": "Ukraine",
+        "terms": [
+          {
+            "term": "Ceasefire",
+            "meaning": "Agreement to stop fighting for a period"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Volodymyr Zelensky 2022 official portrait (cropped)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ukraine",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Reuters · 1 January",
+            "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+          },
+          {
+            "label": "Wikipedia · Ukraine",
+            "url": "https://en.wikipedia.org/wiki/Ukraine"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-hormuz-traffic",
+        "rank": 3,
+        "label": "2 Jan 2027 · World",
+        "beat": "economy",
+        "headline": "Hormuz shipping was already down 75% before the latest strikes",
+        "crux": "British maritime officials counted 217 crossings in a week. That measures ship movements, not barrels of oil.",
+        "summary": "A January 1 report put traffic through the Strait of Hormuz about 75% below its level before the conflict. The UK maritime security service counted 217 crossings in seven days: 125 out of the Gulf and 92 into it. Those figures describe conditions before the new US and Israeli attacks on Iran.",
+        "why": "Ships report their movements, and radio signals help trackers follow them. Some crossings are harder to confirm. A large tanker and an empty cargo ship also count equally, even though they carry very different loads.",
+        "soWhat": "An Indian refinery needs to know how much crude will arrive and when before it can decide to book replacement supplies.",
+        "take": "Treat the count as a warning, not an oil shortage estimate.",
+        "watch": "Compare the next weekly crossings with tanker arrivals at Indian ports.",
+        "indiaLink": "Indian oil buyers face higher freight bills if fewer tanker owners accept Gulf trips.",
+        "photo": "Strait of Hormuz",
+        "terms": [
+          {
+            "term": "Freight",
+            "meaning": "Cost of transporting goods"
+          }
+        ],
+        "image": {
+          "url": "https://media.assettype.com/gulfnews%2F2027-01-01%2F3rd0ngls%2Fn1.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+          "credit": "Photo: Gulf News: Latest UAE news, Dubai news, Business, travel new",
+          "alt": "UKMTO",
+          "sourceUrl": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Gulf News · UK maritime traffic figures",
+            "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
+          },
+          {
+            "label": "Reuters · timing of renewed strikes",
+            "url": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-canadian-autos",
+        "rank": 4,
+        "label": "2 Jan 2027 · World",
+        "beat": "us-china",
+        "headline": "US raises tariffs on Canadian passenger cars to 35%",
+        "crux": "The new rate also covers key parts. For qualifying goods, the US share of their value is exempt.",
+        "summary": "The White House announced an increase in the import tax on Canadian passenger vehicles from 25% to 35%. It also set a 35% rate for key Canadian car parts. For vehicles and parts that qualify under the North American trade agreement, customs will charge the tax only on the portion made outside the US.",
+        "why": "Washington wants more manufacturing at home. A car assembled in Canada may already contain an American engine. Being able to show where that engine came from can reduce the bill at the border.",
+        "soWhat": "Two suppliers offering identical prices can now cost a carmaker different amounts once the buyer accounts for import taxes.",
+        "take": "The paperwork proving where parts came from just got more valuable.",
+        "watch": "Look for changes in sourcing contracts from North American carmakers.",
+        "indiaLink": "Indian component makers supplying Canadian factories may face requests for more detailed cost records.",
+        "photo": "Automotive industry in Canada",
+        "terms": [
+          {
+            "term": "Tariff",
+            "meaning": "Tax on goods brought into a country"
+          }
+        ],
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Transparenteconomycanada.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Automotive industry in Canada",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Automotive_industry_in_Canada",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "White House · Canadian vehicles and parts",
+            "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+          },
+          {
+            "label": "Wikipedia · Automotive industry in Canada",
+            "url": "https://en.wikipedia.org/wiki/Automotive_industry_in_Canada"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-ottawa-safety",
+        "rank": 5,
+        "label": "2 Jan 2027 · World",
+        "beat": "wildcard",
+        "headline": "Ottawa nurse’s death raises questions about hospital safety",
+        "crux": "The man charged in Neeraj Datta’s death had been allowed to live outside hospital under conditions.",
+        "summary": "Neeraj Datta, an Indian nurse, died after a stabbing at the Royal Ottawa Mental Health Centre on December 29. Michael Lavergne faces charges including second-degree murder. The Times of India reported that an Ontario review board had identified a risk to public safety but allowed him to live in the community under conditions. The charges have yet to be proved.",
+        "why": "A review board decides what restrictions a person must follow outside hospital. The hospital separately decides how to manage appointments and protect staff. Knowing the board’s decision alone tells us little about precautions on the day.",
+        "soWhat": "For nurses working alone, the practical question is how quickly a colleague or security officer can reach them during an emergency.",
+        "take": "Focus on the specific safeguards rather than generalising about patients.",
+        "watch": "Look for the hospital’s account of staffing and emergency procedures.",
+        "indiaLink": "Indian nurses considering overseas jobs can ask employers how staff summon urgent help.",
+        "photo": "Ottawa",
+        "terms": [
+          {
+            "term": "Conditional discharge",
+            "meaning": "Release subject to rules set by a board"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Parliament-Ottawa.jpg/960px-Parliament-Ottawa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Ottawa",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ottawa",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Times of India · 2 January",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-nurse-neeraj-dattas-murder-in-canada-accused-michael-lavergne-was-identified-as-a-significant-threat-had-a-long-criminal-history/articleshow/137233134.cms"
+          },
+          {
+            "label": "Wikipedia · Ottawa",
+            "url": "https://en.wikipedia.org/wiki/Ottawa"
+          }
+        ]
+      }
+    ],
+    "markets": {
+      "dashboard": {
+        "id": "2027-01-02-markets-close",
+        "rank": 1,
+        "label": "2 Jan 2027 · Closed · 1 Jan close",
+        "headline": "Oil worries weigh on Indian shares before the weekend",
+        "crux": "Friday’s slight losses came before the latest strikes on Iran.",
+        "summary": "Indian exchanges are closed for Saturday, so Friday’s close is the latest reading: the Nifty ended at 25,275.50 and the Sensex at 82,154.55. Both slipped as rising crude oil prices revived concerns about inflation and trading stayed thin over the holiday period. The fresh US and Israeli strikes on Iran came later.",
+        "why": "India buys much of its oil abroad. A rise in dollar prices hurts more when the rupee weakens too. Businesses that cannot pass on those costs quickly have less money left from each sale.",
+        "soWhat": "For fuel users such as IndiGo, the next fuel bill matters more than the index’s small Friday move.",
+        "take": "Friday’s prices cannot tell us how investors took the weekend news.",
+        "watch": "Compare Brent crude and the rupee when Indian trading resumes.",
+        "terms": [
+          {
+            "term": "Brent",
+            "meaning": "A widely followed international crude oil benchmark"
+          }
+        ],
+        "image": null,
+        "photo": "National Stock Exchange of India",
+        "sources": [
+          {
+            "label": "Reuters · Friday close",
+            "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
+          },
+          {
+            "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+            "label": "Reuters · 31 December close"
+          },
+          {
+            "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+            "label": "NSE · trading calendar"
+          },
+          {
+            "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html",
+            "label": "Business Standard · Friday close"
+          },
+          {
+            "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html",
+            "label": "Business Standard · Thursday close"
+          },
+          {
+            "url": "https://www.nseindia.com/reports/fii-dii",
+            "label": "NSE · institutional activity"
+          },
+          {
+            "url": "https://www.niftyindices.com/reports/historical-data",
+            "label": "Nifty Indices · history"
+          },
+          {
+            "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+            "label": "HSBC · Thursday currency close"
+          },
+          {
+            "url": "https://upstox.com/fii-dii-data/",
+            "label": "Upstox · cash flows"
+          },
+          {
+            "url": "https://compoundingai.in/fii-dii-data/2027-01-01",
+            "label": "CompoundingAI · provisional flows rounded"
+          },
+          {
+            "url": "https://blog.dhan.co/indices/nifty-bank-historical-price/",
+            "label": "Dhan · bank index"
+          },
+          {
+            "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/",
+            "label": "Reuters · Friday rupee close"
+          },
+          {
+            "label": "Reuters via GMA News · renewed strikes",
+            "url": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 25275.5,
+            "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+            "asOf": "2027-01-01"
+          },
+          {
+            "value": 82154.55,
+            "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+            "asOf": "2027-01-01"
+          }
+        ],
+        "asOf": "10:11 IST",
+        "timestamp": "2027-01-02T10:11:13+05:30",
+        "mode": "latest",
+        "session": "closed",
+        "lastSession": "2027-01-01",
+        "calendarUrl": "https://www.nseindia.com/resources/exchange-communication-holidays",
+        "rows": [
+          {
+            "name": "Nifty 50",
+            "level": 25275.5,
+            "previousClose": 25309.9,
+            "d1": -0.14,
+            "source": {
+              "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+              "asOf": "2027-01-01"
+            },
+            "w1": null,
+            "m1": null,
+            "ytd": -0.14
+          },
+          {
+            "name": "Sensex",
+            "level": 82154.55,
+            "previousClose": 82249.19,
+            "d1": -0.12,
+            "source": {
+              "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+              "asOf": "2027-01-01"
+            },
+            "w1": null,
+            "m1": null,
+            "ytd": -0.12
+          },
+          {
+            "name": "Bank Nifty",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "No matching Bank Nifty closing pair for 1 January and 31 December in the available reports.",
+            "source": {
+              "url": "https://blog.dhan.co/indices/nifty-bank-historical-price/",
+              "asOf": "2027-01-01"
+            }
+          },
+          {
+            "name": "Nifty Midcap 150",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "No matching Nifty Midcap 150 closing pair for 1 January and 31 December in the available reports.",
+            "source": {
+              "url": "https://www.niftyindices.com/reports/historical-data",
+              "asOf": "2027-01-01"
+            }
+          },
+          {
+            "name": "Nifty Smallcap 250",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "No matching Nifty Smallcap 250 closing pair for 1 January and 31 December in the available reports.",
+            "source": {
+              "url": "https://www.niftyindices.com/reports/historical-data",
+              "asOf": "2027-01-01"
+            }
+          },
+          {
+            "name": "₹/US$",
+            "level": 93.55,
+            "previousClose": 93.46,
+            "d1": 0.1,
+            "source": {
+              "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/",
+              "asOf": "2027-01-01"
+            }
+          },
+          {
+            "name": "Brent",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "No matching Brent closing pair for 1 January and 31 December in the available reports.",
+            "source": {
+              "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+              "asOf": "2027-01-01"
+            }
+          },
+          {
+            "name": "Gold (₹/10 g)",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "No matching Gold (₹/10 g) closing pair for 1 January and 31 December in the available reports.",
+            "source": {
+              "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+              "asOf": "2027-01-01"
+            }
+          },
+          {
+            "name": "India 10-year G-sec yield",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "No matching India 10-year G-sec yield closing pair for 1 January and 31 December in the available reports.",
+            "source": {
+              "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+              "asOf": "2027-01-01"
+            }
+          },
+          {
+            "name": "India VIX",
+            "level": null,
+            "previousClose": null,
+            "d1": null,
+            "unavailableReason": "No matching India VIX closing pair for 1 January and 31 December in the available reports.",
+            "source": {
+              "url": "https://www.niftyindices.com/reports/historical-data",
+              "asOf": "2027-01-01"
+            }
+          }
+        ],
+        "flows": {
+          "fii": null,
+          "dii": null,
+          "fiiMtd": null,
+          "diiMtd": null,
+          "url": "https://www.nseindia.com/reports/fii-dii",
+          "asOf": "2027-01-01",
+          "unavailableReason": "Only rounded estimates were available for Friday. The NSE table did not show exact cash totals."
+        },
+        "niftyPE": {
+          "now": null,
+          "median5y": null,
+          "url": "https://www.niftyindices.com/reports/historical-data",
+          "asOf": "2027-01-01",
+          "unavailableReason": "No matching Friday earnings multiple and five-year median in the index report."
+        },
+        "dataQualityNotes": [
+          "Nifty 50: unverified historical comparisons are omitted.",
+          "Sensex: unverified historical comparisons are omitted.",
+          "Bank Nifty: No matching Bank Nifty closing pair for 1 January and 31 December in the available reports.",
+          "Nifty Midcap 150: No matching Nifty Midcap 150 closing pair for 1 January and 31 December in the available reports.",
+          "Nifty Smallcap 250: No matching Nifty Smallcap 250 closing pair for 1 January and 31 December in the available reports.",
+          "Brent: No matching Brent closing pair for 1 January and 31 December in the available reports.",
+          "Gold (₹/10 g): No matching Gold (₹/10 g) closing pair for 1 January and 31 December in the available reports.",
+          "India 10-year G-sec yield: No matching India 10-year G-sec yield closing pair for 1 January and 31 December in the available reports.",
+          "India VIX: No matching India VIX closing pair for 1 January and 31 December in the available reports.",
+          "Flows: Only rounded estimates were available for Friday. The NSE table did not show exact cash totals.",
+          "Nifty valuation: No matching Friday earnings multiple and five-year median in the index report."
+        ]
+      },
+      "cards": [
+        {
+          "id": "2027-01-02-markets-autos",
+          "rank": 2,
+          "label": "2 Jan 2027 · Indian Markets",
+          "headline": "Royal Enfield sales help Eicher buck a weak market",
+          "crux": "Eicher Motors and Mahindra gained after December sales reports, even as the broader market slipped.",
+          "summary": "Eicher Motors rose on Friday after Royal Enfield reported a sharp jump in motorcycle sales from a year earlier. Mahindra & Mahindra also gained after its monthly sales update. The moves gave investors a reason to look beyond the slight fall in the main share indices and compare individual vehicle makers.",
+          "why": "Sales reports arrive before full financial results. They give an early picture of how busy factories have been, but a bike shipped to a dealer can still sit in a showroom waiting for a buyer.",
+          "soWhat": "Comparing showroom registrations with factory shipments helps distinguish strong customer demand from dealers building up stock for later.",
+          "take": "I’d look for actual deliveries before projecting another strong month.",
+          "watch": "Check motorcycle registrations and dealer stocks against the next shipment report.",
+          "terms": [
+            {
+              "term": "Shipments",
+              "meaning": "Vehicles sent from factories to dealers"
+            }
+          ],
+          "image": {
+            "url": "https://images.moneycontrol.com/static-mcnews/2025/07/20250707050240_cars-ertiga-maruti-suzuki-automobile.jpg",
+            "credit": "Photo: Moneycontrol",
+            "alt": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in 2027- Moneycontrol.com",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html",
+            "auto": true
+          },
+          "photo": "Royal Enfield (India)",
+          "sources": [
+            {
+              "label": "Moneycontrol · vehicle sales",
+              "url": "https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html"
+            },
+            {
+              "label": "Reuters · market close",
+              "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "id": "2027-01-02-markets-spicejet",
+          "rank": 3,
+          "label": "2 Jan 2027 · Indian Markets",
+          "headline": "SpiceJet delays overdue results again after changing auditors",
+          "crux": "A further delay leaves investors without updated accounts while the airline seeks fresh funding.",
+          "summary": "SpiceJet has pushed back the release of its overdue June quarter results after a change of auditors. The airline now expects to report at the end of January. Reuters reported that scheduled flights were already suspended and that the company was seeking fresh money while facing unpaid salaries and attempts to repossess aircraft.",
+          "why": "An airline can owe money for aircraft even when they are grounded. Without current accounts, investors have less information about how much new funding would settle old bills and how much would pay for flying again.",
+          "soWhat": "For passengers, a proposed restart date and a flight that actually operates are different things. Check travel arrangements directly.",
+          "take": "Cash received matters more here than another proposed funding date.",
+          "watch": "Look for signed accounts and confirmation that scheduled services have resumed.",
+          "terms": [
+            {
+              "term": "Auditors",
+              "meaning": "Independent professionals who examine a company’s accounts"
+            }
+          ],
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/VT-MXX_-_Boeing_737_MAX_8_-_SpiceJet_-_MSN_60184_-_VGHS.jpg/960px-VT-MXX_-_Boeing_737_MAX_8_-_SpiceJet_-_MSN_60184_-_VGHS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "credit": "Photo: Wikimedia Commons",
+            "alt": "SpiceJet",
+            "sourceUrl": "https://en.wikipedia.org/wiki/SpiceJet",
+            "auto": true
+          },
+          "photo": "SpiceJet",
+          "sources": [
+            {
+              "label": "Reuters · results delay",
+              "url": "https://www.reuters.com/world/india/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-2026-12-31/"
+            },
+            {
+              "label": "Wikipedia · SpiceJet",
+              "url": "https://en.wikipedia.org/wiki/SpiceJet"
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "id": "2027-01-02-markets-oswal",
+          "rank": 4,
+          "label": "2 Jan 2027 · Indian Markets",
+          "headline": "Oswal Cables applicants can check allocations before Monday’s planned listing",
+          "crux": "Bidding has ended. Applicants can check their share allocation through the exchanges or the registrar.",
+          "summary": "Oswal Cables has moved beyond the bidding stage of its initial public offering, when a company first offers shares to public investors. Applicants can check their allotment on the exchange websites or through MUFG Intime India, which manages applications. The expected stock exchange debut is Monday, subject to final confirmation.",
+          "why": "When applications exceed the shares available, requesting shares does not guarantee receiving them. Banks initially set money aside for the bid. The final allocation determines how much the applicant actually pays for shares.",
+          "soWhat": "If your bank still shows a blocked amount, compare the allocation record with your bank statement before assuming a debit.",
+          "take": "A crowded order book cannot promise an opening gain.",
+          "watch": "Check the exchange listing notice and any remaining blocked funds.",
+          "terms": [
+            {
+              "term": "Allotment",
+              "meaning": "Shares assigned to an applicant after bidding"
+            }
+          ],
+          "image": null,
+          "photo": "Bombay Stock Exchange",
+          "sources": [
+            {
+              "label": "Financial Express · Oswal Cables timetable",
+              "url": "https://www.financialexpress.com/market/ipo-news/oswal-cables-ipo-allotment-check-status-online-on-bse-nse-and-mufg-intime/4423084/"
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "id": "2027-01-02-markets-flows",
+          "rank": 5,
+          "label": "2 Jan 2027 · Indian Markets",
+          "headline": "SEBI drops extra paperwork for some overseas investors",
+          "crux": "The rule change eases reporting requirements. Friday’s exact foreign and domestic trading totals remain unavailable here.",
+          "summary": "India’s securities regulator SEBI removed an extra reporting requirement for certain foreign investors with immediate effect on Friday. The change also covers some separately managed portfolios and investors who gain exposure through overseas contracts. The exchange figures available here did not establish exact Friday buying and selling totals for foreign and domestic institutions.",
+          "why": "An overseas fund can find it easier to file paperwork and still decide against buying Indian shares. Currency moves, expected earnings and the returns available in other markets all influence where its money goes.",
+          "soWhat": "For widely traded shares such as HDFC Bank, compare actual institutional purchases with price changes before crediting the rule change.",
+          "take": "Less paperwork is a fact. New money needs separate evidence.",
+          "watch": "Check the exchange’s next cash trading report for sustained foreign buying.",
+          "terms": [
+            {
+              "term": "Portfolio",
+              "meaning": "Collection of investments held by a person or fund"
+            }
+          ],
+          "image": {
+            "url": "https://images.moneycontrol.com/static-mcnews/2026/08/20260805041827_SEBI2.jpg",
+            "credit": "Photo: Moneycontrol",
+            "alt": "SEBI removes additional disclosure framework for FPIs, eases compliance requirements- Moneycontrol.com",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/sebi-removes-additional-disclosure-framework-for-fpis-eases-compliance-requirements-14115118.html",
+            "auto": true
+          },
+          "photo": "Securities and Exchange Board of India",
+          "sources": [
+            {
+              "label": "Moneycontrol · SEBI circular",
+              "url": "https://www.moneycontrol.com/news/business/markets/sebi-removes-additional-disclosure-framework-for-fpis-eases-compliance-requirements-14115118.html"
+            },
+            {
+              "label": "NSE · institutional activity",
+              "url": "https://www.nseindia.com/reports/fii-dii"
+            }
+          ],
+          "evidence": []
+        }
+      ]
+    },
+    "investing": [
+      {
+        "id": "2027-01-02-investing-bergepaint",
+        "rank": 1,
+        "label": "2 Jan 2027 · Stock Investing",
+        "symbol": "BERGEPAINT",
+        "slot": "dip",
+        "headline": "Can Berger raise paint prices without losing customers?",
+        "crux": "Costlier ingredients squeeze earnings if households choose cheaper paint instead of paying more.",
+        "summary": "Berger Paints makes coatings for homes and factories. It can sell more paint and still earn less on each tin when ingredients get expensive. Over five years, sales grew 12% a year and profit grew 10% a year on a compounded basis. Return on capital employed averaged 25% over that period.",
+        "why": "Some paint ingredients come from oil. Suppliers can raise costs quickly, but dealers may still have older stock. A higher price on a fresh batch only helps if customers accept it.",
+        "soWhat": "Compare litres sold with money earned per tin to see if higher prices are driving buyers away.",
+        "take": "The real test is repeat demand after a price increase.",
+        "watch": "Check sales volumes and operating profit per rupee next quarter.",
+        "moat": "Brand",
+        "moatWhy": "Homeowners and painters can ask dealers for a familiar finish by name.",
+        "thesis": [
+          "Recognisable decorative paints",
+          "Industrial coatings broaden demand",
+          "A record of profitable growth"
+        ],
+        "breakers": [
+          "Dealers need deeper discounts",
+          "Costs keep rising faster than prices"
+        ],
+        "photo": "Berger Paints",
+        "terms": [
+          {
+            "term": "Compounded",
+            "meaning": "Each year builds on the previous year’s gains"
+          },
+          {
+            "term": "Return on capital employed",
+            "meaning": "Operating profit earned on money invested in the business"
+          }
+        ],
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Berger.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Berger Paints",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Berger_Paints",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-26",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · financial history as of 26 December 2026",
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv"
+          },
+          {
+            "label": "Financial Express · quarterly results",
+            "url": "https://www.financialexpress.com/business/industry-berger-paints-q2-result-profit-rises-5-margins-under-pressure-4377929/"
+          },
+          {
+            "label": "Reuters via Stockopedia · paint sector fall",
+            "url": "https://www.stockopedia.com/share-prices/berger-paints-india-NSI%3ABERGEPAINT/news/indian-paint-stocks-tumble-as-crude-tops-100-bbl-amid-iran-war-019e6a12-fada-7b03-94e5-35302c40ddcb/"
+          },
+          {
+            "label": "Wikipedia · Berger Paints",
+            "url": "https://en.wikipedia.org/wiki/Berger_Paints"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 12,
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 10,
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 25,
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          }
+        ],
+        "whyFell": "Reuters linked an earlier fall in paint shares to rising crude costs. Berger later reported pressure from raw materials. That does not explain every daily move.",
+        "sector": "Consumer Durables",
+        "kind": "non-financial",
+        "price": 423.1,
+        "quoteDate": "2027-01-01",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 49578,
+          "divYield": 0.94,
+          "roce5y": 25,
+          "de": 0.15,
+          "salesCagr5y": 12,
+          "profitCagr5y": 10,
+          "ocfPositiveYears": 5,
+          "profitYoY": 5.34,
+          "promoterHolding": 74.98,
+          "promoterChange": 0,
+          "eps": 10.63,
+          "peMedian5y": 57.2,
+          "avgDailyValue": 37.29,
+          "high52": 565.9,
+          "low52": 391.1,
+          "pe": 39.8
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/BERGEPAINT/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
+            "asOf": "2026-12-24"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 608.04,
+        "buyBelow": 486.43,
+        "verdict": "Buy",
+        "dip": {
+          "fromHigh": -25.2,
+          "fromLow": 8.2,
+          "peers": 15,
+          "sectorFromHigh": -23.7,
+          "fall": "sector-wide"
+        }
+      },
+      {
+        "id": "2027-01-02-investing-gravita",
+        "rank": 2,
+        "label": "2 Jan 2027 · Stock Investing",
+        "symbol": "GRAVITA",
+        "slot": "dip",
+        "headline": "Gravita’s copper expansion changes what each sale earns",
+        "crux": "Copper adds sales quickly, but its lower earnings per rupee make growth harder to judge.",
+        "summary": "Gravita turns discarded materials including lead batteries into reusable metal. It has expanded into copper, where a large invoice can leave a smaller share as profit. Over five years, sales grew 25% a year and profit grew 44% a year on a compounded basis. Return on capital employed averaged 25.8% over that period.",
+        "why": "Metal prices can lift the value of what a recycler sells and what it pays for scrap at the same time. The money left after processing each tonne tells a different story.",
+        "soWhat": "Compare earnings per tonne across metals before treating higher revenue as evidence that the new business is working.",
+        "take": "Lead supply matters as much as the copper expansion.",
+        "watch": "Check lead volumes and copper earnings in the next results.",
+        "moat": "None",
+        "moatWhy": "A broad scrap network helps, but rivals can compete for the same metal.",
+        "thesis": [
+          "Multiple sources of scrap",
+          "Expansion beyond lead",
+          "Profit grew faster than sales historically"
+        ],
+        "breakers": [
+          "Lead supplies remain unreliable",
+          "Copper ties up cash without improving earnings"
+        ],
+        "photo": "Metal recycling",
+        "terms": [
+          {
+            "term": "Compounded",
+            "meaning": "Each year builds on the previous year’s gains"
+          },
+          {
+            "term": "Return on capital employed",
+            "meaning": "Operating profit earned on money invested in the business"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Salvage_demo.jpg/960px-Salvage_demo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Salvage demo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Aluminium_recycling",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-26",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · financial history as of 26 December 2026",
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv"
+          },
+          {
+            "label": "Gravita · earnings call",
+            "url": "https://nsearchives.nseindia.com/corporate/GRAVITA_31102026143700_transcriptFINAL31102026.pdf#page=6"
+          },
+          {
+            "label": "Equitypandit · July results reaction",
+            "url": "https://www.equitypandit.com/gravita-india-shares-drop-7-despite-strong-q1-revenue/"
+          },
+          {
+            "label": "Investing.com · lead supply",
+            "url": "https://www.investing.com/news/company-news/gravita-q2-fy27-slides-38-revenue-growth-masks-lead-segment-weakness-93CH-4978398"
+          },
+          {
+            "label": "Wikipedia · Aluminium recycling",
+            "url": "https://en.wikipedia.org/wiki/Aluminium_recycling"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 25,
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 44,
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 25.8,
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          }
+        ],
+        "whyFell": "Equitypandit linked the July selloff to thinner profits per rupee after the copper purchase. Later results showed difficulty sourcing lead. Neither establishes a fresh Friday trigger.",
+        "sector": "Metals & Mining",
+        "kind": "non-financial",
+        "price": 1350.8,
+        "quoteDate": "2027-01-01",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 10158,
+          "divYield": 0.56,
+          "roce5y": 25.8,
+          "de": 0.33,
+          "salesCagr5y": 25,
+          "profitCagr5y": 44,
+          "ocfPositiveYears": 5,
+          "profitYoY": 6.25,
+          "promoterHolding": 55.88,
+          "promoterChange": 0,
+          "eps": 53.92,
+          "peMedian5y": 30.2,
+          "avgDailyValue": 21.49,
+          "high52": 1876.1,
+          "low52": 1266.9,
+          "pe": 25.05
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
+            "asOf": "2026-12-24"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 1628.38,
+        "buyBelow": 1302.7,
+        "verdict": "Wait",
+        "dip": {
+          "fromHigh": -28,
+          "fromLow": 6.6,
+          "peers": 19,
+          "sectorFromHigh": -31.6,
+          "fall": "sector-wide"
+        }
+      },
+      {
+        "id": "2027-01-02-investing-elgiequip",
+        "rank": 3,
+        "label": "2 Jan 2027 · Stock Investing",
+        "symbol": "ELGIEQUIP",
+        "slot": "pick",
+        "headline": "ELGi’s compressors have to earn their keep after installation",
+        "crux": "A factory buys the machine once but pays for power and maintenance throughout its life.",
+        "summary": "ELGi Equipments makes air compressors. These machines squeeze air into a smaller space so factories can use it to power tools and run production lines. Over five years, sales grew 15% a year and profit grew 32% a year on a compounded basis. Return on capital employed averaged 21.8% over that period.",
+        "why": "When a compressor breaks down, several tools can stop together. A factory choosing between machines therefore has good reason to compare repair times and electricity bills alongside the initial purchase price.",
+        "soWhat": "For shareholders, rising service income would make earnings less dependent on factories deciding to expand in any particular quarter.",
+        "take": "I’d look for service growth before assuming customers stay loyal.",
+        "watch": "Compare compressor earnings with sales growth in the next results.",
+        "moat": "Switching cost",
+        "moatWhy": "Changing equipment can require staff training and a new stock of spare parts.",
+        "thesis": [
+          "Machines need regular servicing",
+          "Customers value reliable repairs",
+          "Profit growth has outpaced sales"
+        ],
+        "breakers": [
+          "Factories put off equipment purchases",
+          "Repair costs eat into earnings"
+        ],
+        "photo": "ELGi Equipments",
+        "terms": [
+          {
+            "term": "Compounded",
+            "meaning": "Each year builds on the previous year’s gains"
+          },
+          {
+            "term": "Return on capital employed",
+            "meaning": "Operating profit earned on money invested in the business"
+          }
+        ],
+        "image": null,
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-26",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · financial history as of 26 December 2026",
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv"
+          },
+          {
+            "label": "ELGi · financial results",
+            "url": "https://www.elgi.com/in/wp-content/uploads/2026/11/Q2-Financial-Year-2026-2027-Consolidated-Results.pdf#page=6"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 15,
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 32,
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 21.8,
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          }
+        ],
+        "sector": "Capital Goods",
+        "kind": "non-financial",
+        "price": 530.3,
+        "quoteDate": "2027-01-01",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 17010,
+          "divYield": 0.5,
+          "roce5y": 21.8,
+          "de": 0.2,
+          "salesCagr5y": 15,
+          "profitCagr5y": 32,
+          "ocfPositiveYears": 5,
+          "profitYoY": 5.79,
+          "promoterHolding": 31.19,
+          "promoterChange": 0,
+          "eps": 14.95,
+          "peMedian5y": 48.6,
+          "avgDailyValue": 12.52,
+          "high52": 653.4,
+          "low52": 408.25,
+          "pe": 35.47
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
+            "asOf": "2026-12-24"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 726.57,
+        "buyBelow": 581.26,
+        "verdict": "Buy",
+        "score": 0.711
+      },
+      {
+        "id": "2027-01-02-investing-bse",
+        "rank": 4,
+        "label": "2 Jan 2027 · Stock Investing",
+        "symbol": "BSE",
+        "slot": "pick",
+        "headline": "BSE needs traders to keep coming back",
+        "crux": "More trading attracts buyers and sellers, but exchange income also depends on what the rules allow.",
+        "summary": "BSE runs a marketplace where investors trade shares and contracts linked to future market moves. It collects fees when customers trade, so activity matters even when share prices fall. Over five years, sales grew 52% a year and profit grew 69% a year on a compounded basis. Return on capital employed averaged 31.4% over that period.",
+        "why": "A trader wants to find someone on the other side quickly. When many people trade the same contract, the gap between buying and selling prices can narrow. That attracts more traders.",
+        "soWhat": "A rule limiting popular contracts can reduce fee income even if the exchange keeps winning customers from rivals.",
+        "take": "I’d separate gains in market share from a temporary trading rush.",
+        "watch": "Check trading fees and active contracts in the next quarterly report.",
+        "moat": "Network effect",
+        "moatWhy": "More buyers and sellers make it easier for others to trade.",
+        "thesis": [
+          "More participants can improve prices",
+          "Listing services add another income source",
+          "Profits have grown faster than revenue"
+        ],
+        "breakers": [
+          "Trading rules reduce activity",
+          "Orders move to a competing exchange"
+        ],
+        "photo": "BSE Limited",
+        "terms": [
+          {
+            "term": "Compounded",
+            "meaning": "Each year builds on the previous year’s gains"
+          },
+          {
+            "term": "Return on capital employed",
+            "meaning": "Operating profit earned on money invested in the business"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/BSE_building_at_Dalal_Street.JPG/960px-BSE_building_at_Dalal_Street.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "BSE building at Dalal Street",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bombay_Stock_Exchange",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-26",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · financial history as of 26 December 2026",
+            "url": "https://www.screener.in/company/BSE/consolidated/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv"
+          },
+          {
+            "label": "BSE · earnings call",
+            "url": "https://nsearchives.nseindia.com/corporate/BSE1_11112026122425_NSeintimation11112026.pdf#page=16"
+          },
+          {
+            "label": "Wikipedia · Bombay Stock Exchange",
+            "url": "https://en.wikipedia.org/wiki/Bombay_Stock_Exchange"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 52,
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 69,
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 31.4,
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          }
+        ],
+        "sector": "Financial Services",
+        "kind": "non-financial",
+        "price": 4170,
+        "quoteDate": "2027-01-01",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 173392,
+          "divYield": 0.24,
+          "roce5y": 31.4,
+          "de": 0,
+          "salesCagr5y": 52,
+          "profitCagr5y": 69,
+          "ocfPositiveYears": 4,
+          "profitYoY": 45.06,
+          "promoterHolding": 0,
+          "promoterChange": 0,
+          "pledge": 0,
+          "eps": 75.63,
+          "peMedian5y": 59.8,
+          "avgDailyValue": 1670.78,
+          "high52": 4446.8,
+          "low52": 2377.4,
+          "pe": 55.14
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "pledge": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/BSE/consolidated/",
+            "asOf": "2026-12-26"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
+            "asOf": "2026-12-24"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": true,
+          "liquidity": true
+        },
+        "fairValue": 4522.67,
+        "buyBelow": 3618.14,
+        "verdict": "Wait",
+        "score": 0.667
+      },
+      {
+        "id": "2027-01-02-investing-msumi",
+        "rank": 5,
+        "label": "2 Jan 2027 · Stock Investing",
+        "symbol": "MSUMI",
+        "slot": "pick",
+        "headline": "Motherson’s wiring sales grew faster than its profits",
+        "crux": "More electronics can mean more wiring per car, but new production lines must earn their costs.",
+        "summary": "Motherson Sumi Wiring India supplies carmakers with bundles of wires and connectors. These carry power and signals between parts such as lights, sensors and dashboard controls. Over five years, sales grew 24% a year and profit grew 10% a year on a compounded basis. Return on capital employed averaged 52.4% over that period.",
+        "why": "Each bundle has to fit a particular vehicle design. A supplier can spend money on tools and training before a model reaches showrooms. Slow orders then spread those costs over fewer cars.",
+        "soWhat": "If new factories fill up, profit can catch up with sales even without a sharp rise in vehicle demand.",
+        "take": "The gap between sales and profit growth deserves attention.",
+        "watch": "Compare operating costs with sales as new vehicle programmes ramp up.",
+        "moat": "Switching cost",
+        "moatWhy": "Changing a wiring supplier requires testing the replacement against the vehicle design.",
+        "thesis": [
+          "Vehicle designs require close collaboration",
+          "More electronics can raise wiring demand",
+          "Strong historical returns on capital"
+        ],
+        "breakers": [
+          "Carmakers delay launches",
+          "New lines stay underused"
+        ],
+        "photo": "Wire harness",
+        "terms": [
+          {
+            "term": "Compounded",
+            "meaning": "Each year builds on the previous year’s gains"
+          },
+          {
+            "term": "Return on capital employed",
+            "meaning": "Operating profit earned on money invested in the business"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cable_lacing_installation.jpg/960px-Cable_lacing_installation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Cable harness",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cable_harness",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Screener.in company pages, 2026-12-26",
+            "url": "https://www.screener.in/"
+          },
+          {
+            "label": "NSE Nifty 500 constituents",
+            "url": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
+          },
+          {
+            "label": "Screener · financial history as of 26 December 2026",
+            "url": "https://www.screener.in/company/MSUMI/"
+          },
+          {
+            "label": "NSE bhavcopy (10-session average traded value)",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE bhavcopy, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip"
+          },
+          {
+            "label": "NSE adjusted 52-week high/low, 2027-01-01",
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv"
+          },
+          {
+            "label": "Motherson · results",
+            "url": "https://nsearchives.nseindia.in/corporate/MSWIL_30102026165422_PressRelease.pdf#page=2"
+          },
+          {
+            "label": "Wikipedia · Cable harness",
+            "url": "https://en.wikipedia.org/wiki/Cable_harness"
+          }
+        ],
+        "evidence": [
+          {
+            "value": 24,
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 10,
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          {
+            "value": 52.4,
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          }
+        ],
+        "sector": "Automobile and Auto Components",
+        "kind": "non-financial",
+        "price": 38.61,
+        "quoteDate": "2027-01-01",
+        "dataDate": "2026-09-30",
+        "metrics": {
+          "marketCap": 27913,
+          "divYield": 1.38,
+          "roce5y": 52.4,
+          "de": 0.14,
+          "salesCagr5y": 24,
+          "profitCagr5y": 10,
+          "ocfPositiveYears": 5,
+          "profitYoY": 35.15,
+          "promoterHolding": 61.72,
+          "promoterChange": 0,
+          "eps": 1.03,
+          "peMedian5y": 49.2,
+          "avgDailyValue": 38.91,
+          "high52": 53.59,
+          "low52": 32.7,
+          "pe": 37.49
+        },
+        "metricSources": {
+          "marketCap": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "divYield": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "roce5y": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "de": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "salesCagr5y": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "profitCagr5y": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "ocfPositiveYears": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "profitYoY": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "promoterHolding": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "promoterChange": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "eps": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "peMedian5y": {
+            "url": "https://www.screener.in/company/MSUMI/",
+            "asOf": "2026-12-26"
+          },
+          "avgDailyValue": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
+            "asOf": "2026-12-24"
+          },
+          "pe": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "price": {
+            "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20270101_F_0000.csv.zip",
+            "asOf": "2027-01-01"
+          },
+          "high52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          },
+          "low52": {
+            "url": "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_01012027.csv",
+            "asOf": "2027-01-01"
+          }
+        },
+        "screen": {
+          "roce": true,
+          "debt": true,
+          "sales": true,
+          "profit": true,
+          "cash": true,
+          "valuation": true,
+          "pledge": null,
+          "liquidity": true
+        },
+        "fairValue": 50.68,
+        "buyBelow": 40.54,
+        "verdict": "Buy",
+        "score": 0.622
+      }
+    ],
+    "tech": [
+      {
+        "id": "2027-01-02-tech-dnsys",
+        "rank": 1,
+        "label": "2 Jan 2027 · AI & Tech",
+        "beat": "launch",
+        "headline": "A runner puts powered knee supports through a 5K",
+        "crux": "TechRadar’s tester found the Dnsys Z1 kept up through turns and pace changes. A single run cannot establish injury protection.",
+        "summary": "TechRadar’s Paul Hatton tried running five kilometres wearing the Dnsys Z1, a powered frame that helps move the knees. He switched from Eco to Boost early in the run and used Boost+ as his leg tired. He reported that the motors followed his movements through corners and changes of speed. Dnsys already offers the device for sale.",
+        "why": "Walking in a straight line gives a motor a predictable rhythm. A runner slowing for traffic or turning a corner changes that rhythm quickly. Assistance that arrives late might get in the way instead of helping.",
+        "soWhat": "If you compare powered supports, ask how they handle a sudden stop as well as how much force they deliver.",
+        "take": "A comfortable run is useful feedback, but it cannot prove injury prevention.",
+        "watch": "Look for independent comparisons of effort at the same running speed.",
+        "photo": "Powered exoskeleton",
+        "tryThis": "Compare the reviewer’s observations with the manufacturer’s claims. Mark which ones would need a controlled trial.",
+        "terms": [
+          {
+            "term": "Exoskeleton",
+            "meaning": "Wearable frame that supports movement from outside the body"
+          }
+        ],
+        "image": {
+          "url": "https://cdn.mos.cms.futurecdn.net/SzT42WPVFcMABUV5z38afD-2560-80.jpg",
+          "credit": "Photo: TechRadar",
+          "alt": "DNSYS Z1",
+          "sourceUrl": "https://global.techradar.com/sv-se/health-fitness/jag-sprang-5-km-med-superkrafter-i-knana-tack-vare-det-har-iron-man-liknande-exoskelettet-fran-dnsys",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "TechRadar · Paul Hatton’s running test",
+            "url": "https://global.techradar.com/sv-se/health-fitness/jag-sprang-5-km-med-superkrafter-i-knana-tack-vare-det-har-iron-man-liknande-exoskelettet-fran-dnsys"
+          },
+          {
+            "label": "Dnsys · Z1 specifications",
+            "url": "https://dnsys.ai/pages/dnsys-z1-exoskeleton"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-tech-ny",
+        "rank": 2,
+        "label": "2 Jan 2027 · AI & Tech",
+        "beat": "policy",
+        "headline": "New York starts a reporting clock for serious AI incidents",
+        "crux": "Covered developers now have 72 hours to report critical safety incidents under New York’s new law.",
+        "summary": "New York’s AI safety law took effect on January 1. Developers of advanced models covered by the law must report critical safety incidents to the state within 72 hours. They must also publish reports explaining their safety practices when they release a new model or make substantial changes to an existing one.",
+        "why": "A chatbot giving a wrong answer falls well short of the threshold. The law addresses extreme cases, including a developer losing control of a model in a way that causes injury or death.",
+        "soWhat": "An Indian business comparing AI suppliers can use those public reports to ask what changed before accepting a software upgrade.",
+        "take": "The most useful reports will explain which tests failed.",
+        "watch": "Compare the next major model release with its published safety report.",
+        "photo": "New York State Capitol",
+        "tryThis": "Ask an AI supplier for the safety report covering the exact version you use.",
+        "terms": [
+          {
+            "term": "Model",
+            "meaning": "Software trained to recognise patterns and generate responses"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/NYSCapitolPanorama.jpg/960px-NYSCapitolPanorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "New York State Capitol",
+          "sourceUrl": "https://en.wikipedia.org/wiki/New_York_State_Capitol",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Reuters · 1 January",
+            "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+          },
+          {
+            "label": "Wikipedia · New York State Capitol",
+            "url": "https://en.wikipedia.org/wiki/New_York_State_Capitol"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-tech-upi",
+        "rank": 3,
+        "label": "2 Jan 2027 · AI & Tech",
+        "beat": "india",
+        "headline": "December UPI payments beat October’s festive record",
+        "crux": "India recorded 25.85 billion UPI payments in December, up from 24.72 billion in November.",
+        "summary": "UPI lets people move money between bank accounts using a phone. In December, Indians made 25.85 billion payments worth ₹32.4 lakh crore through the service. November saw 24.72 billion payments worth ₹31.13 lakh crore. The new count also beat October’s record of 25.47 billion transactions, according to figures reported on January 1.",
+        "why": "December had an extra day compared with November. Year-end shopping also helped, according to industry executives. To judge how quickly habits are changing, it helps to compare daily payment counts and the same month last year.",
+        "soWhat": "A shop owner can compare payment counts with total receipts to see if customers are making smaller, more frequent purchases.",
+        "take": "More payments alone tell us little about household spending power.",
+        "watch": "Compare January’s daily payment count with December’s and last January’s.",
+        "photo": "Unified Payments Interface",
+        "tryThis": "Check your monthly UPI total alongside the number of payments in your banking app.",
+        "terms": [
+          {
+            "term": "UPI",
+            "meaning": "India’s system for instant bank transfers"
+          }
+        ],
+        "image": {
+          "url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-46310,resizemode-75,msid-137217109/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec.jpg",
+          "credit": "Photo: The Economic Times",
+          "alt": "UPI breaks October’s festive record as December transactions hit Rs 32.4 lakh crore",
+          "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Economic Times · December payment figures",
+            "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-tech-oracle",
+        "rank": 4,
+        "label": "2 Jan 2027 · AI & Tech",
+        "beat": "deal",
+        "headline": "Oracle’s chip financing points to a new role for suppliers",
+        "crux": "A report links Broadcom to an Oracle loan for OpenAI chips. The public filings leave the other parties unnamed.",
+        "summary": "Reuters reported on December 30 that The Information had linked Broadcom to a loan of up to $15.7 billion for Oracle to purchase chips for OpenAI. Oracle and Broadcom separately disclosed financing of that size without naming their counterparties. Reuters could not independently confirm the link. The reported plan would let Oracle rent the chips back to OpenAI.",
+        "why": "A supplier that lends money to a buyer can help sell expensive equipment sooner. It also takes on a second risk: the customer has to keep earning enough to repay the loan.",
+        "soWhat": "For anyone tracking AI spending, a supplier’s rising sales may come with more money tied up in customer loans.",
+        "take": "I’d wait for names before treating these disclosures as one deal.",
+        "watch": "Look for named borrowers and repayment dates in the next filings.",
+        "photo": "Oracle Corporation",
+        "tryThis": "Read the financing notes alongside chip sales in a supplier’s annual report.",
+        "terms": [
+          {
+            "term": "Counterparty",
+            "meaning": "The other person or company in an agreement"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/960px-Oracle_Campus_in_Austin_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Oracle Corporation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Reuters · 30 December",
+            "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+          },
+          {
+            "label": "Wikipedia · Oracle Corporation",
+            "url": "https://en.wikipedia.org/wiki/Oracle_Corporation"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-tech-ultimea",
+        "rank": 5,
+        "label": "2 Jan 2027 · AI & Tech",
+        "beat": "launch",
+        "headline": "Ultimea previews surround sound without a separate receiver",
+        "crux": "A new speaker system promises eight bass drivers, but that needn’t mean eight independently controlled sound channels.",
+        "summary": "Ultimea has announced the Sphere X Pro and Pro Max home cinema systems ahead of the CES technology show. Both use a main speaker unit and separate surround speakers. The larger version can fit eight bass drivers into four boxes. TechRadar’s January 1 preview found it unclear how many separate bass signals the system actually handles.",
+        "why": "A driver is the part of a speaker that moves air. A channel carries a separate sound signal. Several drivers can play the same signal, so counting parts tells you little about how precisely the system places sounds.",
+        "soWhat": "Before paying for extra speakers, check where they would fit and how many you can adjust separately in your room.",
+        "take": "A listening test matters more than a long string of digits.",
+        "watch": "Look for independent channel tests and confirmed Indian retail availability.",
+        "photo": "Surround sound",
+        "tryThis": "Play a familiar film scene from two seats and compare how clearly you hear dialogue.",
+        "terms": [
+          {
+            "term": "Receiver",
+            "meaning": "Box that routes sound to different speakers"
+          }
+        ],
+        "image": {
+          "url": "https://cdn.mos.cms.futurecdn.net/HW4Q4cDi6VqAuaC6LjHvie-2048-80.jpg",
+          "credit": "Photo: TechRadar",
+          "alt": "Promotional image of the Ultimea Sphere X Pro against a dramatic sky",
+          "sourceUrl": "https://www.techradar.com/televisions/home-theater/this-beast-of-a-wireless-dolby-atmos-home-theater-system-can-deliver-15-8-8-channel-sound-through-a-modular-speaker-setup-with-no-av-receiver-to-be-found",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "TechRadar · 1 January",
+            "url": "https://www.techradar.com/televisions/home-theater/this-beast-of-a-wireless-dolby-atmos-home-theater-system-can-deliver-15-8-8-channel-sound-through-a-modular-speaker-setup-with-no-av-receiver-to-be-found"
+          },
+          {
+            "label": "ecoustics · product preview",
+            "url": "https://www.ecoustics.com/products/ultimea-sphere-x-pro-max-ces-2027/"
+          }
+        ]
+      }
+    ],
+    "psychology": [
+      {
+        "id": "2027-01-02-psychology-walk",
+        "rank": 1,
+        "label": "2 Jan 2027 · Psychology",
+        "headline": "Take a walk to find options, then sit to choose",
+        "concept": "Walking and open-ended idea generation",
+        "study": {
+          "authors": "Marily Oppezzo and Daniel Schwartz",
+          "year": 2014,
+          "published": "2014-04-21",
+          "sample": 48,
+          "era": "classic"
+        },
+        "summary": "You leave your desk because you cannot think of a name for a project. Halfway down the lane, several names come to mind. Would the same walk help you find the one correct answer to a puzzle?",
+        "belief": "If movement clears the head, it should improve every kind of thinking equally.",
+        "experiment": "In the first experiment, 48 adults tried two kinds of problems while seated and then on a treadmill. One asked for unusual uses for everyday objects. The other gave three words and asked for a single word that connected them all.",
+        "finding": "While walking, 81% improved on unusual uses. Only 23% improved on the task with one correct answer. Those percentages count people who improved, not the size of their improvement.",
+        "why": "An unusual use rewards following a loose connection. A word puzzle rewards ruling out tempting but wrong answers. Movement might help thoughts wander further without helping you filter them. The study did not establish the exact cause.",
+        "examples": [
+          "Walk around your Mumbai office block naming possible campaign hooks.",
+          "Sit down with the brief to check which hook actually fits the client’s budget."
+        ],
+        "soWhat": "You can give different parts of the same workday different settings.",
+        "useThisWeek": "Pick an ordinary object and compare ideas from four minutes seated with four minutes walking safely.",
+        "limits": "Everyone sat first in this experiment. Later experiments varied the order, but office decisions are more complicated than word games.",
+        "take": "Use the walk for possibilities, not the final verdict.",
+        "photo": "Walking",
+        "terms": [],
+        "image": null,
+        "sources": [
+          {
+            "label": "Oppezzo and Schwartz · experiment one",
+            "url": "https://www.apa.org/pubs/journals/releases/xlm-a0036577.pdf?trk=public_post_comment-text#page=1"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-psychology-eyes",
+        "rank": 2,
+        "label": "2 Jan 2027 · Psychology",
+        "headline": "Who pays for tea when nobody is watching?",
+        "concept": "Signs of observation and shared payments",
+        "study": {
+          "authors": "Melissa Bateson, Daniel Nettle and Gilbert Roberts",
+          "year": 2006,
+          "published": "2006-06-27",
+          "sample": 48,
+          "era": "classic"
+        },
+        "summary": "An office has a jar beside the tea supplies. Everyone knows what a cup costs, but nobody collects the money. Could a tiny change to the price list affect what ends up in the jar?",
+        "belief": "People who know the rules will pay the same amount regardless of the picture above them.",
+        "experiment": "Researchers used a Newcastle University drinks area shared by 48 people. For ten weeks, pictures of eyes alternated with flowers above the same price list. The team weighed up contributions against milk consumption so that a busy tea week would not automatically look more generous.",
+        "finding": "During weeks with eyes, the jar collected 2.76 times as much money per litre of milk as during weeks with flowers. The team did not track individual payments.",
+        "why": "Real observers can affect how others see us. A picture of eyes might briefly bring that concern to mind even when nobody is actually there. Another possibility is that the unusual image simply drew attention to the notice.",
+        "examples": [
+          "An office canteen puts its payment reminder beside the tea flask.",
+          "A housing society places a shared cleaning fund notice at the clubhouse exit."
+        ],
+        "soWhat": "A change in group payments tells you very little about which people changed their habits.",
+        "useThisWeek": "Try moving a shared expense reminder closer to the moment people use the service.",
+        "limits": "One department, ten weekly totals and an indirect measure of drinks make the exact size hard to generalise.",
+        "take": "The setting can matter even when the rule stays fixed.",
+        "photo": "Newcastle University",
+        "terms": [],
+        "image": null,
+        "sources": [
+          {
+            "label": "Bateson and colleagues · Biology Letters",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1686213/"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-psychology-music",
+        "rank": 3,
+        "label": "2 Jan 2027 · Psychology",
+        "headline": "Can a shop’s soundtrack change what goes into your basket?",
+        "concept": "Matching background music to a product’s origin",
+        "study": {
+          "authors": "Adrian North, David Hargreaves and Jennifer McKendrick",
+          "year": 1997,
+          "published": "1997-11-13",
+          "sample": 44,
+          "era": "classic"
+        },
+        "summary": "You walk into a shop with no strong preference between two similar products. Later you explain your choice by the label or the price. How much do you remember about what was playing in the background?",
+        "belief": "If music had a hand in my decision, I would probably remember noticing it.",
+        "experiment": "Researchers paired French and German wines with similar prices and sweetness on supermarket shelves. They alternated French and German music across days for two weeks and swapped shelf positions halfway through. They counted bottles sold and persuaded 44 shoppers to answer questions.",
+        "finding": "French music days saw 40 French bottles and 8 German ones sold. With German music, the count was 12 French and 22 German. Only 6 of the 44 respondents said music influenced them.",
+        "why": "A familiar tune may bring a country to mind. A matching label then feels easier to recognise among similar options. The sales pattern fits that explanation, though the researchers could not see what each shopper was thinking.",
+        "examples": [
+          "A Goa café plays Konkani songs beside a display of local sweets.",
+          "An Onam playlist plays near a supermarket’s Kerala snack counter in Pune."
+        ],
+        "soWhat": "The explanation someone gives after shopping may miss a detail that shaped their choice.",
+        "useThisWeek": "Next time you shop, name your preferred option before entering and compare it with your receipt.",
+        "limits": "The survey covered only some buyers. Different shoppers visited on different days, and bottles are not individual people.",
+        "take": "Sometimes the backdrop belongs in the buying story.",
+        "photo": "Supermarket",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Stop%26Shop.jpg/960px-Stop%26Shop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Supermarket",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Supermarket",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "North and colleagues · Nature",
+            "url": "https://bpb-us-e1.wpmucdn.com/you.stonybrook.edu/dist/c/4884/files/2020/11/pdfward97.pdf#page=2"
+          },
+          {
+            "label": "Wikipedia · Supermarket",
+            "url": "https://en.wikipedia.org/wiki/Supermarket"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-psychology-resolution",
+        "rank": 4,
+        "label": "2 Jan 2027 · Psychology",
+        "headline": "Does better wording keep a January promise alive?",
+        "concept": "One-off goal advice and yearlong follow-through",
+        "study": {
+          "authors": "Martin Oscarsson, Alexander Rozental, Gerhard Andersson and Per Carlbring",
+          "year": 2026,
+          "published": "2026-12-28",
+          "sample": 629,
+          "era": "recent"
+        },
+        "summary": "You have written down a resolution, chosen a deadline and told a friend. By March you keep missing it. Does that mean you chose the wrong planning method back in January?",
+        "belief": "A single good planning exercise should make it easier to stick with the goal all year.",
+        "experiment": "Researchers randomly assigned 629 adults in Sweden to four groups. One received no extra advice. Others got a prompt about enlisting support, dividing a goal into smaller steps or spelling out a realistic, measurable target with a deadline. The team collected monthly reports for a year.",
+        "finding": "Across 5,110 reports from 527 people, follow-through declined over time. No prompt clearly outperformed the others or the comparison group across the year. Only 453 people supplied a final reading.",
+        "why": "A prompt can change what you write today. It cannot rearrange your commute when office hours change in June. That gap between designing a goal and repeatedly making room for it is one plausible explanation for the fading effort.",
+        "examples": [
+          "A Bengaluru commuter misses swimming when the evening bus changes.",
+          "A student revises a reading target during the university exam season."
+        ],
+        "soWhat": "Missing a week may be a reason to check your routine rather than rewrite the promise.",
+        "useThisWeek": "Put a short review in your calendar and ask what got in the way last week.",
+        "limits": "The study tested brief advice, not ongoing coaching. People reported their own progress and some stopped responding.",
+        "take": "A good January plan still needs room in July.",
+        "photo": "New Year's resolution",
+        "terms": [],
+        "image": null,
+        "sources": [
+          {
+            "label": "Oscarsson and colleagues · PLOS One",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0356164"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-psychology-greyscale",
+        "rank": 5,
+        "label": "2 Jan 2027 · Psychology",
+        "headline": "What happens when your phone loses its colour?",
+        "concept": "Screen colour and everyday phone use",
+        "study": {
+          "authors": "James Hagerty and colleagues",
+          "year": 2026,
+          "published": "2026-07-06",
+          "sample": 51,
+          "era": "recent"
+        },
+        "summary": "You unlock your phone to answer a message. The bright thumbnail underneath catches your eye and suddenly you are scrolling. Would the same invitation feel as tempting if everything on the screen looked grey?",
+        "belief": "Without blocking apps or setting a timer, a cosmetic change seems unlikely to affect daily use.",
+        "experiment": "First-year medical students tried a week with a normal colour display and a week with shades of grey. The starting setting alternated by enrolment order. Students recorded daily totals from their phones and answered questions at the end of each week.",
+        "finding": "Among 51 students who finished, daily use averaged 28 minutes less with grey screens. The pattern held whichever setting came first. Some students also reported difficulty doing particular tasks.",
+        "why": "Colour helps tell us where to look. Removing it may reduce the pull of a thumbnail or notification. It can also make useful tasks awkward, so the shorter screen time might reflect frustration as well as fewer distractions.",
+        "examples": [
+          "A Mumbai commuter finds short videos less inviting on the local train.",
+          "A designer checking a Diwali poster has to turn colour back on."
+        ],
+        "soWhat": "Less time on a device is useful only if the time saved comes from activities you wanted to cut.",
+        "useThisWeek": "Try grey mode during an evening and compare your entertainment app minutes with a similar evening.",
+        "limits": "This small trial lasted two weeks. It cannot tell us how long the change lasts or establish better sleep.",
+        "take": "Count the scrolling you avoided, not just the minutes.",
+        "photo": "Grayscale",
+        "terms": [],
+        "image": null,
+        "sources": [
+          {
+            "label": "Hagerty and colleagues · Frontiers in Digital Health",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42518736/"
+          }
+        ]
+      }
+    ],
+    "marketing": [
+      {
+        "id": "2027-01-02-marketing-plans",
+        "rank": 1,
+        "label": "India · 2 Jan 2027",
+        "region": "India",
+        "brand": "Medusa Beverages",
+        "agency": "Not disclosed",
+        "objective": "Connect the brand with occasions for friends to meet.",
+        "insight": "Making a plan feels easier than keeping a yearlong promise.",
+        "channels": "India · Instagram film",
+        "results": "No results published yet",
+        "headline": "Medusa swaps New Year resolutions for plans with friends",
+        "crux": "A beer brand built its January message around the gap between ambitious promises and the plans people actually make.",
+        "summary": "In its Indian New Year 2027 film, Medusa starts with a ritual most people recognise: promising to get fitter or eat earlier. It then turns to friends spending time together. Its Instagram message asks adults to make more plans with each other instead of adding another resolution to the list.",
+        "why": "January advertising often asks people to give something up. A brand associated with gatherings has a reason to question that script. Suggesting a meeting also gives friends a natural reason to share the film privately.",
+        "soWhat": "Try replacing a vague seasonal greeting with a specific invitation that makes sense in a group chat.",
+        "take": "The invitation is easier to pass along than a slogan.",
+        "watch": "Compare private shares with regular posts over the same period.",
+        "photo": "New Year's Day",
+        "terms": [],
+        "image": {
+          "url": "https://erp.adgully.com/artical_image/0554bdb3f8a2af221228b9a63f476768.jpeg",
+          "credit": "Photo: Adgully",
+          "alt": "Medusa turns New Year resolutions on their head with ‘Make More Plans, Not Resolutions’",
+          "sourceUrl": "https://www.adgully.com/post/25604/medusa-turns-new-year-resolutions-on-their-head-with-make-more-plans-not-resolutions",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Adgully · New Year campaign",
+            "url": "https://www.adgully.com/post/25604/medusa-turns-new-year-resolutions-on-their-head-with-make-more-plans-not-resolutions"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-marketing-pujo",
+        "rank": 2,
+        "label": "India · 2 Jan 2027",
+        "region": "India",
+        "brand": "Birla Opus Paints",
+        "agency": "Leo India",
+        "objective": "Link colour with returning home for Durga Puja.",
+        "insight": "Small family rituals can make a place feel familiar again.",
+        "channels": "Bengal · festival film produced by SVF Entertainment",
+        "results": "No results published yet",
+        "headline": "Birla Opus shows a homecoming through small Pujo rituals",
+        "crux": "A reluctant visitor finds her way back into family life through sweets, games and floor art.",
+        "summary": "In Birla Opus Paints’ Durga Puja 2026 film, a young woman returns to India after a long absence. She initially holds back. Then she joins in making alpona, the decorative patterns drawn on floors, shares homemade sweets and plays with cousins. By the end she is already looking forward to coming back.",
+        "why": "A familiar festival image tells viewers when the story happens. A particular activity tells them whose home they are in. Drawing a pattern by hand also gives a paint brand a natural connection to colour.",
+        "soWhat": "Ask a local team which activity draws a returning family member into the room. Build the scene around that answer.",
+        "take": "The floor drawing does more work than a festive backdrop.",
+        "watch": "Test unaided brand recall among viewers who remember the drawing.",
+        "photo": "Durga Puja",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg/960px-%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Durga Puja",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "exchange4media · Durga Puja 2026",
+            "url": "https://www.exchange4media.com/festive-season-news/durga-puja-2026-how-brands-tap-into-stories-behind-the-celebrations-159239.html"
+          },
+          {
+            "label": "Wikipedia · Durga Puja",
+            "url": "https://en.wikipedia.org/wiki/Durga_Puja"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-marketing-foxtale",
+        "rank": 3,
+        "label": "India · 2 Jan 2027",
+        "region": "India",
+        "brand": "Foxtale",
+        "agency": "Not disclosed",
+        "objective": "Introduce a brightening serum through a celebrity’s product choice.",
+        "insight": "Refusing several offers makes the eventual choice stand out.",
+        "channels": "India · campaign film and Instagram",
+        "results": "No results published yet",
+        "headline": "Foxtale makes Sonali Bendre say no before saying yes",
+        "crux": "A sequence of refusals creates a question the serum reveal answers.",
+        "summary": "In February 2026, Foxtale introduced Sonali Bendre as the face of its Eternal Glow campaign. In a white clinical setting, she turns down a succession of cosmetic procedures. Only then does the film introduce the brand’s Gluta-Vit C serum. Bendre also shared the campaign on Instagram with her own audience.",
+        "why": "Viewers usually know a celebrity in an advert will endorse something. Starting with refusals delays the predictable part and gives viewers a question to answer. It also makes selectiveness part of the celebrity’s role.",
+        "soWhat": "For a product demonstration, show the buyer’s selection criteria before revealing which option they choose and why.",
+        "take": "A celebrity’s preference tells us nothing about comparative medical effectiveness.",
+        "watch": "Test product recall separately from recognition of the lead actor.",
+        "photo": "Sonali Bendre",
+        "terms": [],
+        "image": {
+          "url": "https://etimg.etb2bimg.com/thumb/msid-128841955,imgsize-81120,width-1200,height=627,overlay-etbrandequity,resizemode-75/research/advertising/foxtale-onboards-sonali-bendre-as-the-face-of-eternal-glow-in-its-latest-campaign-film.jpg",
+          "credit": "Photo: ET BrandEquity",
+          "alt": "Foxtale onboards Sonali Bendre as the face of ‘eternal glow’ in its latest campaign film",
+          "sourceUrl": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/foxtale-onboards-sonali-bendre-as-the-face-of-eternal-glow-in-its-latest-campaign-film/128841955",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "ET BrandEquity · February 2026",
+            "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/foxtale-onboards-sonali-bendre-as-the-face-of-eternal-glow-in-its-latest-campaign-film/128841955"
+          },
+          {
+            "label": "Adgully · film",
+            "url": "https://www.adgully.com/post/12697/foxtale-ropes-in-sonali-bendre-for-eternal-glow-campaign-film"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-marketing-bears",
+        "rank": 4,
+        "label": "Global · 2 Jan 2027",
+        "region": "Global",
+        "brand": "Morrisons",
+        "agency": "Leo",
+        "objective": "Show how fresh food counters help hosts accommodate different tastes.",
+        "insight": "Hosting a new guest makes getting dinner right feel personal.",
+        "channels": "UK · national television and integrated Christmas campaign",
+        "results": "No results published yet",
+        "headline": "Morrisons sends Daddy Bear shopping for a nervous family dinner",
+        "crux": "Goldilocks becomes a new guest, giving supermarket staff a reason to help the hosts.",
+        "summary": "For Christmas 2026, Morrisons and Leo turned Goldilocks into the partner coming home to meet the family. In the British television film, Daddy Bear heads to the supermarket’s Market Street counters to get the festive meal right. Bakers, butchers and other staff help him plan for a table full of different tastes.",
+        "why": "The original story already teaches audiences that preferences differ. That frees the film to spend its time showing how people behind the counter solve a hosting problem rather than explaining the fairy tale.",
+        "soWhat": "Give a familiar character a practical problem that only a distinctive service in your store can solve.",
+        "take": "The staff earn their screen time by helping the host.",
+        "watch": "Compare fresh counter visits with similar stores during the campaign.",
+        "photo": "Morrisons",
+        "terms": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Interior_of_Morrisons%2C_Merrion_Centre%2C_Leeds_in_the_1970s.jpg/960px-Interior_of_Morrisons%2C_Merrion_Centre%2C_Leeds_in_the_1970s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "credit": "Photo: Wikimedia Commons",
+          "alt": "Interior of Morrisons, Merrion Centre, Leeds in the 1970s",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Morrisons",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Publicis · December campaign",
+            "url": "https://www.publicisgroupeuk.com/news-and-views/news/morrisons-gets-christmas-just-right-with-a-modern-take-on-goldilocks-and-the-three-bears/"
+          },
+          {
+            "label": "Wikipedia · Morrisons",
+            "url": "https://en.wikipedia.org/wiki/Morrisons"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-02-marketing-santa",
+        "rank": 5,
+        "label": "Global · 2 Jan 2027",
+        "region": "Global",
+        "brand": "Marks & Spencer",
+        "agency": "Mother",
+        "objective": "Bring four departments into one Christmas story.",
+        "insight": "One gathering can create shopping needs across several departments.",
+        "channels": "UK · Instagram, YouTube and campaign film",
+        "results": "No results published yet",
+        "headline": "Marks & Spencer gives Santa a Christmas off duty",
+        "crux": "One family occasion puts food, clothes, homeware and beauty in the same story.",
+        "summary": "In November 2026, Marks & Spencer put food, fashion, home and beauty into one UK Christmas campaign for the first time since 2017. Mother cast James Norton as Santa, leaving the North Pole to experience the festivities himself. The retailer gave Instagram and YouTube audiences the first look at the film.",
+        "why": "Retail departments have separate sales goals. Someone hosting Christmas may be thinking about a single evening instead. Following a guest through that evening gives each department a reason to appear without interrupting the story for a catalogue tour.",
+        "soWhat": "Plan the campaign around the customer’s occasion, then let each team show what it adds to that occasion.",
+        "take": "The strongest test is what people bought together afterwards.",
+        "watch": "Compare baskets spanning several departments with the previous Christmas season.",
+        "photo": "Marks & Spencer",
+        "terms": [],
+        "image": {
+          "url": "https://www.adsoftheworld.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK2J3RXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e7129d1f3d9855998816b3d82de7671085a0a43d/Screenshot%202026-11-11%20071350.jpg",
+          "credit": "Photo: Ads of the World™",
+          "alt": "M&S: The Home Of Christmas • Ads of the World™ | Part of The Clio Network",
+          "sourceUrl": "https://www.adsoftheworld.com/campaigns/the-home-of-christmas",
+          "auto": true
+        },
+        "sources": [
+          {
+            "label": "Marks & Spencer · launch",
+            "url": "https://corporate.marksandspencer.com/newsroom/press-releases/ms-launches-home-christmas-uniting-food-fashion-home-and-beauty-one"
+          },
+          {
+            "label": "Ads of the World · creative credits",
+            "url": "https://www.adsoftheworld.com/campaigns/the-home-of-christmas"
+          }
+        ]
+      }
+    ]
+  },
+  "coverage": {
+    "checkedAt": "2027-01-02T04:16:36.026Z",
+    "items": [
+      {
+        "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; IRGC says attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
+        "feed": "Top stories",
+        "rank": 1,
+        "answer": "2027-01-02-iran-strikes"
+      },
+      {
+        "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+        "feed": "Top stories",
+        "rank": 2,
+        "answer": "2027-01-02-india-gurez"
+      },
+      {
+        "title": "Donald Trump says Iran strikes not imminent as Tehran seeks regional talks",
+        "feed": "Top stories",
+        "rank": 3,
+        "answer": "2027-01-02-iran-strikes"
+      },
+      {
+        "title": "LIVE! US drops 'Mother of all Bombs' on Iran",
+        "feed": "Top stories",
+        "rank": 4,
+        "answer": "skip: lower-ranked headline not covered today"
+      },
+      {
+        "title": "Indian-origin nurse stabbed to death at Canada hospital",
+        "feed": "Top stories",
+        "rank": 5,
+        "answer": "2027-01-02-ottawa-safety"
+      },
+      {
+        "title": "JKBOSE 12th Result 2026 Live Updates: J&K results for Winter Zone exam out today",
+        "feed": "India",
+        "rank": 1,
+        "answer": "2027-01-02-india-jkbose"
+      },
+      {
+        "title": "IAF mobilises helicopters across avalanche-hit Kashmir and Ladakh as Gurez toll mounts - videos",
+        "feed": "India",
+        "rank": 2,
+        "answer": "2027-01-02-india-gurez"
+      },
+      {
+        "title": "BJP donations drop by 60%, yet 18 times more than Cong",
+        "feed": "India",
+        "rank": 3,
+        "answer": "2027-01-02-india-donations"
+      },
+      {
+        "title": "'44 Seats Not Acceptable': Congress' Rajendra Gautam Throws 'Self-Respect' Jibe At Samajwadi Party",
+        "feed": "India",
+        "rank": 4,
+        "answer": "skip: lower-ranked headline not covered today"
+      },
+      {
+        "title": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
+        "feed": "India",
+        "rank": 5,
+        "answer": "skip: lower-ranked headline not covered today"
+      },
+      {
+        "title": "I used this Iron Man-style electronic exoskeleton to help me stick to my running goals",
+        "feed": "Technology",
+        "rank": 1,
+        "answer": "2027-01-02-tech-dnsys"
+      },
+      {
+        "title": "New year, brighter kitchen — these colorful, design-led appliances are the easiest way to shake off the January gloom without a full remodel",
+        "feed": "Technology",
+        "rank": 2,
+        "answer": "skip: Kitchen appliance shopping roundup without a distinct technology launch."
+      },
+      {
+        "title": "'The last home theater you'll ever own': Ultimea makes big claims for its new 15.8.8-channel Dolby Atmos home theater system — this setup looks like a beast",
+        "feed": "Technology",
+        "rank": 3,
+        "answer": "2027-01-02-tech-ultimea"
+      },
+      {
+        "title": "Up to 350 million iPhones at risk as hackers work to exploit iOS flaws",
+        "feed": "Technology",
+        "rank": 4,
+        "answer": "skip: lower-ranked headline not covered today"
+      },
+      {
+        "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+        "feed": "Technology",
+        "rank": 5,
+        "answer": "skip: lower-ranked headline not covered today"
+      }
+    ]
+  }
+}
