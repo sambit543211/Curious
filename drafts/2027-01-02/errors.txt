@@ -1,0 +1,14 @@
+Publishing 2027-01-02 failed at 10:20 IST. Fix the draft and save it again.
+
+file:///home/runner/work/Curious/Curious/scripts/publish-v2.mjs:26
+  if (problems.length) throw new Error('Edition misses big stories:\n' + problems.join('\n'));
+                             ^
+
+Error: Edition misses big stories:
+coverage: top2 "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days" (Top stories #2) is missing. Cover it in a card and map it, or write "skip: <reason>"
+coverage: india1 "JKBOSE 12th Result 2026 Live Updates: J&K results for Winter Zone exam out today" (India #1) is missing. Cover it in a card and map it, or write "skip: <reason>"
+coverage: tech1 "I used this Iron Man-style electronic exoskeleton to help me stick to my running goals" (Technology #1) is missing. Cover it in a card and map it, or write "skip: <reason>"
+coverage: tech2 "New year, brighter kitchen — these colorful, design-led appliances are the easiest way to shake off the January gloom without a full remodel" (Technology #2) is missing. Cover it in a card and map it, or write "skip: <reason>"
+coverage: tech3 "'The last home theater you'll ever own': Ultimea makes big claims for its new 15.8.8-channel Dolby Atmos home theater system — this setup looks like a beast" (Technology #3) is missing. Cover it in a card and map it, or write "skip: <reason>"
+
+Node.js v22.24.0
