@@ -1,0 +1,138 @@
+{
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T10:11:13+05:30",
+  "mode": "latest",
+  "session": "closed",
+  "lastSession": "2027-01-01",
+  "calendarUrl": "https://www.nseindia.com/resources/exchange-communication-holidays",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+      "label": "Reuters · 1 January close"
+    },
+    {
+      "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+      "label": "Reuters · 31 December close"
+    },
+    {
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "label": "NSE · trading calendar"
+    },
+    {
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html",
+      "label": "Business Standard · Friday close"
+    },
+    {
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html",
+      "label": "Business Standard · Thursday close"
+    },
+    {
+      "url": "https://www.nseindia.com/reports/fii-dii",
+      "label": "NSE · institutional activity"
+    },
+    {
+      "url": "https://www.niftyindices.com/reports/historical-data",
+      "label": "Nifty Indices · history"
+    },
+    {
+      "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+      "label": "HSBC · Thursday currency close"
+    },
+    {
+      "url": "https://upstox.com/fii-dii-data/",
+      "label": "Upstox · cash flows"
+    },
+    {
+      "url": "https://compoundingai.in/fii-dii-data/2027-01-01",
+      "label": "CompoundingAI · provisional flows rounded"
+    },
+    {
+      "url": "https://blog.dhan.co/indices/nifty-bank-historical-price/",
+      "label": "Dhan · bank index"
+    },
+    {
+      "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/",
+      "label": "Reuters · Friday rupee close"
+    }
+  ],
+  "series": {
+    "Nifty 50": {
+      "level": 25275.5,
+      "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "level": 25309.9,
+          "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/"
+        }
+      ]
+    },
+    "Sensex": {
+      "level": 82154.55,
+      "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "level": 82249.19,
+          "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/"
+        }
+      ]
+    },
+    "₹/US$": {
+      "level": 93.55,
+      "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "level": 93.46,
+          "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update"
+        }
+      ]
+    },
+    "Bank Nifty": {
+      "url": "https://blog.dhan.co/indices/nifty-bank-historical-price/",
+      "unavailableReason": "No matching Bank Nifty closing pair for 1 January and 31 December in the available reports."
+    },
+    "Nifty Midcap 150": {
+      "url": "https://www.niftyindices.com/reports/historical-data",
+      "unavailableReason": "No matching Nifty Midcap 150 closing pair for 1 January and 31 December in the available reports."
+    },
+    "Nifty Smallcap 250": {
+      "url": "https://www.niftyindices.com/reports/historical-data",
+      "unavailableReason": "No matching Nifty Smallcap 250 closing pair for 1 January and 31 December in the available reports."
+    },
+    "Brent": {
+      "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+      "unavailableReason": "No matching Brent closing pair for 1 January and 31 December in the available reports."
+    },
+    "Gold (₹/10 g)": {
+      "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+      "unavailableReason": "No matching Gold (₹/10 g) closing pair for 1 January and 31 December in the available reports."
+    },
+    "India 10-year G-sec yield": {
+      "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+      "unavailableReason": "No matching India 10-year G-sec yield closing pair for 1 January and 31 December in the available reports."
+    },
+    "India VIX": {
+      "url": "https://www.niftyindices.com/reports/historical-data",
+      "unavailableReason": "No matching India VIX closing pair for 1 January and 31 December in the available reports."
+    }
+  },
+  "flows": {
+    "fii": null,
+    "dii": null,
+    "fiiMtd": null,
+    "diiMtd": null,
+    "url": "https://www.nseindia.com/reports/fii-dii",
+    "asOf": "2027-01-01",
+    "unavailableReason": "Only rounded estimates were available for Friday. The NSE table did not show exact cash totals."
+  },
+  "niftyPE": {
+    "now": null,
+    "median5y": null,
+    "url": "https://www.niftyindices.com/reports/historical-data",
+    "asOf": "2027-01-01",
+    "unavailableReason": "No matching Friday earnings multiple and five-year median in the index report."
+  },
+  "facts": []
+}
