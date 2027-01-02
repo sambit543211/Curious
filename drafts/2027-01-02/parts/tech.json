@@ -1,33 +1,33 @@
 [
   {
-    "id": "2027-01-02-tech-iphone",
+    "id": "2027-01-02-tech-dnsys",
     "rank": 1,
     "label": "2 Jan 2027 · AI & Tech",
     "beat": "launch",
-    "headline": "An available iPhone update has become more urgent",
-    "crux": "Researchers spotted attackers testing two flaws together. The estimate of 350 million exposed phones does not count infections.",
-    "summary": "Apple has released iOS 27.3 for compatible iPhones. On January 1, Business Standard reported that security researchers had seen attackers testing ways to combine two software flaws on real websites. Security firm iVerify estimated that up to 350 million phones might still lack the update. Nobody counted that many successful attacks.",
-    "why": "A software fix protects a phone only after installation. Once details of a flaw become public, attackers can work on ways to reach people who have delayed updating, even if a fix is already available.",
-    "soWhat": "A phone holding work email, banking apps and personal photos deserves a check before you follow unfamiliar links.",
-    "take": "The update screen tells you more than the global estimate.",
-    "watch": "Check Apple’s security notices for further fixes covering older devices.",
-    "photo": "IPhone",
-    "tryThis": "Open Settings, then General, then Software Update. Install the latest compatible release.",
+    "headline": "A runner puts powered knee supports through a 5K",
+    "crux": "TechRadar’s tester found the Dnsys Z1 kept up through turns and pace changes. A single run cannot establish injury protection.",
+    "summary": "TechRadar’s Paul Hatton tried running five kilometres wearing the Dnsys Z1, a powered frame that helps move the knees. He switched from Eco to Boost early in the run and used Boost+ as his leg tired. He reported that the motors followed his movements through corners and changes of speed. Dnsys already offers the device for sale.",
+    "why": "Walking in a straight line gives a motor a predictable rhythm. A runner slowing for traffic or turning a corner changes that rhythm quickly. Assistance that arrives late might get in the way instead of helping.",
+    "soWhat": "If you compare powered supports, ask how they handle a sudden stop as well as how much force they deliver.",
+    "take": "A comfortable run is useful feedback, but it cannot prove injury prevention.",
+    "watch": "Look for independent comparisons of effort at the same running speed.",
+    "photo": "Powered exoskeleton",
+    "tryThis": "Compare the reviewer’s observations with the manufacturer’s claims. Mark which ones would need a controlled trial.",
     "terms": [
       {
-        "term": "iOS",
-        "meaning": "The software that runs an iPhone"
+        "term": "Exoskeleton",
+        "meaning": "Wearable frame that supports movement from outside the body"
       }
     ],
     "image": null,
     "sources": [
       {
-        "label": "Apple · iOS security fixes",
-        "url": "https://support.apple.com/en-bw/150141"
+        "label": "TechRadar · Paul Hatton’s running test",
+        "url": "https://global.techradar.com/sv-se/health-fitness/jag-sprang-5-km-med-superkrafter-i-knana-tack-vare-det-har-iron-man-liknande-exoskelettet-fran-dnsys"
       },
       {
-        "label": "Business Standard · 1 January",
-        "url": "https://www.business-standard.com/technology/tech-news/hackers-test-ios-exploit-350-million-iphones-at-risk-127010100305_1.html"
+        "label": "Dnsys · Z1 specifications",
+        "url": "https://dnsys.ai/pages/dnsys-z1-exoskeleton"
       }
     ]
   },
