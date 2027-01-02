@@ -1,0 +1,150 @@
+[
+  {
+    "id": "2027-01-02-tech-iphone",
+    "rank": 1,
+    "label": "2 Jan 2027 · AI & Tech",
+    "beat": "launch",
+    "headline": "An available iPhone update has become more urgent",
+    "crux": "Researchers spotted attackers testing two flaws together. The estimate of 350 million exposed phones does not count infections.",
+    "summary": "Apple has released iOS 27.3 for compatible iPhones. On January 1, Business Standard reported that security researchers had seen attackers testing ways to combine two software flaws on real websites. Security firm iVerify estimated that up to 350 million phones might still lack the update. Nobody counted that many successful attacks.",
+    "why": "A software fix protects a phone only after installation. Once details of a flaw become public, attackers can work on ways to reach people who have delayed updating, even if a fix is already available.",
+    "soWhat": "A phone holding work email, banking apps and personal photos deserves a check before you follow unfamiliar links.",
+    "take": "The update screen tells you more than the global estimate.",
+    "watch": "Check Apple’s security notices for further fixes covering older devices.",
+    "photo": "IPhone",
+    "tryThis": "Open Settings, then General, then Software Update. Install the latest compatible release.",
+    "terms": [
+      {
+        "term": "iOS",
+        "meaning": "The software that runs an iPhone"
+      }
+    ],
+    "image": null,
+    "sources": [
+      {
+        "label": "Apple · iOS security fixes",
+        "url": "https://support.apple.com/en-bw/150141"
+      },
+      {
+        "label": "Business Standard · 1 January",
+        "url": "https://www.business-standard.com/technology/tech-news/hackers-test-ios-exploit-350-million-iphones-at-risk-127010100305_1.html"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-tech-ny",
+    "rank": 2,
+    "label": "2 Jan 2027 · AI & Tech",
+    "beat": "policy",
+    "headline": "New York starts a reporting clock for serious AI incidents",
+    "crux": "Covered developers now have 72 hours to report critical safety incidents under New York’s new law.",
+    "summary": "New York’s AI safety law took effect on January 1. Developers of advanced models covered by the law must report critical safety incidents to the state within 72 hours. They must also publish reports explaining their safety practices when they release a new model or make substantial changes to an existing one.",
+    "why": "A chatbot giving a wrong answer falls well short of the threshold. The law addresses extreme cases, including a developer losing control of a model in a way that causes injury or death.",
+    "soWhat": "An Indian business comparing AI suppliers can use those public reports to ask what changed before accepting a software upgrade.",
+    "take": "The most useful reports will explain which tests failed.",
+    "watch": "Compare the next major model release with its published safety report.",
+    "photo": "New York State Capitol",
+    "tryThis": "Ask an AI supplier for the safety report covering the exact version you use.",
+    "terms": [
+      {
+        "term": "Model",
+        "meaning": "Software trained to recognise patterns and generate responses"
+      }
+    ],
+    "image": null,
+    "sources": [
+      {
+        "label": "Reuters · 1 January",
+        "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-tech-upi",
+    "rank": 3,
+    "label": "2 Jan 2027 · AI & Tech",
+    "beat": "india",
+    "headline": "December UPI payments beat October’s festive record",
+    "crux": "India recorded 25.85 billion UPI payments in December, up from 24.72 billion in November.",
+    "summary": "UPI lets people move money between bank accounts using a phone. In December, Indians made 25.85 billion payments worth ₹32.4 lakh crore through the service. November saw 24.72 billion payments worth ₹31.13 lakh crore. The new count also beat October’s record of 25.47 billion transactions, according to figures reported on January 1.",
+    "why": "December had an extra day compared with November. Year-end shopping also helped, according to industry executives. To judge how quickly habits are changing, it helps to compare daily payment counts and the same month last year.",
+    "soWhat": "A shop owner can compare payment counts with total receipts to see if customers are making smaller, more frequent purchases.",
+    "take": "More payments alone tell us little about household spending power.",
+    "watch": "Compare January’s daily payment count with December’s and last January’s.",
+    "photo": "Unified Payments Interface",
+    "tryThis": "Check your monthly UPI total alongside the number of payments in your banking app.",
+    "terms": [
+      {
+        "term": "UPI",
+        "meaning": "India’s system for instant bank transfers"
+      }
+    ],
+    "image": null,
+    "sources": [
+      {
+        "label": "Economic Times · December payment figures",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-tech-oracle",
+    "rank": 4,
+    "label": "2 Jan 2027 · AI & Tech",
+    "beat": "deal",
+    "headline": "Oracle’s chip financing points to a new role for suppliers",
+    "crux": "A report links Broadcom to an Oracle loan for OpenAI chips. The public filings leave the other parties unnamed.",
+    "summary": "Reuters reported on December 30 that The Information had linked Broadcom to a loan of up to $15.7 billion for Oracle to purchase chips for OpenAI. Oracle and Broadcom separately disclosed financing of that size without naming their counterparties. Reuters could not independently confirm the link. The reported plan would let Oracle rent the chips back to OpenAI.",
+    "why": "A supplier that lends money to a buyer can help sell expensive equipment sooner. It also takes on a second risk: the customer has to keep earning enough to repay the loan.",
+    "soWhat": "For anyone tracking AI spending, a supplier’s rising sales may come with more money tied up in customer loans.",
+    "take": "I’d wait for names before treating these disclosures as one deal.",
+    "watch": "Look for named borrowers and repayment dates in the next filings.",
+    "photo": "Oracle Corporation",
+    "tryThis": "Read the financing notes alongside chip sales in a supplier’s annual report.",
+    "terms": [
+      {
+        "term": "Counterparty",
+        "meaning": "The other person or company in an agreement"
+      }
+    ],
+    "image": null,
+    "sources": [
+      {
+        "label": "Reuters · 30 December",
+        "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-tech-ultimea",
+    "rank": 5,
+    "label": "2 Jan 2027 · AI & Tech",
+    "beat": "launch",
+    "headline": "Ultimea previews surround sound without a separate receiver",
+    "crux": "A new speaker system promises eight bass drivers, but that needn’t mean eight independently controlled sound channels.",
+    "summary": "Ultimea has announced the Sphere X Pro and Pro Max home cinema systems ahead of the CES technology show. Both use a main speaker unit and separate surround speakers. The larger version can fit eight bass drivers into four boxes. TechRadar’s January 1 preview found it unclear how many separate bass signals the system actually handles.",
+    "why": "A driver is the part of a speaker that moves air. A channel carries a separate sound signal. Several drivers can play the same signal, so counting parts tells you little about how precisely the system places sounds.",
+    "soWhat": "Before paying for extra speakers, check where they would fit and how many you can adjust separately in your room.",
+    "take": "A listening test matters more than a long string of digits.",
+    "watch": "Look for independent channel tests and confirmed Indian retail availability.",
+    "photo": "Surround sound",
+    "tryThis": "Play a familiar film scene from two seats and compare how clearly you hear dialogue.",
+    "terms": [
+      {
+        "term": "Receiver",
+        "meaning": "Box that routes sound to different speakers"
+      }
+    ],
+    "image": null,
+    "sources": [
+      {
+        "label": "TechRadar · 1 January",
+        "url": "https://www.techradar.com/televisions/home-theater/this-beast-of-a-wireless-dolby-atmos-home-theater-system-can-deliver-15-8-8-channel-sound-through-a-modular-speaker-setup-with-no-av-receiver-to-be-found"
+      },
+      {
+        "label": "ecoustics · product preview",
+        "url": "https://www.ecoustics.com/products/ultimea-sphere-x-pro-max-ces-2027/"
+      }
+    ]
+  }
+]
